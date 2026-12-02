@@ -1,0 +1,40 @@
+# Zetesis
+
+A personal laboratory for mathematical curiosity, experimental mathematics, and unconventional research problems.
+
+A question does not need academic prestige, commercial value, novelty, or a prospective publication to belong here. The purpose is to understand things that are interesting to the owner.
+
+## Start here
+
+- [Research charter and workflow](docs/RESEARCH.md)
+- [Problem registry](problems/registry.tsv) — canonical list of investigations, initially empty.
+- [Problem intake](templates/PROBLEM.md) and [research log](templates/LOG.md)
+- [Project state](STATUS.md) — current scope, progress and resumption instructions.
+- [Agent instructions](AGENTS.md)
+
+## Research lifecycle
+
+Curiosity → formalization → exploration → conjectures and counterexamples → proof or other results → optional publication.
+
+A negative result, rediscovery of known mathematics, or a well-documented unresolved question is a legitimate outcome. Progress is measured by understanding, not by number of papers.
+
+Zetesis is an incubator, not a publication index. Research artifacts live with their investigations; mature work may graduate to a dedicated repository, and selected results may be indexed or presented in the owner's math-papers repository.
+
+## Local setup
+
+On a machine with Nix and flakes enabled:
+
+```sh
+nix develop
+bash scripts/check.sh
+```
+
+The initial shell provides Git, Rust/Cargo, elan (Lean toolchain manager), and basic CLI utilities. No Rust or Lean project is imposed on all investigations. Pin additional dependencies, including a Lean toolchain and mathlib when required, within the relevant investigation. See [reproducibility](docs/REPRODUCIBILITY.md).
+
+The structural check also runs with Bash and standard Linux utilities without Nix. CI validates repository structure; it does not certify mathematical correctness.
+
+## Add a problem
+
+Start with the owner's raw question, allocate the next unused ID in the registry, copy the templates into `problems/ZET-NNNN/`, and record a bounded next action. Preserve the original wording and mark ambiguous interpretations explicitly. Do not begin a new research campaign without owner authorization.
+
+See [LICENSE](LICENSE) for the existing repository license.
