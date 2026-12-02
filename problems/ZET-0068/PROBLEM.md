@@ -58,3 +58,7 @@ Specify a synthetic observation record with three channels and two periods, a cl
 ## A01 specification freeze
 
 [SPEC-v1.md](SPEC-v1.md) is the authoritative experimental baseline; MODEL.md is the preserved A-v0 proposal. [FIXTURES-v1.md](FIXTURES-v1.md) specifies the original 20 and 20 additional expected cases. No executable test or proof has been performed. No claim has advanced to verified.
+
+## A02 implementation checkpoint
+
+Research evaluator and V01–V40 tests authored in evaluator/; execution evidence pending. A-v1 unchanged.

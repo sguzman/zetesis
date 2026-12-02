@@ -79,4 +79,8 @@ Owner selected ZET-0068 for research and requested High-thinking setup before Me
 
 ## ZET-0068 Campaign A — A01 complete (2026-12-02)
 
-Owner explicitly resumed. Frozen [A-v1 specification](problems/ZET-0068/SPEC-v1.md) and [fixture reconciliation](problems/ZET-0068/FIXTURES-v1.md). Original 20 fixtures retained, 20 additional specified; no execution or proof. All claim statuses unchanged. Progress 2/5, exploring; 68 other investigations parked. A02 ready on next continuation. Pending remote persistence and structural/site CI verification. No additional research performed.
+Owner explicitly resumed. Frozen [A-v1 specification](problems/ZET-0068/SPEC-v1.md) and [fixture reconciliation](problems/ZET-0068/FIXTURES-v1.md). Original 20 fixtures retained, 20 additional specified; no execution or proof. All claim statuses unchanged. Progress 2/5, exploring; 68 other investigations parked. A02 ready on next continuation. Remote persistence verified; structural CI 46981042680 and Pages deployment 46981043174 passed. No additional research performed.
+
+## ZET-0068 A02 implementation checkpoint
+
+Dependency-free Rust reference evaluator and 40 named tests authored, pinned toolchain and dedicated bounded CI workflow added. Execution pending; no claim or milestone advanced. Verify dedicated workflow and record actual outcomes before A03. No other investigation resumed.

@@ -22,3 +22,7 @@ No new research has been performed by this bootstrap. Twenty test vectors are wr
 ## Current checkpoint — A01 complete
 
 Use SPEC-v1.md rather than MODEL.md for implementation. Read FIXTURES-v1.md and original TEST-VECTORS.tsv. A02 is ready; 40 expected cases, zero executed; no claim verified. A-v0 and original motivation preserved. Do not reinterpret the earlier resume command as restarting A01. Proceed on next explicit continuation.
+
+## A02 implementation checkpoint
+
+Evaluator and 40 named tests are in evaluator/. Verify the dedicated ZET-0068 workflow on the implementation commit; record actual test outcomes and repair within campaign bounds if required. A03 remains queued until A02 exit evidence. No verified claims yet.

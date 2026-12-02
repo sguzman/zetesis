@@ -17,3 +17,7 @@
 ## 2026-12-02 — A01 completed (specification freeze)
 
 Owner explicitly resumed Campaign A. Preserved A-v0 and original intuition. A-v1 selects canonical ASCII IDs, structural snapshot equality, fixed cohort, deterministic validation precedence, exact integer rounding, explicit currency configuration, and atomic settlement/replay semantics for the synthetic baseline only. Checked the arithmetic envelope by elementary bound calculation; cumulative overflow remains a typed error. Original 20 fixture expectations retained and contextualized; added 20 boundary/error cases. All 40 are unexecuted. All claims remain unverified/deferred. No final economic or infrastructure choice. A01 exit criteria met by SPEC-v1.md and FIXTURES-v1.md; progress 2/5, exploring; A02 ready. No code or proof undertaken in this batch.
+
+## 2026-12-02 — A02 implementation candidate
+
+Committed dependency-free Rust evaluator targeting A-v1 and 40 named acceptance tests V01–V40; pinned Rust 1.85.1, locked offline Cargo tests, bounded hosted CI. No execution claimed until workflow results arrive. Research-only synthetic ledger; no real currency or platform integration. A01 structural and website workflows passed (46981042680, 46981043174).

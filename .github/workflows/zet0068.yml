@@ -1,0 +1,21 @@
+name: ZET-0068 reference evaluator
+on:
+  push:
+    paths:
+      - 'problems/ZET-0068/evaluator/**'
+      - '.github/workflows/zet0068.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: problems/ZET-0068/evaluator
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup show
+      - run: rustc --version && cargo --version
+      - run: timeout 60s cargo test --locked --offline
