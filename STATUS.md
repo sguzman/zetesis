@@ -25,7 +25,7 @@ The initial repository license and Lean-oriented .gitignore are preserved.
 
 ## Next authorized action
 
-Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All sixty-five registered problems are parked; do not resume without explicit owner approval.
+Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All sixty-six registered problems are parked; do not resume without explicit owner approval.
 
 No outstanding bootstrap action. Do not start a research campaign autonomously.
 
@@ -64,3 +64,7 @@ Completed: remote publication commit b4c111cda39b7ea4b1de426255a08083a633ee94 ve
 ## Fiscal rights intake — 2026-12-02
 
 Owner approved the addition of ZET-0065, Fiscal Non-Extinguishment and Residual Taxpayer Rights, following recovery of the August 22 discussion. Preserved six proposed rights and the principle of non-extinguishment, with a provisional accounting-ledger specification. Published as a parked question in Finance and economics, not as a research result or statement of existing law. All 65 questions parked; no existing research progress changed. Verified remote commit 9c9b8332c58bc87d4879b26fcbb2aadc53113afe, with PUBLIC.md present for all 65 registered questions and no missing pages. [Structural CI](https://github.com/sguzman/zetesis/actions/runs/46947688192) and [website build, page checks and deployment](https://github.com/sguzman/zetesis/actions/runs/46947688434) passed. Owner reaffirmed that all research questions should appear on the site. All 65 are published and parked; no further research authorized. Individual human visual inspection of the added page remains unverified.
+
+## Portable execution intake — 2026-12-02
+
+Added ZET-0066, Portable Execution and Migratory Process Calculi, from the owner's rough programming-language intuition. Preserved original wording, proposed an execution-state abstraction, runtime compatibility, migration semantics, and thread/process placement distinctions. All 66 questions parked; new page approved under standing public archive preference. Cryptocurrency details explicitly deferred, no placeholder investigation. No research or implementation. Remote persistence, structural CI, page validation and deployment pending.
