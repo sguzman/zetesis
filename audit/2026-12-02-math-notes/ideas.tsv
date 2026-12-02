@@ -1,0 +1,111 @@
+idea_id	disposition	problem_id	original_text	assessment
+M001	candidate	ZET-0003	Convolution with $e^{-x^2}$ as a _cursor_	Gaussian window as a moving local probe.
+M002	candidate	ZET-0003	Convolution $\int{e^{-x^2}f(x)(g(x-t))}dt$ as incremental application of function `f(x)` onto `g(x)` substrate	Repair the integration variable and distinguish composition from correlation.
+M003	candidate	ZET-0008	Cartesian plane as a binary switch board on some field	Boolean occupancy model; related to finite grid geometry.
+M004	defer	-	Unit Circle Projection	Unit circle projection lacks a specified map, source space or question.
+M005	software	-	Developing programming primitives from real analysis operands	Programming primitives from analysis: retain as a design intuition until primitives are specified.
+M006	candidate	ZET-0006	Solving collatz conjecture using operator theory	Operator reformulation of Collatz; not a claim of a proof.
+M007	existing	ZET-0001	Having a function reference itself	Self-reference belongs with process semantics; fixed-point/recursion interpretations differ.
+M008	candidate	ZET-0005	Develop an operator that can `iterate` a number an indefinite number of times	Parameterize repeated application; clarify indefinite versus fractional iteration.
+M009	candidate	ZET-0006	Integral transform for length of orbits of collatz conjecture	Stopping-time transform/operator representation.
+M010	candidate	ZET-0006	Modified collatz conjecture that adds `collatz(1) = 0` and `collatz(0) = 0`	Absorbing Collatz variant, equivalent positive-input termination question.
+M011	candidate	ZET-0003	Deconstructing a function by dot product of its derivative to other function	Derivative inner-product probes; choose function space and normalization.
+M012	candidate	ZET-0003	Scanning line across a function with dot product	Moving inner-product scan; local correlation model.
+M013	candidate	ZET-0004	Multiplying by x as inbuing of curvature	Multiplication by x need not increase curvature; define metric and test.
+M014	candidate	ZET-0004	All single-term polynomials have complete curvature of 2	Complete curvature undefined; standard total curvature gives counterexamples.
+M015	candidate	ZET-0004	Curvature as a measure of information	Interpret information as approximation or description complexity.
+M016	candidate	ZET-0004	Curvature as a program to steer function	Curvature drives tangent evolution; relate to ZET-0018.
+M017	candidate	ZET-0010	A torus that culminates at a pinched point at one side	Pinched torus requires specifying the collapsed subset or identification.
+M018	philosophy	-	Algebra as a crude mechanic process	Mechanical interpretation of algebra; no precise test yet.
+M019	existing	ZET-0002	Algebraic expressions as a sequence of associative function compositions	Associative function composition and typed syntax are already central to ZET-0002.
+M020	candidate	ZET-0003	Integral transforms extract and count properties of functions	Transform-based property extraction; specify observable and reconstruction.
+M021	candidate	ZET-0005	Fractional application of a function	Fractional iteration versus interpolation.
+M022	candidate	ZET-0010	Treating [0,1] as a torus	Endpoint quotient is S¹ (a 1-torus); clarify intended dimension.
+M023	candidate	ZET-0013	Sinify a function	Sinify may mean Fourier approximation or another encoding; unresolved intent.
+M024	candidate	ZET-0009	Curve-filling (space filling) curve	Select a particular space-filling construction and finite model.
+M025	candidate	ZET-0020	An equation as a manipulatible algebraic object	Equation transformations as operations on solution sets.
+M026	candidate	ZET-0016	Compressed executable that is semantically equivalent to uncompressed	Semantic compression with a defined language and size measure.
+M027	candidate	ZET-0016	An expression as a program	Expression semantics/program equivalence.
+M028	candidate	ZET-0016	Normalizing a program to a mathematical expression	Normalization versus unrestricted program equivalence.
+M029	candidate	ZET-0016	All math fields should have some way of uniquely mappings their idiosyncratic algebraic objects back to integers	Integer encodings possible for finite syntax, not arbitrary uncountable objects.
+M030	candidate	ZET-0004	Curves are an infinite series of linear terms	Polygonal approximation of curves; infinite series interpretation needs definition.
+M031	candidate	ZET-0004	The more curvy, the more linear terms is needed to duplicated it	Quantify segment count versus curvature.
+M032	learning	-	`e` is the function number(?)	e as a function number is metaphorical; exponential/ODE identities are a starting point.
+M033	learning	-	`e` is a self-referencial number(?)	e as self-referential is undefined; distinguish fixed-point and derivative properties.
+M034	candidate	ZET-0016	Inside a sum is a more expressive language	Expressiveness inside sums; define a grammar and semantics.
+M035	candidate	ZET-0009	Function that spits out number of rounds needed for a space curve to hit a random (a,b) in R^2	First hitting index at finite spatial resolution.
+M036	candidate	ZET-0016	Nested operations maximize the expressiveness of the syntax	Nesting versus expressiveness; compare language fragments rather than assert universality.
+M037	defer	-	Generalized unit measure - allows you to measure anything measurable relatively	Generalized relative measurement needs objects, units and invariance criteria.
+M038	candidate	ZET-0007	Rigorous formalism for how mapping Reals (and reals subsets) to Reals functions - for example that just take a line and stretch it	Line stretching as a coordinate change with specified invariants.
+M039	candidate	ZET-0018	f[x]+f'[x] I	Complex graph/derivative encoding; specify reconstruction question.
+M040	candidate	ZET-0018	f[x]+ ArcCurvature[{x,f[x]},x] I	Complex graph/curvature encoding; distinguish from holomorphic extension.
+M041	candidate	ZET-0020	x ^2 == c; algebraic diff between sqrt and div by x	Compare inverse operations and their side conditions.
+M042	known	-	integration as picking random algortihm to add up area	Random integration can mean Monte Carlo quadrature; the original algorithm is not specified.
+M043	known	-	all integrations can be set from a to b to 0 to 1	Affine change of variables for finite intervals, with Jacobian and hypotheses.
+M044	known	-	there is a direct line ( no need for euler-lagrange optimization) in a set if the geometry of the boundary is a convex hull on the interior set	Straight segments minimize Euclidean length in convex sets; boundary wording requires clarification.
+M045	candidate	ZET-0010	does homeomorphism always imply homeomorphism between boundaries?	Distinguish intrinsic and ambient boundary preservation.
+M046	learning	-	does euler-lagrange equation map to an easier problem and then solve it?	Euler–Lagrange equations give necessary stationarity conditions under hypotheses, not an automatic easier equivalent problem.
+M047	learning	-	what is the manual analogue of calculus of variation?	Manual analogue of calculus of variations is too underspecified; learn discrete/finite-dimensional variational methods.
+M048	defer	-	Discrete/Continuous invariant calculus	Discrete/continuous invariant calculus needs a definition of invariant and limiting process.
+M049	candidate	ZET-0012	Using the laplacian operator to incrementally/analytically convert any function to another in a continuous manner	Heat semigroup reachability and limitations.
+M050	candidate	ZET-0018	using complex numbers to model curvature	Complex tangent and signed curvature.
+M051	candidate	ZET-0008	Representing $R^2$ as a matrix centered around the origin with infinite rows and columns	Grid indexed by Z² differs from the entire real plane; specify discretization.
+M052	candidate	ZET-0008	Representing a curve on $R^2$ using a field of boolean values	Curve occupancy as an indicator field.
+M053	candidate	ZET-0008	Representing a curve as a $R^2$ matrix of 1s and 0s where the 1s are the position of points of the curve	Duplicate of Boolean occupancy, with matrix representation.
+M054	candidate	ZET-0008	Multiplying two $R^2$ matrix curves to find intersection points	Cellwise AND versus matrix product.
+M055	candidate	ZET-0008	Extending the dimensions of a row as a operation by adding or substracting new rows or columns with 0s	Zero-padding/index embeddings; preserve coordinate meaning.
+M056	candidate	ZET-0013	For every class of functions (harmonics, elliptic, polynomials), there is a function involving the exponent of e that can emulate it to some degree	Approximation by exponentials; exact versus approximate and compact versus global.
+M057	candidate	ZET-0014	Nested riemann sum: While taking a riemann sum, use another riemann to calculate the error of the raw sum	Certified multilevel quadrature errors.
+M058	candidate	ZET-0015	Using the Dirac Delta function as a zero-detector. Feed it a formula that = 0. Integrate it dirac delta function; then what results is a step function that takes a step function that takes a step at every 0	Delta pullback and weighted root counting; simple-root restrictions.
+M059	candidate	ZET-0007	Creating a relativized version of $R^2$ where the identity curve , $f(x)=x$, is equivalent to another function like $x^2$ or $sin(x)$	Straightening a graph in a changed ambient coordinate system.
+M060	candidate	ZET-0007	Understanding the derivative of a function in reference to another function	Relative derivative via a local coordinate.
+M061	existing	ZET-0001	Function semantics that comphrensively handles recursive call bombs	Recursive call behavior belongs with process-oriented semantics; no universal termination decider.
+M062	software	-	Extracting range from integral and creating a dedicated "iterator" object (similar to programming)	Iterator abstraction over integration bounds; separate algorithmic iteration from continuous integration.
+M063	known	-	Exp[x]== x^(x/Log[x])	For x>0, x≠1, x^(x/log x)=e^x; the written right side is undefined at x=1 and has a removable singularity.
+M064	empirical	-	Measure using number of open problems as relative health of mathematic formalisms	Counting open problems as a field-health metric needs operational definitions and data.
+M065	candidate	ZET-0005	Analytic formalisms for function application to incrementally apply and compose functions	Continuous composition and fractional application; cross-link ZET-0011.
+M066	existing	ZET-0001	Tool must contain a commensurate amount of infinity as the problem	Matching expressive resources to a problem echoes Truth as Process; philosophical motivation, not a theorem.
+M067	philosophy	-	Duality between structure and dynamics. Structure can be interpreted as dynamics if you re-interpret one of the dimensions of structure as a time	Structure/dynamics duality is a broad analogy; time parameter and equivalence not specified.
+M068	candidate	ZET-0018	Destructuring a real curve into holomorphic function. Re[f(x)] is scaling and Im[f(x)] is rotation	Separate holomorphic extension, complex curve encoding and rotation/scaling.
+M069	candidate	ZET-0005	Creating a general functional iterator that takes a function and composes itself once. This general functional iterator can be easily composed	Composition iterator and its continuous embedding.
+M070	empirical	-	Symbol fatigue and math anxiety	Symbol fatigue and math anxiety are human-factors questions, not pure math conjectures.
+M071	candidate	ZET-0005	Holomorphic functional calculus for iterated real functions of one variable	Holomorphic iteration is a potential interpretation; operator functional calculus needs a defined operator.
+M072	software	-	Formally overloading functions to accept points, lines, surfaces, etc.	Typed overloading across geometric objects; requires concrete type signatures and semantics.
+M073	candidate	ZET-0007	Destructuring function application into eucleaean operations	Decompose application into specified geometric transformations; retain ambiguity.
+M074	candidate	ZET-0003	General Integral transform for destructuring constructed algebraic objects	General transform idea; first restrict to functions and specified probes.
+M075	candidate	ZET-0007	Localizing euclidean operations	Localized Euclidean operations need specified coordinate/metric structure.
+M076	candidate	ZET-0005	Computing analytical and continuous version of function application	Continuous function application; precise embedding question.
+M077	defer	-	Using infinitary methods to surmount cryptographic techniques	Infinitary cryptographic methods lack a concrete computational model or mathematical claim.
+M078	candidate	ZET-0007	Creating an alternative to cartesian coordinate system using dot product and function/vector. Its similar to polar but has two 0s and a 1 and -1	Alternative dot-product coordinates; notation two zeros and ±1 is not enough to define the map.
+M079	candidate	ZET-0006	Outline of a proof for collatz that mentions random iteration across evens eventually resolves to 1	Random-iteration intuition is not a proof for deterministic Collatz orbits.
+M080	candidate	ZET-0016	Normal form of an expression as the "compressed" symbolic version of un-normalizable variants	Normal form versus minimal compressed syntax.
+M081	candidate	ZET-0011	When does linear homotopy allow homeomorphism?	Conditions for linear homotopy through homeomorphisms.
+M082	candidate	ZET-0005	Linear homotopy as a fractional function application	Linear interpolation versus true fractional iterates; cross-link ZET-0011.
+M083	candidate	ZET-0010	Using ambience space to exogenously study the connectedness and holes of a topological space	Extrinsic topology and embedding-sensitive invariants.
+M084	learning	-	Distinguishing between homology and connectedness	Connectedness and homology are distinct; H₀ and path components are a standard baseline.
+M085	candidate	ZET-0010	Treating all topological spaces as compact. Non-connected segments are considered addendum aggregate spaces nominally considered together	Compactness is not universal; infinite discrete spaces are counterexamples to the broad reading.
+M086	candidate	ZET-0010	Mapping neighborhoods onto a chart then onto a topological space then tracking neighborhoods across homeomorphism	Homeomorphisms preserve neighborhoods; chart and ambient distinctions matter.
+M087	candidate	ZET-0019	Neighborhoods preserved in turbulent flows	Neighborhood preservation versus metric distortion in flow maps.
+M088	candidate	ZET-0019	Measuring turbulence using measure of Euclidean operations	Quantify deformation before proposing a turbulence measure.
+M089	candidate	ZET-0007	Nesting euclidean plane and operations into domain specific spaces	Domain-specific coordinates and transport of Euclidean operations.
+M090	candidate	ZET-0011	Linear homotopy as a semigroup of bounded linear operators	Linear path semigroup law has explicit obstruction.
+M091	existing	ZET-0001	An infinite set contains itself in the same way a recursive function contains itself	Self-containment of infinite sets is an analogy; distinguish proper-subset bijections, non-well-founded sets and recursive fixed points.
+M092	existing	ZET-0001	Process oriented function semantics to represent recursive functions	Recursive process semantics; retained as a possible extension, not resumed.
+M093	existing	ZET-0001	Process theory and the intractability of its formalisms introduce	Process-theory intractability is underspecified; related to existing semantics motivation.
+M094	existing	ZET-0001	Dichotomy between intractable but computable formalisms vs non-computable but tractable formalisms	Computability and computational complexity are distinct; distinguish oracle or approximation models.
+M095	candidate	ZET-0007	All curves correspond to a straight line in respective space	Straightening is coordinate-dependent and not generally metric-preserving.
+M096	defer	-	Using operator theory to study dynamics of genome state and genetic mutation	Genome state dynamics need a specified state space, operator and data/model.
+M097	defer	-	Using operator theory to study any arbitrary state space and dynamics thereof	Arbitrary state-space dynamics is a broad modeling program; specify evolution and observables first.
+M098	candidate	ZET-0008	Representing a matrix as a infinite matrix with 0s being filled in around the matrix	Finite matrices embedded in infinite indexed arrays by zero padding.
+M099	candidate	ZET-0008	Zero-matrix (all slots are 0) algebraic closure	Zero-matrix closure depends on the operations and identity requirements.
+M100	candidate	ZET-0008	Computing intersections by: create a $R^2$ matrix for points for each curve (1 for point, 0 elsewhere), multiply both matrices, somehow zoom in on non-zero points	Refinement-based intersection detection; duplicate of related occupancy ideas.
+M101	candidate	ZET-0017	Addition as disjoint, additive semantics	Disjoint additive semantics; specify union and aggregation.
+M102	software	-	UI 2D user artifacts as wishlist for mathematical tools	UI wishlist for mathematical tools, not a defined mathematical proposition.
+M103	software	-	Scrolling on a subset of R^2	Scrolling a plane subset as a UI/coordinate transformation.
+M104	software	-	Scroll.fx function that can scroll a subset of R^2 like a scrollbar can	Scroll.fx duplicates scrolling idea; retain as software design note.
+M105	candidate	ZET-0017	Encoding order-related information in object to achieve commutativity	Faithful encoding of order in a commutative substrate; distinguish storage and operations.
+M106	candidate	ZET-0017	Multiplicative properties as local properties and additive properties as global properties	Local/global multiplication/addition analogy; test on explicit finite predicates.
+M107	learning	-	Taxonomy of useful math functions	Taxonomy of useful functions requires criteria and intended use.
+M108	defer	-	Deterministic formalism for random phenomena	Deterministic modeling of randomness needs a specified notion of representation, probability or dynamics.
+M109	defer	-	Achieving convergence of quantum mechanics and general relativity 	Quantum mechanics and general relativity unification is too broad for a bounded personal problem.
+M110	candidate	ZET-0017	DeMorgan laws as percolation of global and local properties	De Morgan laws as local/global quantifier relationships; 'percolation' remains metaphorical.
