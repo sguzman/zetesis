@@ -25,7 +25,7 @@ The initial repository license and Lean-oriented .gitignore are preserved.
 
 ## Next authorized action
 
-Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All sixty-six registered problems are parked; do not resume without explicit owner approval.
+Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All sixty-nine registered problems are parked; do not resume without explicit owner approval.
 
 No outstanding bootstrap action. Do not start a research campaign autonomously.
 
@@ -67,4 +67,8 @@ Owner approved the addition of ZET-0065, Fiscal Non-Extinguishment and Residual 
 
 ## Portable execution intake — 2026-12-02
 
-Added ZET-0066, Portable Execution and Migratory Process Calculi, from the owner's rough programming-language intuition. Preserved original wording, proposed an execution-state abstraction, runtime compatibility, migration semantics, and thread/process placement distinctions. All 66 questions parked; new page approved under standing public archive preference. Cryptocurrency details explicitly deferred, no placeholder investigation. No research or implementation. Remote persistence, structural CI, page validation and deployment pending.
+Added ZET-0066, Portable Execution and Migratory Process Calculi, from the owner's rough programming-language intuition. Preserved original wording, proposed an execution-state abstraction, runtime compatibility, migration semantics, and thread/process placement distinctions. All 66 questions parked; new page approved under standing public archive preference. Cryptocurrency details explicitly deferred, no placeholder investigation. No research or implementation. Remote commit 93f42ce9b776b1c36a6d6440431d4d6ccc637a07 verified; [structural CI](https://github.com/sguzman/zetesis/actions/runs/46955075152) and [website build, page validation and deployment](https://github.com/sguzman/zetesis/actions/runs/46955074809) completed successfully.
+
+## Cryptocurrency intuitions intake — 2026-12-02
+
+Added three separately parked research candidates: ZET-0067 Unconditional Person-Based Currency Issuance; ZET-0068 External-Activity-Indexed Currency Networks; ZET-0069 Transaction-Generated Currency and Receipt Markets. Preserved original wording, distinct issuance mechanisms, the external-observation versus monetary-projection distinction, and the alternative interpretations of transaction-generated currency. No consensus algorithm, issuance schedule, monetary policy, oracle, economic viability or implementation assumed. All 69 questions remain parked; new entries at intake 1/5 with PUBLIC.md and publication approvals under standing preference. No research, launch or investment action authorized. Remote persistence, structural CI and Pages workflow pending verification.
