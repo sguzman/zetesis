@@ -24,3 +24,7 @@ Read README.md, STATUS.md, docs/RESEARCH.md, docs/REPRODUCIBILITY.md and problem
 After each meaningful batch, update the relevant LOG.md, PROBLEM.md, registry and STATUS.md as applicable; record completed, pending, blocked and unverified items. Run bash scripts/check.sh and relevant investigation tests. Commit cohesive changes and verify the remote ref when possible. Distinguish remote CI from local tests.
 
 Report concise changes, links, verification and blockers. Stop when the authorized acceptance criteria are met. For ongoing project responses use exactly one terminal status marker from the owner's protocol (CONTINUE, ALL_DONE, QA_REQUIRED, INPUT_REQUIRED, BLOCKED, CONTEXT_LIMIT, WAITING); optionally precede it with MILESTONE. These are reporting markers, not permission to initiate new work.
+
+## Public website
+
+Read docs/WEBSITE.md before creating or modifying PUBLIC.md. Publish only with explicit owner approval recorded in the relevant problem log. Do not copy internal research materials or next-action fields to the site. Run bash scripts/test-site.sh and bash scripts/build-site.sh for website changes; distinguish a passing build from live deployment and human visual inspection.

@@ -12,6 +12,10 @@ A question does not need academic prestige, commercial value, novelty, or a pros
 - [Project state](STATUS.md) — current scope, progress and resumption instructions.
 - [Agent instructions](AGENTS.md)
 
+## Public website
+
+[Visit the Zetesis problem archive](https://sguzman.github.io/zetesis/). The [website guide](docs/WEBSITE.md) explains owner-approved publication, local builds and deployment. Only problems with approved `PUBLIC.md` files appear on the site.
+
 ## Research lifecycle
 
 Curiosity → formalization → exploration → conjectures and counterexamples → proof or other results → optional publication.

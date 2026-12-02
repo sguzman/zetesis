@@ -6,7 +6,7 @@
       let pkgs = import nixpkgs { inherit system; };
       in {
         default = pkgs.mkShell {
-          packages = with pkgs; [ git gh bash coreutils findutils gnugrep gawk jq rustc cargo elan ];
+          packages = with pkgs; [ git gh bash coreutils findutils gnugrep gawk jq rustc cargo elan pandoc ];
         };
       });
   };
