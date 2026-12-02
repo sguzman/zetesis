@@ -21,9 +21,14 @@ awk -F '\t' '
 ' "$registry"
 while IFS=$'\t' read -r id status title next_action || [[ -n "$id" ]]; do
   [[ "$id" == id ]] && continue
-  for f in PROBLEM.md LOG.md; do
+  for f in PROBLEM.md LOG.md PROGRESS.tsv; do
     [[ -s "problems/$id/$f" ]] || fail "missing or empty problems/$id/$f"
   done
+  awk -F '\t' '
+    BEGIN { split("intake formalization investigation verification conclusion", expected, " ") }
+    NF != 2 || $1 != expected[NR] || $2 !~ /^[01]$/ { bad=1 }
+    END { exit (bad || NR != 5) }
+  ' "problems/$id/PROGRESS.tsv" || fail "invalid progress milestones for $id"
 done < "$registry"
 shopt -s nullglob
 for d in problems/*/; do

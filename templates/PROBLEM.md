@@ -33,3 +33,7 @@ Link evidence and record failed paths, uncertainties and next action.
 ## Publication or graduation
 
 Not proposed by default. Record links, provenance and review status if approved.
+
+## Progress
+
+Maintain PROGRESS.tsv alongside this file. Progress measures completed research milestones, not mathematical difficulty or likelihood of success. Paused work requires explicit resumption.

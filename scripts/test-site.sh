@@ -14,14 +14,22 @@ rmdir problems/ZET-0001 problems/ZET-0002
 bash scripts/build-site.sh
 grep -Fq 'No questions have been published yet' _site/index.html
 mkdir -p problems/ZET-0001 problems/ZET-0002
-printf 'ZET-0001\texploring\tA & B < C\tINTERNAL_NEXT_SECRET\nZET-0002\tinbox\tINTERNAL_DRAFT_SECRET\tReview\n' >> problems/registry.tsv
+printf 'ZET-0001\tpaused\tA & B < C\tINTERNAL_NEXT_SECRET\nZET-0002\tinbox\tINTERNAL_DRAFT_SECRET\tReview\n' >> problems/registry.tsv
 for id in ZET-0001 ZET-0002; do
   printf 'INTERNAL_NOTES_SECRET\n' > "problems/$id/PROBLEM.md"
   printf 'INTERNAL_LOG_SECRET\n' > "problems/$id/LOG.md"
+  cp templates/PROGRESS.tsv "problems/$id/PROGRESS.tsv"
 done
+printf 'intake\t1\nformalization\t0\ninvestigation\t0\nverification\t0\nconclusion\t0\n' > problems/ZET-0001/PROGRESS.tsv
 printf '%s\n' '## Statement' 'A mathematical expression: $x^2+1$.' > problems/ZET-0001/PUBLIC.md
 bash scripts/build-site.sh
 grep -Fq 'A &amp; B &lt; C' _site/index.html
+grep -Fq 'Parked' _site/index.html
+grep -Fq 'Research milestones · 1/5 (20%)' _site/index.html
+grep -Fq 'Research milestones · 1/5 (20%)' _site/problems/ZET-0001/index.html
+printf 'invalid\t2\n' >> problems/ZET-0001/PROGRESS.tsv
+if bash scripts/check.sh 2>/dev/null; then echo 'Expected invalid milestones to be rejected' >&2; exit 1; fi
+sed -i '$d' problems/ZET-0001/PROGRESS.tsv
 grep -Fq '<math ' _site/problems/ZET-0001/index.html
 grep -Fq '../../style.css' _site/problems/ZET-0001/index.html
 test ! -e _site/problems/ZET-0002

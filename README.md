@@ -7,14 +7,14 @@ A question does not need academic prestige, commercial value, novelty, or a pros
 ## Start here
 
 - [Research charter and workflow](docs/RESEARCH.md)
-- [Problem registry](problems/registry.tsv) — canonical list of investigations, initially empty.
+- [Problem registry](problems/registry.tsv) — canonical list of active, parked and concluded investigations.
 - [Problem intake](templates/PROBLEM.md) and [research log](templates/LOG.md)
 - [Project state](STATUS.md) — current scope, progress and resumption instructions.
 - [Agent instructions](AGENTS.md)
 
 ## Public website
 
-[Visit the Zetesis problem archive](https://sguzman.github.io/zetesis/). The [website guide](docs/WEBSITE.md) explains owner-approved publication, local builds and deployment. Only problems with approved `PUBLIC.md` files appear on the site.
+[Visit the Zetesis problem archive](https://sguzman.github.io/zetesis/). The [website guide](docs/WEBSITE.md) explains owner-approved publication, local builds and deployment. Only problems with approved `PUBLIC.md` files appear on the site. Each has a milestone progress bar; parked entries have no obligation to resume.
 
 ## Research lifecycle
 
@@ -39,6 +39,6 @@ The structural check also runs with Bash and standard Linux utilities without Ni
 
 ## Add a problem
 
-Start with the owner's raw question, allocate the next unused ID in the registry, copy the templates into `problems/ZET-NNNN/`, and record a bounded next action. Preserve the original wording and mark ambiguous interpretations explicitly. Do not begin a new research campaign without owner authorization.
+Start with the owner's raw question, allocate the next unused ID in the registry, copy the intake, log and PROGRESS.tsv templates into `problems/ZET-NNNN/`, and record a bounded next action. Preserve the original wording and mark ambiguous interpretations explicitly. Do not begin a new research campaign without owner authorization.
 
 See [LICENSE](LICENSE) for the existing repository license.

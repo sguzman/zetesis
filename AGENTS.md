@@ -28,3 +28,7 @@ Report concise changes, links, verification and blockers. Stop when the authoriz
 ## Public website
 
 Read docs/WEBSITE.md before creating or modifying PUBLIC.md. Publish only with explicit owner approval recorded in the relevant problem log. Do not copy internal research materials or next-action fields to the site. Run bash scripts/test-site.sh and bash scripts/build-site.sh for website changes; distinguish a passing build from live deployment and human visual inspection.
+
+## Parked work and progress
+
+A paused problem is a backlog entry, never an actionable task without explicit owner resumption. Keep PROGRESS.tsv in sync with documented milestone completion; do not inflate progress or treat it as a probability of solving a problem. No deadlines are implied.

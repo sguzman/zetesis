@@ -25,3 +25,7 @@ Run from the repository:
 Open _site/index.html using a local static HTTP server if necessary. The site uses relative navigation paths and supports GitHub Pages project subpaths. All output is generated in _site and ignored by Git. CI installs Pandoc on Ubuntu; the existing Nix lock is retained for local builds.
 
 The test script uses temporary fixtures, checks publication filtering, escaping, MathML and stale-page removal, and never adds fixture problems to the real registry.
+
+## Progress and parked problems
+
+Every registered problem has PROGRESS.tsv, a five-milestone ledger; each published card and page shows completed milestones out of five. Parked (registry status paused) means no active work and no obligation to resume. Public backlog summaries may be included when the owner requests public archive visibility, without publishing full draft material or claiming novelty. Record that authorization in LOG.md.

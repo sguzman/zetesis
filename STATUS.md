@@ -4,7 +4,7 @@ Last updated: 2026-12-02.
 
 ## Scope
 
-Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. No research problem has yet been approved.
+Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. One historical question is archived; no research execution has been approved.
 
 ## Bootstrap: complete
 
@@ -25,10 +25,14 @@ The initial repository license and Lean-oriented .gitignore are preserved.
 
 ## Next authorized action
 
-Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate ZET-0001, preserve the raw curiosity, and begin formalization within the authorized scope. Empty registry is intentional; do not invent research topics.
+Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate ZET-0001, preserve the raw curiosity, and begin formalization within the authorized scope. The registry includes parked ZET-0001; do not resume without explicit owner approval.
 
 No outstanding bootstrap action. Do not start a research campaign autonomously.
 
 ## Website campaign
 
-Owner enabled GitHub Actions as the Pages source and authorized the site bootstrap. Added a static Markdown/MathML generator, responsive stylesheet, publication opt-in, fixture tests and Pages workflow. The initial fixture test failed because cleanup removed problems/README.md; fixed in c252d8811e76786b7c0e4dee46b5f64ab7757d12. [Website build, fixture tests and Pages deployment passed](https://github.com/sguzman/zetesis/actions/runs/46908949584) for that commit. Deployment environment URL: https://sguzman.github.io/zetesis/. Owner verified the deployed homepage visually on 2026-12-02 and approved its appearance. Screenshots show the archive, empty state, about section and footer. Individual populated problem pages and dark mode have not been visually inspected; fixture tests passed. No approved problems or public statements yet. Website bootstrap and owner homepage QA are complete. Next: owner supplies a curiosity; conceptualize and formalize it, agree on a bounded research plan, then iterate. Do not add research topics or further features without authorization.
+Owner enabled GitHub Actions as the Pages source and authorized the site bootstrap. Added a static Markdown/MathML generator, responsive stylesheet, publication opt-in, fixture tests and Pages workflow. The initial fixture test failed because cleanup removed problems/README.md; fixed in c252d8811e76786b7c0e4dee46b5f64ab7757d12. [Website build, fixture tests and Pages deployment passed](https://github.com/sguzman/zetesis/actions/runs/46908949584) for that commit. Deployment environment URL: https://sguzman.github.io/zetesis/. Owner verified the deployed homepage visually on 2026-12-02 and approved its appearance. Screenshots show the archive, empty state, about section and footer. Individual populated problem pages and dark mode have not been visually inspected; fixture tests passed. No active research campaign. Website bootstrap and owner homepage QA are complete. Next: owner supplies or explicitly resumes a curiosity; conceptualize and formalize it, agree on a bounded research plan, then iterate. Do not add research topics or further features without authorization.
+
+## Parked inventory — 2026-12-02
+
+ZET-0001 Truth as Process: original 2021 source preserved, preliminary intake documented, 1/5 milestones complete. Parked by owner. No active research, no automatic resumption. Added per-problem progress display and public backlog summary at owner's request. Deployment verification pending; check Pages CI before claiming the live site reflects this change.
