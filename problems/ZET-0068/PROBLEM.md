@@ -1,10 +1,10 @@
 # ZET-0068 — External-Activity-Indexed Currency Networks
 
-- Status: formalizing (Campaign A bootstrap; awaiting explicit Medium resume).
+- Status: exploring (Campaign A; A01 complete, A02 ready).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: 2026-12-02 selected ZET-0068 for bounded research iteration; High setup now, Campaign A execution on explicit Medium resume. No production implementation, external APIs, real funds or launch.
-- Next action: A01 — freeze and reconcile the reference specification on Medium resume.
+- Next action: A02 — implement and execute the bounded reference evaluator against A-v1 fixtures.
 - Research budget: CPU-only bounded synthetic analysis as defined in CAMPAIGN.md; no paid resources.
 
 ## Original intuition (verbatim)
@@ -45,7 +45,7 @@ External data can be unavailable, revised, incomplete or manipulated. Artificial
 
 ## Research status
 
-Active formalization campaign prepared; intake milestone only. This is an AI-assisted candidate model, not a launched cryptocurrency, investment product, or verified monetary mechanism. No APIs, data, consensus protocols, economic outcomes, or executable tests have been researched or tested in the bootstrap.
+Campaign A reference specification frozen; intake and formalization milestones complete. This is an AI-assisted candidate model, not a launched cryptocurrency, investment product, or verified monetary mechanism. No APIs, data, consensus protocols, economic outcomes, or executable tests have been researched or tested in the bootstrap.
 
 ## Original candidate first bounded task (refined by Campaign A)
 
@@ -54,3 +54,7 @@ Specify a synthetic observation record with three channels and two periods, a cl
 ## Active campaign and handoff
 
 [Campaign A](CAMPAIGN.md) defines the bounded question, acceptance criteria and future non-authorized paths. [MODEL.md](MODEL.md) is the provisional baseline, [QUEUE.tsv](QUEUE.tsv) the next work, [CLAIMS.tsv](CLAIMS.tsv) the candidate obligations, [TEST-VECTORS.tsv](TEST-VECTORS.tsv) unexecuted expectations, and [HANDOFF.md](HANDOFF.md) the Medium resumption procedure. These supersede the original candidate task; no other question is resumed.
+
+## A01 specification freeze
+
+[SPEC-v1.md](SPEC-v1.md) is the authoritative experimental baseline; MODEL.md is the preserved A-v0 proposal. [FIXTURES-v1.md](FIXTURES-v1.md) specifies the original 20 and 20 additional expected cases. No executable test or proof has been performed. No claim has advanced to verified.

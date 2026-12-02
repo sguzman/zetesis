@@ -1,6 +1,6 @@
 id	kind	statement	conditions	status	evidence
 C001	candidate invariant	Nonnegative integer allocations sum to target issuance M.	Complete valid snapshot; either policy; exact arithmetic; defined rounding.	unverified	-
-C002	candidate invariant	Finalized all-zero activity settles with no issuance; incomplete or conflicting snapshot cannot settle.	Reference v0 domain and completeness rule.	unverified	-
+C002	candidate invariant	Finalized all-zero activity settles with no issuance; incomplete or conflicting snapshot cannot settle.	Reference A-v1 domain and completeness rule.	unverified	-
 C003	candidate invariant	Allocation is independent of record ingestion order and repeat calculation.	Canonical identity, exact arithmetic, deterministic tie order.	unverified	-
 C004	candidate invariant	Exact settlement replay and changed-version replay cannot increase supply again.	Unique settlement key and atomic state transition; baseline no corrections.	unverified	-
 C005	candidate property	Scaling every positive-total count by the same positive integer leaves fixed-budget allocations unchanged.	Same cohort/order and B; values within arithmetic domain.	unverified	-

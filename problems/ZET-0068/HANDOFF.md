@@ -18,3 +18,7 @@ The local assistant execution environment was checked during bootstrap: rustc, c
 - Stop at A06 even if the conclusion is negative or unresolved. No forced proof, no token launch.
 
 No new research has been performed by this bootstrap. Twenty test vectors are written expectations, ten claim rows are unverified/deferred. The only active topic is ZET-0068.
+
+## Current checkpoint — A01 complete
+
+Use SPEC-v1.md rather than MODEL.md for implementation. Read FIXTURES-v1.md and original TEST-VECTORS.tsv. A02 is ready; 40 expected cases, zero executed; no claim verified. A-v0 and original motivation preserved. Do not reinterpret the earlier resume command as restarting A01. Proceed on next explicit continuation.

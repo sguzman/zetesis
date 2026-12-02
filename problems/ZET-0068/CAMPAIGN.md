@@ -53,3 +53,7 @@ Progress remains the existing five milestones: intake is done; formalization clo
 ## Immediate next action
 
 A01: on explicit Medium resume, check this provisional MODEL.md against the original intuition, freeze version A-v1 or document narrowly scoped changes, and reconcile the acceptance fixtures. Record all definitions as stipulations, not findings. No coding before this step's acceptance conditions are satisfied.
+
+## A01 checkpoint
+
+The owner resumed on 2026-12-02. A01 completed with SPEC-v1.md and FIXTURES-v1.md. MODEL.md remains historical A-v0. The next package is A02; QUEUE.tsv is authoritative for task state. No other campaign authorized.

@@ -30,4 +30,4 @@ External data can be unavailable, revised, incomplete or manipulated. Artificial
 
 ## Research status
 
-In formulation: a bounded first campaign is prepared to study synthetic observation records, deterministic allocation, two issuance rules, and their accounting and incentive properties. No production network, external platform integration, proof, experiment, or economic validation has been completed. The initial model and expected examples are provisional. Intake alone is complete; actual research begins on explicit resumption.
+Under investigation: the first campaign's synthetic reference specification has been frozen. It compares fixed-budget and linear activity-dependent issuance, uses exact integer allocation with deterministic rounding, distinguishes incomplete data from observed zeros, and specifies replay-safe settlement as an abstract atomic transition. Forty acceptance cases are specified but not yet executed. Intake and formalization are complete; no proof, experiment, production network, external platform integration, or economic validation has been completed.
