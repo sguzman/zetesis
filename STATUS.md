@@ -4,7 +4,7 @@ Last updated: 2026-12-02.
 
 ## Scope
 
-Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. One historical question is archived; no research execution has been approved.
+Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. Two historical questions are archived; no research execution has been approved.
 
 ## Bootstrap: complete
 
@@ -21,11 +21,11 @@ The initial repository license and Lean-oriented .gitignore are preserved.
 - Remote bootstrap tree and validator commit confirmed on main.
 - [GitHub Actions structural check passed](https://github.com/sguzman/zetesis/actions/runs/46902889092) at commit `948f1fe13a764dec83bda70563a4abb9871de06b`.
 - Historical local validator fixture-test claim is not independently substantiated by the recorded tool actions; rely on the linked passing CI run.
-- Nix shell uses Lemora's existing nixos-26.05 lock; actual Nix evaluation and shell startup remain unverified because Nix was unavailable in the testing environment. No mathematical claims, proof builds, or experiment results exist yet.
+- Nix shell uses Lemora's existing nixos-26.05 lock; actual Nix evaluation and shell startup remain unverified because Nix was unavailable in the testing environment. No checked Lean proofs or executable research experiment results exist yet.
 
 ## Next authorized action
 
-Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate ZET-0001, preserve the raw curiosity, and begin formalization within the authorized scope. The registry includes parked ZET-0001; do not resume without explicit owner approval.
+Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. Both ZET-0001 and ZET-0002 are parked; do not resume without explicit owner approval.
 
 No outstanding bootstrap action. Do not start a research campaign autonomously.
 
@@ -36,3 +36,5 @@ Owner enabled GitHub Actions as the Pages source and authorized the site bootstr
 ## Parked inventory — 2026-12-02
 
 ZET-0001 Truth as Process: original 2021 source preserved, preliminary intake documented, 1/5 milestones complete. Parked by owner. No active research, no automatic resumption. Added per-problem progress display and public backlog summary at owner's request. [Structural CI](https://github.com/sguzman/zetesis/actions/runs/46921784888) and [website fixture tests, build and Pages deployment](https://github.com/sguzman/zetesis/actions/runs/46921784875) succeeded at commit 38ad5ea7c5245786110c72a2e11851e79237a61f. The copied original manuscript blob matches the source. Populated page visual inspection remains optional; no active research or other authorized tasks remain.
+
+ZET-0002 Iterated Function Algebra: historical manuscript preserved, preliminary valid formulas and failed claims documented in ASSESSMENT.md (including explicit quadratic and tetration counterexamples), 1/5 milestones complete. Parked by owner, no research authorized. Website summary included under the established public backlog workflow. Structural CI and Pages deployment for this intake pending verification.
