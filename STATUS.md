@@ -4,7 +4,7 @@ Last updated: 2026-12-02.
 
 ## Scope
 
-Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. Two historical papers, eighteen historical-note candidates, and nine new draft candidates are archived; no research execution has been approved.
+Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. Two historical papers, eighteen historical math-note candidates, nine new mathematical drafts, and four historical CS-note drafts are archived; no research execution has been approved.
 
 ## Bootstrap: complete
 
@@ -25,7 +25,7 @@ The initial repository license and Lean-oriented .gitignore are preserved.
 
 ## Next authorized action
 
-Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All twenty-nine registered problems are parked; do not resume without explicit owner approval.
+Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All thirty-three registered problems are parked; do not resume without explicit owner approval.
 
 No outstanding bootstrap action. Do not start a research campaign autonomously.
 
@@ -45,4 +45,8 @@ ZET-0002 Iterated Function Algebra: historical manuscript preserved, preliminary
 
 ## New idea intake — 2026-12-02
 
-[New notes and catalog](audit/2026-12-02-new-ideas/README.md): 13 new intuitions preserved, nine new parked drafts ZET-0021–ZET-0029, one linked to ZET-0006. All 29 investigations parked at intake 1/5. Earlier eighteen website drafts approved for publication later by owner; defer until after new idea intake as requested. New nine drafts not approved for website publication. Only two public problem pages remain. No formal proofs, experiments or research execution. Persistence, structural CI and deployment verification pending.
+[New notes and catalog](audit/2026-12-02-new-ideas/README.md): 13 new intuitions preserved, nine new parked drafts ZET-0021–ZET-0029, one linked to ZET-0006. All 29 investigations parked at intake 1/5. Earlier eighteen website drafts approved for publication later by owner; defer until after new idea intake as requested. New nine drafts not approved for website publication. Only two public problem pages remain. No formal proofs, experiments or research execution. Remote intake persistence and thirteen idea mappings verified at 458f2c018cae256874d3d0e803584b78c79cd1c5; [structural CI](https://github.com/sguzman/zetesis/actions/runs/46934703672) and [Pages workflow](https://github.com/sguzman/zetesis/actions/runs/46934703670) completed successfully.
+
+## Historical CS-note audit — 2026-12-02
+
+[CS audit catalog](audit/2026-12-02-cs-notes/README.md): eight notes from articles/notes/cs.md, four new parked candidates ZET-0030–ZET-0033, all at intake 1/5. All 33 problems parked. No research execution authorized. Owner explicitly requested delaying publication while collecting more ideas; retain all 31 candidate pages as drafts, with only two previously published pages. Persistence and CI verification pending for this batch.

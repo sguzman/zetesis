@@ -1,0 +1,9 @@
+idea_id	problem_id	status	original_text
+CS001	ZET-0030	parked	Rust compiler macro that imports file resources so that comptime optimizations can be done
+CS002	ZET-0030	parked	Defining grammars for data files (JSON, CSV, HTTP Request) and slurping data into file (failing on bad parse)
+CS003	ZET-0030	parked	Rust compiler macro that imports HTTP requests into source code for comptime optimizations
+CS004	ZET-0031	parked	Splitting compile time into compile_n generations for further optimization
+CS005	ZET-0031	parked	Pre-runtime compile time vs Pre-written compile time
+CS006	ZET-0032	parked	Using smart and comprehensive compiler to verify integrity of runetime process
+CS007	ZET-0033	parked	Meta programming language environment for types
+CS008	ZET-0033	parked	Type theoretical environment to model the type dynamics of other programming languages
