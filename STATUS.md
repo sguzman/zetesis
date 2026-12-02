@@ -35,4 +35,4 @@ Owner enabled GitHub Actions as the Pages source and authorized the site bootstr
 
 ## Parked inventory — 2026-12-02
 
-ZET-0001 Truth as Process: original 2021 source preserved, preliminary intake documented, 1/5 milestones complete. Parked by owner. No active research, no automatic resumption. Added per-problem progress display and public backlog summary at owner's request. Deployment verification pending; check Pages CI before claiming the live site reflects this change.
+ZET-0001 Truth as Process: original 2021 source preserved, preliminary intake documented, 1/5 milestones complete. Parked by owner. No active research, no automatic resumption. Added per-problem progress display and public backlog summary at owner's request. [Structural CI](https://github.com/sguzman/zetesis/actions/runs/46921784888) and [website fixture tests, build and Pages deployment](https://github.com/sguzman/zetesis/actions/runs/46921784875) succeeded at commit 38ad5ea7c5245786110c72a2e11851e79237a61f. The copied original manuscript blob matches the source. Populated page visual inspection remains optional; no active research or other authorized tasks remain.
