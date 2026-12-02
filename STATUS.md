@@ -4,7 +4,7 @@ Last updated: 2026-12-02.
 
 ## Scope
 
-Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. Two historical papers, eighteen historical math-note candidates, nine new mathematical drafts, and four historical CS-note drafts are archived; no research execution has been approved.
+Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. Two historical papers, eighteen historical math-note candidates, nine new mathematical drafts, four historical CS-note drafts, and thirty-one historical treatise-title drafts are archived; no research execution has been approved.
 
 ## Bootstrap: complete
 
@@ -25,7 +25,7 @@ The initial repository license and Lean-oriented .gitignore are preserved.
 
 ## Next authorized action
 
-Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All thirty-three registered problems are parked; do not resume without explicit owner approval.
+Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All sixty-four registered problems are parked; do not resume without explicit owner approval.
 
 No outstanding bootstrap action. Do not start a research campaign autonomously.
 
@@ -50,3 +50,7 @@ ZET-0002 Iterated Function Algebra: historical manuscript preserved, preliminary
 ## Historical CS-note audit — 2026-12-02
 
 [CS audit catalog](audit/2026-12-02-cs-notes/README.md): eight notes from articles/notes/cs.md, four new parked candidates ZET-0030–ZET-0033, all at intake 1/5. All 33 problems parked. No research execution authorized. Owner explicitly requested delaying publication while collecting more ideas; retain all 31 candidate pages as drafts, with only two previously published pages. Remote commit 8ca7578b8f9d5bffb3269bb558a7b367e6fecc44 verified; original CS blob matches source, all eight unique idea IDs map to valid problems, all 33 registered problems are parked with required files, and 31 candidate summaries remain drafts. [Structural CI](https://github.com/sguzman/zetesis/actions/runs/46935499363) and [website build, fixture checks and deployment](https://github.com/sguzman/zetesis/actions/runs/46935499347) succeeded. CS audit complete. The separate treatise.md collection was located but not audited; await explicit authorization. Website publication remains deferred as requested.
+
+## Historical treatise-title audit — 2026-12-02
+
+[Audit catalog](audit/2026-12-02-treatise-notes/README.md) and [complete disposition ledger](audit/2026-12-02-treatise-notes/ideas.tsv): 189 source titles indexed at immutable original commit; 113 mapped to 31 new parked candidates ZET-0034–ZET-0064. All 64 problems remain parked, 62 candidate pages remain drafts. Original selected titles preserved, nonselected titles retained in immutable source without duplicating unrelated material. New models are agent proposals, not verified source assertions or empirical claims. Owner authorized broad formalizable intake only; no research execution, external publication or data collection. Website publication remains deferred. Remote persistence and CI verification pending.

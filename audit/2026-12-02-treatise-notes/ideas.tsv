@@ -1,0 +1,190 @@
+idea_id	source_line	source_checkbox	disposition	problem_id	assessment
+T001	5	X	existing	ZET-0001	Related to existing parked problem; no resumption.
+T002	6	X	existing-essay-out-of-scope	-	Marked completed in the source; essay content not reviewed here.
+T003	7	X	existing-essay-out-of-scope	-	Marked completed in the source; essay content not reviewed here.
+T004	8	X	existing	ZET-0002	Related to existing parked problem; no resumption.
+T005	9	X	existing-essay-out-of-scope	-	Marked completed in the source; essay content not reviewed here.
+T006	10	X	candidate	ZET-0039	Source motivation; formal question is a proposed reconstruction.
+T007	11	 	existing	ZET-0020	Related to existing parked problem; no resumption.
+T008	12	 	existing	ZET-0001	Related to existing parked problem; no resumption.
+T009	13	 	candidate	ZET-0063	Source motivation; formal question is a proposed reconstruction.
+T010	14	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T011	15	 	candidate	ZET-0035	Source motivation; formal question is a proposed reconstruction.
+T012	16	 	candidate	ZET-0037	Source motivation; formal question is a proposed reconstruction.
+T013	17	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T014	18	 	candidate	ZET-0034	Source motivation; formal question is a proposed reconstruction.
+T015	19	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T016	20	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T017	21	 	candidate	ZET-0039	Source motivation; formal question is a proposed reconstruction.
+T018	22	 	candidate	ZET-0034	Source motivation; formal question is a proposed reconstruction.
+T019	23	 	candidate	ZET-0034	Source motivation; formal question is a proposed reconstruction.
+T020	24	 	candidate	ZET-0036	Source motivation; formal question is a proposed reconstruction.
+T021	25	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T022	26	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T023	27	 	existing	ZET-0016	Compression analogy linked to ZET-0016; meaning of derivative objects and ratio remains unclear.
+T024	28	 	candidate	ZET-0037	Source motivation; formal question is a proposed reconstruction.
+T025	29	 	existing	ZET-0006	Related to existing parked problem; no resumption.
+T026	30	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T027	31	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T028	32	 	known	ZET-0013	Identity e^x=x^(x/log x) for x>0, x≠1; already noted in historical math audit.
+T029	33	 	candidate	ZET-0038	Source motivation; formal question is a proposed reconstruction.
+T030	34	 	candidate	ZET-0038	Source motivation; formal question is a proposed reconstruction.
+T031	35	 	candidate	ZET-0038	Source motivation; formal question is a proposed reconstruction.
+T032	36	 	candidate	ZET-0038	Source motivation; formal question is a proposed reconstruction.
+T033	37	 	candidate	ZET-0038	Source motivation; formal question is a proposed reconstruction.
+T034	38	 	empirical-deferred	-	Human-factors topic; already recorded in M070, no new bounded study.
+T035	39	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.
+T036	40	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.
+T037	41	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T038	42	 	candidate	ZET-0039	Source motivation; formal question is a proposed reconstruction.
+T039	43	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T040	44	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T041	45	 	candidate	ZET-0064	Source motivation; formal question is a proposed reconstruction.
+T042	46	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T043	47	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T044	48	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T045	49	 	out-of-scope-or-undefined	-	Named-person/cultural topic; not needed for a bounded anonymous mathematical model.
+T046	50	 	out-of-scope-or-undefined	-	Named-person/cultural topic; not needed for a bounded anonymous mathematical model.
+T047	51	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T048	52	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.
+T049	53	 	candidate	ZET-0061	Source motivation; formal question is a proposed reconstruction.
+T050	54	 	candidate	ZET-0061	Source motivation; formal question is a proposed reconstruction.
+T051	55	 	candidate	ZET-0061	Source motivation; formal question is a proposed reconstruction.
+T052	56	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T053	57	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.
+T054	58	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T055	59	 	candidate	ZET-0041	Source motivation; formal question is a proposed reconstruction.
+T056	60	 	candidate	ZET-0042	Source motivation; formal question is a proposed reconstruction.
+T057	61	 	candidate	ZET-0052	Source motivation; formal question is a proposed reconstruction.
+T058	62	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T059	63	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T060	64	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T061	65	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T062	66	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.
+T063	67	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T064	68	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T065	69	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T066	70	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T067	71	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T068	72	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T069	73	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T070	74	 	candidate	ZET-0044	Source motivation; formal question is a proposed reconstruction.
+T071	75	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T072	76	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T073	77	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T074	78	 	candidate	ZET-0045	Source motivation; formal question is a proposed reconstruction.
+T075	79	 	candidate	ZET-0045	Source motivation; formal question is a proposed reconstruction.
+T076	80	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T077	81	 	candidate	ZET-0046	Source motivation; formal question is a proposed reconstruction.
+T078	82	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T079	83	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T080	84	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T081	85	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T082	86	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T083	87	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.
+T084	88	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T085	89	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T086	90	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T087	91	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T088	92	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T089	93	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T090	94	 	candidate	ZET-0047	Source motivation; formal question is a proposed reconstruction.
+T091	95	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T092	96	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T093	97	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T094	98	 	candidate	ZET-0039	Source motivation; formal question is a proposed reconstruction.
+T095	99	 	conceptual-deferred	-	Conceptual or pedagogical theme without a sufficiently defined target question in title.
+T096	100	 	candidate	ZET-0048	Source motivation; formal question is a proposed reconstruction.
+T097	101	 	candidate	ZET-0048	Source motivation; formal question is a proposed reconstruction.
+T098	102	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T099	103	 	candidate	ZET-0049	Source motivation; formal question is a proposed reconstruction.
+T100	104	 	candidate	ZET-0049	Source motivation; formal question is a proposed reconstruction.
+T101	105	 	candidate	ZET-0049	Source motivation; formal question is a proposed reconstruction.
+T102	106	 	candidate	ZET-0063	Source motivation; formal question is a proposed reconstruction.
+T103	107	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T104	108	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T105	109	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T106	110	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T107	111	 	candidate	ZET-0049	Source motivation; formal question is a proposed reconstruction.
+T108	112	 	candidate	ZET-0049	Source motivation; formal question is a proposed reconstruction.
+T109	113	 	candidate	ZET-0055	Source motivation; formal question is a proposed reconstruction.
+T110	114	 	candidate	ZET-0055	Source motivation; formal question is a proposed reconstruction.
+T111	115	 	candidate	ZET-0041	Source motivation; formal question is a proposed reconstruction.
+T112	116	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T113	117	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T114	118	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T115	119	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T116	120	 	candidate	ZET-0050	Source motivation; formal question is a proposed reconstruction.
+T117	121	 	candidate	ZET-0050	Source motivation; formal question is a proposed reconstruction.
+T118	122	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T119	123	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T120	124	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T121	125	 	candidate	ZET-0044	Source motivation; formal question is a proposed reconstruction.
+T122	126	 	candidate	ZET-0064	Source motivation; formal question is a proposed reconstruction.
+T123	127	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T124	128	 	candidate	ZET-0047	Source motivation; formal question is a proposed reconstruction.
+T125	129	 	candidate	ZET-0047	Source motivation; formal question is a proposed reconstruction.
+T126	130	 	candidate	ZET-0045	Source motivation; formal question is a proposed reconstruction.
+T127	131	 	candidate	ZET-0045	Source motivation; formal question is a proposed reconstruction.
+T128	132	 	candidate	ZET-0045	Source motivation; formal question is a proposed reconstruction.
+T129	133	 	candidate	ZET-0062	Source motivation; formal question is a proposed reconstruction.
+T130	134	 	candidate	ZET-0062	Source motivation; formal question is a proposed reconstruction.
+T131	135	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T132	136	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T133	137	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T134	138	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T135	139	 	candidate	ZET-0041	Source motivation; formal question is a proposed reconstruction.
+T136	140	 	candidate	ZET-0041	Source motivation; formal question is a proposed reconstruction.
+T137	141	 	candidate	ZET-0052	Source motivation; formal question is a proposed reconstruction.
+T138	142	 	candidate	ZET-0052	Source motivation; formal question is a proposed reconstruction.
+T139	143	 	candidate	ZET-0052	Source motivation; formal question is a proposed reconstruction.
+T140	144	 	candidate	ZET-0052	Source motivation; formal question is a proposed reconstruction.
+T141	145	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T142	146	 	candidate	ZET-0053	Source motivation; formal question is a proposed reconstruction.
+T143	147	 	candidate	ZET-0053	Source motivation; formal question is a proposed reconstruction.
+T144	148	 	candidate	ZET-0054	Source motivation; formal question is a proposed reconstruction.
+T145	149	 	candidate	ZET-0055	Source motivation; formal question is a proposed reconstruction.
+T146	150	 	candidate	ZET-0055	Source motivation; formal question is a proposed reconstruction.
+T147	151	 	candidate	ZET-0036	Source motivation; formal question is a proposed reconstruction.
+T148	152	 	candidate	ZET-0037	Source motivation; formal question is a proposed reconstruction.
+T149	153	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T150	154	 	candidate	ZET-0049	Source motivation; formal question is a proposed reconstruction.
+T151	155	 	candidate	ZET-0056	Source motivation; formal question is a proposed reconstruction.
+T152	156	 	candidate	ZET-0056	Source motivation; formal question is a proposed reconstruction.
+T153	157	 	candidate	ZET-0056	Source motivation; formal question is a proposed reconstruction.
+T154	158	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T155	159	 	candidate	ZET-0057	Source motivation; formal question is a proposed reconstruction.
+T156	160	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T157	161	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T158	162	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T159	163	 	candidate	ZET-0058	Source motivation; formal question is a proposed reconstruction.
+T160	164	 	candidate	ZET-0058	Source motivation; formal question is a proposed reconstruction.
+T161	165	 	candidate	ZET-0058	Source motivation; formal question is a proposed reconstruction.
+T162	166	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T163	167	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T164	168	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T165	169	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T166	170	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T167	171	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T168	172	 	candidate	ZET-0043	Source motivation; formal question is a proposed reconstruction.
+T169	173	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T170	174	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T171	175	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T172	176	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T173	177	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T174	178	 	candidate	ZET-0059	Source motivation; formal question is a proposed reconstruction.
+T175	179	 	candidate	ZET-0060	Source motivation; formal question is a proposed reconstruction.
+T176	180	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T177	181	 	out-of-scope-or-undefined	-	Essay, cultural/political/normative topic or underspecified metaphor; not converted into a formal research problem on title alone.
+T178	182	 	empirical-deferred	-	No bounded empirical question, measurement model or evidence supplied; do not assume historical characterization.
+T179	183	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.
+T180	184	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T181	185	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T182	186	 	candidate	ZET-0062	Source motivation; formal question is a proposed reconstruction.
+T183	187	 	candidate	ZET-0062	Source motivation; formal question is a proposed reconstruction.
+T184	188	 	candidate	ZET-0051	Source motivation; formal question is a proposed reconstruction.
+T185	189	 	candidate	ZET-0062	Source motivation; formal question is a proposed reconstruction.
+T186	190	 	candidate	ZET-0062	Source motivation; formal question is a proposed reconstruction.
+T187	191	 	candidate	ZET-0039	Source motivation; formal question is a proposed reconstruction.
+T188	192	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.
+T189	193	 	candidate	ZET-0040	Source motivation; formal question is a proposed reconstruction.

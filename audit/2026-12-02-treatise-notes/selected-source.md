@@ -1,0 +1,123 @@
+# Selected original treatise titles
+
+Source: [exact original](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/treatise.md) at blob 1c44dd59b14151bf8aa368051b43a70ed6b49c13. Only selected relevant titles reproduced here; excluded titles remain in the original, indexed by stable ID and line in ideas.tsv. Checkbox state is historical, not research progress.
+
+- T001: [X] truth as a process
+- T004: [X] Syntax of Closed Form Polynomial Iteration
+- T006: [X] Aggression as Strategic Iteration
+- T007: [ ] interpration-agnostic interpretation of algebraic equations
+- T008: [ ] infinity as intractibility of domain specific toolset
+- T009: [ ] non-naive interpretation of recursion to offer halting-proof encoding of infinite recursion
+- T011: [ ] logic as justified cause and effect
+- T012: [ ] symbols as ambiguity circumscription
+- T014: [ ] Banality of epistomology (books are interchangeable in knowledge content because wisdom is fungible)
+- T016: [ ] Defending elitism (elitist tendencies is part of human nature)
+- T017: [ ] Using only carrots to persuade (reference the book *Europe Undivided* for arguments of success)
+- T018: [ ] Commutativity as Fungibility
+- T019: [ ] Towards an Algebra of the Fungible
+- T020: [ ] Super axiom and the axiom of choice
+- T023: [ ] 1 as information compression ratio for derivative algebraic objects
+- T024: [ ] Objects that contain their own pedagogy
+- T025: [ ] Applying the theory of semigroups of bounded linear operators to the collatz conjecture
+- T029: [ ] Interpretating mathematic results narrowly vs. Unbounded expansive interpretations
+- T030: [ ] Innovation ennervates more innovation by establishing as a platform speculative research for future researchers to scaffold off of
+- T031: [ ] Using number of open math problems as the strength of current formalisms
+- T032: [ ] Predicting the speculative turn of mathematics given competition from computer science that exclusively focuses on utility and function
+- T033: [ ] Mathematics as an anti-normal science in the thomas kuhn sense
+- T035: [ ] Critical Progress Theory
+- T036: [ ] Critical Progressive Theory
+- T038: [ ] The problem with "Win at all Costs" politics
+- T041: [ ] Parasocial relationships in context: what can replace parasocial relationships?
+- T048: [ ] Outlining the contours of the utopia
+- T049: [ ] Utopic lore: battling boredom
+- T050: [ ] Boredom as the pre-eminent concern of liberal societies
+- T051: [ ] The inescapability of the hedonism treadmill
+- T053: [ ] Tolerable dysfunction as political praxis: democracy and neo-liberalism as "good enough" for now but eyeing innovative improvements
+- T055: [ ] How to measure the impact of speculative volumes on security prices
+- T056: [ ] Rumor-proof finances through comprehensive transparency
+- T057: [ ] Hostile ignorance. Weaponizing silence for political currency. Example: Communists never undertaking a systematic analysis of the fall of the USSR
+- T059: [ ] Manager Chauvanism
+- T062: [ ] Political Dynamics: Studying and categorizing political ideology and innovations
+- T067: [ ] Histrionics as cultural praxis
+- T069: [ ] Political topologies and the politics of institutional capture
+- T070: [ ] "Socialism for the rich": Understanding the micro-phenomena of socialism by subsidy
+- T074: [ ] Producer Market vs. Consumer Market
+- T075: [ ] Markets defined by their audience
+- T077: [ ] Recessive genes meeting as survival of genetic unit across adversarial and hostile terrain
+- T083: [ ] Cultural progression as formal indeterminism by design
+- T085: [ ] Working Class Aristocracy
+- T087: [ ] Elite Progressivism vs. Proletarian Progressivism
+- T089: [ ] Managerialism as Formalized Rent Seeking
+- T090: [ ] brain layout as computation modules and consciousness as another module
+- T094: [ ] Charisma as resource-specific aggression
+- T096: [ ] Anti-cheat software and adversarial interfaces
+- T097: [ ] Adversarial domains
+- T098: [ ] Politics as elite competition and intrigue
+- T099: [ ] Video game economies
+- T100: [ ] Interconnectedness of video game economies
+- T101: [ ] Real economy as summation of smaller economies
+- T102: [ ] Fastened recursive anchor points
+- T104: [ ] Conservative politics as preserving hierarchies
+- T105: [ ] Calvacade of ever-more tyrannical managers
+- T106: [ ] Economy as satisfying elite desires
+- T107: [ ] Axie Infinity: Extractive software
+- T108: [ ] Extractive economic regimes
+- T109: [ ] Symbolic analysis and computational regimes
+- T110: [ ] Computation regimes as semantic universes
+- T111: [ ] Stock price movement as summation of all speculative regimes at play
+- T114: [ ] The Great Flattening: the fall of the our dear elites
+- T115: [ ] The fall of the mangerial elite expert state
+- T116: [ ] Debt is not the issue: forcing repayment is
+- T117: [ ] Alternative debt: no repayment but virtual power accrues to the lender
+- T119: [ ] Contradiction of the expert state in the age of AI
+- T120: [ ] Elite index: measuring the strength and entrenchment of the elite
+- T121: [ ] Taxes as a symbolic act
+- T122: [ ] Parasocial as a necessity
+- T123: [ ] Semantic drift: the word itch (from intransitive to transitive) as an example
+- T124: [ ] Neuron as a biological unit of computation
+- T125: [ ] Neurons as computation in an adversarial environment
+- T126: [ ] Producer prices vs consumer prices
+- T127: [ ] Producer purchasing power vs consumer purchasing power
+- T128: [ ] Producer inflation vs consumer inflation
+- T129: [ ] Research by headlines
+- T130: [ ] Research by entries
+- T135: [ ] Iterative speculation
+- T136: [ ] Speculative horizon
+- T137: [ ] Truth regimes
+- T138: [ ] Truth regime entrenchment
+- T139: [ ] Truth regime as an amalgamation of schools of thought
+- T140: [ ] De-schooling truth regimes
+- T142: [ ] Dependent type theory for safety: create array index type from array + Length type
+- T143: [ ] Granular type theory: enabling granular type safety incrementally
+- T144: [ ] Incremental topological microservices
+- T145: [ ] Structural-fication of functional programming
+- T146: [ ] Modern functional programming as a species of functional programming
+- T147: [ ] Study of imposing structure on sets as Structure theory: from sets to hilbert spaces
+- T148: [ ] Numbers as evidence of computation
+- T150: [ ] Decentralized Socialism
+- T151: [ ] Modeling chemical dynamics with lambda calculus
+- T152: [ ] Modeling chemical structure with lambda calculus
+- T153: [ ] Modeling chemical reactions with game of life
+- T155: [ ] The topology of computation
+- T159: [ ] "Simp for thee but not for me": A study in game theoritical semiotics
+- T160: [ ] Abstract game theory
+- T161: [ ] Game theory applied to Academia Arena
+- T168: [ ] Elite chaunvanism
+- T169: [ ] Elite Chauvanistic Register #1
+- T170: [ ] Histrionic Polemic Register #1
+- T171: [ ] Linguistic Pragmatic Register Theory
+- T172: [ ] Linguistic Pragmatic Taxonomy
+- T174: [ ] Proof Assistants as granular logical computation
+- T175: [ ] Sound through ears as delta stimuli; sight through eyes as continuous "on" stimuli
+- T176: [ ] Analytic languages as rendering words to be more operational
+- T179: [ ] Success is their downfall: Forecasting downstream consequences of political unfeasible programs
+- T180: [ ] Proper nouns with set-like semantics
+- T181: [ ] Common nouns as anonymous entities
+- T182: [ ] Nomadic Intellectualism
+- T183: [ ] Sedentary Intellectualism
+- T184: [ ] Pragmatic as the receiving end of a socially conscious semantic delivery and my register theory as the delivery mechanism
+- T185: [ ] Intellectual scoping
+- T186: [ ] Intellectual scoping as a sign of intellectual maturity
+- T187: [ ] Culture warriors: In search of casus belli
+- T188: [ ] Incremental Utopia
+- T189: [ ] Utopia achieved through incremental commutative utopic operators
