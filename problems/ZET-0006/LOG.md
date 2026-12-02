@@ -7,3 +7,7 @@
 - Owner approved the audit and curated backlog; this does not authorize research execution or establish novelty.
 - No external literature audit, Lean checks, experiments or formal research performed.
 - Intake milestone complete. Parked. Explicit owner resumption required.
+
+## 2026-12-02 — Additional kernel intuition
+
+Linked N010 from the new notes to the existing Collatz operator investigation and recorded a deterministic transition-kernel interpretation. Intake addition only; no active research or progress change.

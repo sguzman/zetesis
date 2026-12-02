@@ -39,3 +39,9 @@ If resumed, confirm the intended question and scope, audit the literature, and a
 ## Progress and disposition
 
 Historical intake complete (1/5 milestones). Formalization, investigation, verification and conclusion not started. Parked indefinitely; no obligation to resume.
+
+## Additional intake — 2026-12-02
+
+- N010: a kernel or operator representing collatz evolution
+
+This is directly within the existing problem, not a new investigation. For the absorbing Collatz map T, the transition kernel is K(m,A)=1_A(T(m)) on N, or K(m,n)=1 if n=T(m), 0 otherwise, relative to counting measure. Uφ(m)=∑_n K(m,n)φ(n)=φ(T(m)); n-step evolution and stopping-time survival sums are already the proposed subject. See [ZET-0028](../ZET-0028/PROBLEM.md) for the general construction. No Collatz proof or computational advantage follows simply by expressing the iteration as a kernel. Remains parked; milestone unchanged.

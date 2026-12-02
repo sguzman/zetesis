@@ -8,6 +8,7 @@ A question does not need academic prestige, commercial value, novelty, or a pros
 
 - [Research charter and workflow](docs/RESEARCH.md)
 - [Historical mathematical idea audit](audit/2026-12-02-math-notes/README.md) — source notes and curated parked candidates.
+- [New mathematical intuition intake](audit/2026-12-02-new-ideas/README.md) — 13 new notes and nine draft problems.
 - [Problem registry](problems/registry.tsv) — canonical list of active, parked and concluded investigations.
 - [Problem intake](templates/PROBLEM.md) and [research log](templates/LOG.md)
 - [Project state](STATUS.md) — current scope, progress and resumption instructions.

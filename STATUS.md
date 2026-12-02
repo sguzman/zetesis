@@ -4,7 +4,7 @@ Last updated: 2026-12-02.
 
 ## Scope
 
-Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. Two historical papers and eighteen candidate problems from historical notes are archived; no research execution has been approved.
+Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. Two historical papers, eighteen historical-note candidates, and nine new draft candidates are archived; no research execution has been approved.
 
 ## Bootstrap: complete
 
@@ -25,7 +25,7 @@ The initial repository license and Lean-oriented .gitignore are preserved.
 
 ## Next authorized action
 
-Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All twenty registered problems are parked; do not resume without explicit owner approval.
+Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All twenty-nine registered problems are parked; do not resume without explicit owner approval.
 
 No outstanding bootstrap action. Do not start a research campaign autonomously.
 
@@ -42,3 +42,7 @@ ZET-0002 Iterated Function Algebra: historical manuscript preserved, preliminary
 ## Historical notes audit — 2026-12-02
 
 [Audit catalog](audit/2026-12-02-math-notes/README.md) and [110-line disposition ledger](audit/2026-12-02-math-notes/ideas.tsv) preserve the original math notes and supplementary files. Created eighteen parked candidate problems ZET-0003–ZET-0020, all at intake 1/5; the original two remain parked and unchanged. No active research. Candidate website summaries are PUBLIC-DRAFT.md pending explicit presentation approval. Remote commit a27676569fa4097fa84e768232ec8ce290fd1f92 confirmed; all three source blobs match, ledger has 110 unique IDs and valid mappings, and all 20 registry rows are parked with required files. [Structural CI passed](https://github.com/sguzman/zetesis/actions/runs/46930623390); [site fixtures, build and deployment passed](https://github.com/sguzman/zetesis/actions/runs/46930623467). Audit complete. Existing public website still has only two approved problem pages. No research or automatic publication authorized; all 18 candidate summaries remain drafts.
+
+## New idea intake — 2026-12-02
+
+[New notes and catalog](audit/2026-12-02-new-ideas/README.md): 13 new intuitions preserved, nine new parked drafts ZET-0021–ZET-0029, one linked to ZET-0006. All 29 investigations parked at intake 1/5. Earlier eighteen website drafts approved for publication later by owner; defer until after new idea intake as requested. New nine drafts not approved for website publication. Only two public problem pages remain. No formal proofs, experiments or research execution. Persistence, structural CI and deployment verification pending.
