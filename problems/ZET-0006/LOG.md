@@ -11,3 +11,9 @@
 ## 2026-12-02 — Additional kernel intuition
 
 Linked N010 from the new notes to the existing Collatz operator investigation and recorded a deterministic transition-kernel interpretation. Intake addition only; no active research or progress change.
+
+## 2026-12-02 — Public archive publication
+
+- Owner authorized public presentation of all 64 existing ideas, delegated minimal editorial decisions, and expressly excluded research or solution work.
+- Public page presents an AI-assisted provisional question, starting model and preliminary context. No novelty, feasibility, open-literature status or verified research result is asserted.
+- Parked; intake only. Existing milestone ledger and historical sources unchanged.

@@ -29,3 +29,13 @@ The test script uses temporary fixtures, checks publication filtering, escaping,
 ## Progress and parked problems
 
 Every registered problem has PROGRESS.tsv, a five-milestone ledger; each published card and page shows completed milestones out of five. Parked (registry status paused) means no active work and no obligation to resume. Public backlog summaries may be included when the owner requests public archive visibility, without publishing full draft material or claiming novelty. Record that authorization in LOG.md.
+
+## Archive navigation
+
+Assign every published problem one primary discipline in `site/disciplines.tsv` (ID and discipline, tab separated). The generator groups the archive into eight broad fields and labels problem pages with their primary discipline. These groupings are editorial aids, not a mathematical classification theorem. Cross-disciplinary topics may fit more than one category. A small dependency-free JavaScript file enables title/ID search, discipline and lifecycle status filters; all cards and links remain accessible without JavaScript.
+
+The build rejects missing, invalid or duplicate discipline mappings for published problems. Run `bash scripts/test-site.sh`, `node scripts/test-filter.js` (Node is used only for tests, no npm), `bash scripts/build-site.sh`, and `bash scripts/check-publication.sh`. The last check inspects every generated page, its index link, shared disclosure and actual milestone data.
+
+## Editorial publication
+
+Publication of a provisional question is not publication of a solved result. On 2026-12-02 the owner approved public presentation of all 64 registered questions with minimal editing and no research execution. The original draft files remain historical snapshots; approved `PUBLIC.md` files are canonical for the website. An explicit AI-assistance and evidence disclaimer appears on every page. Specific original source notes, preliminary caveats and counterexamples remain in the problem directories. Publication never advances research progress.

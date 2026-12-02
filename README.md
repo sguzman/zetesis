@@ -1,6 +1,6 @@
 # Zetesis
 
-A personal laboratory for mathematical curiosity, experimental mathematics, and unconventional research problems.
+A personal laboratory for mathematical, computational, financial, economic and other formalizable research questions.
 
 A question does not need academic prestige, commercial value, novelty, or a prospective publication to belong here. The purpose is to understand things that are interesting to the owner.
 
@@ -18,7 +18,7 @@ A question does not need academic prestige, commercial value, novelty, or a pros
 
 ## Public website
 
-[Visit the Zetesis problem archive](https://sguzman.github.io/zetesis/). The [website guide](docs/WEBSITE.md) explains owner-approved publication, local builds and deployment. Only problems with approved `PUBLIC.md` files appear on the site. Each has a milestone progress bar; parked entries have no obligation to resume.
+[Visit the Zetesis problem archive](https://sguzman.github.io/zetesis/). The [website guide](docs/WEBSITE.md) explains owner-approved publication, local builds and deployment. Only problems with approved `PUBLIC.md` files appear on the site. Browse by discipline, title/ID search and lifecycle status. Each question has a milestone progress bar; publication is not research progress, and parked entries have no obligation to resume.
 
 ## Research lifecycle
 

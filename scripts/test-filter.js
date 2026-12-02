@@ -1,0 +1,13 @@
+"use strict";
+const assert = require("node:assert/strict");
+const { matches } = require("../site/filter.js");
+const text = "ZET-0028 · Parked Systematic Construction of Evolution Kernels";
+const discipline = "Dynamics and operator theory";
+assert.equal(matches(text, discipline, "paused", "kernel evolution", "", ""), true);
+assert.equal(matches(text, discipline, "paused", " ZET-0028 ", discipline, "paused"), true);
+assert.equal(matches(text, discipline, "paused", "", "Finance and economics", ""), false);
+assert.equal(matches(text, discipline, "paused", "", "", "exploring"), false);
+assert.equal(matches(text, discipline, "paused", "notpresent", "", ""), false);
+assert.equal(matches(text, discipline, "paused", "operator theory", "", ""), true);
+assert.equal(matches(text, discipline, "paused", "  ", "", ""), true);
+console.log("Archive filter matching tests passed.");

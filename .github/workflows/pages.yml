@@ -19,8 +19,12 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y pandoc
       - name: Test site generation
         run: bash scripts/test-site.sh
+      - name: Test archive filter
+        run: node scripts/test-filter.js
       - name: Build archive
         run: bash scripts/build-site.sh
+      - name: Verify every published page
+        run: bash scripts/check-publication.sh
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
