@@ -6,7 +6,7 @@ trap 'rm -rf "$tmp"' EXIT
 cp -r README.md AGENTS.md STATUS.md docs problems templates flake.nix flake.lock scripts site "$tmp/"
 cd "$tmp"
 # Reset fixture registry regardless of live research contents.
-rm -rf problems
+find problems -mindepth 1 -maxdepth 1 -type d -exec rm -rf -- {} +
 mkdir -p problems/ZET-0001 problems/ZET-0002
 printf 'id\tstatus\ttitle\tnext_action\n' > problems/registry.tsv
 if bash scripts/build-site.sh 2>/dev/null; then echo "Expected unregistered directories to be rejected" >&2; exit 1; fi
