@@ -1,0 +1,20 @@
+# Medium handoff — Campaign A
+
+High setup is complete once this bootstrap commit and its structural/site checks are verified. Do not confuse setup with completion of formalization or research. No executable monetary evaluator or Lean proof exists yet.
+
+## Resume
+
+The owner should select Medium thinking and send "Continue ZET-0068 Campaign A, starting with A01." Read AGENTS.md, STATUS.md, PROBLEM.md, CAMPAIGN.md, MODEL.md, QUEUE.tsv, CLAIMS.tsv and TEST-VECTORS.tsv. Execute the next ready bounded task only. Keep original text immutable. Use separate files for formal specification and results.
+
+The local assistant execution environment was checked during bootstrap: rustc, cargo, lean, lake, elan and nix were not on PATH; python3 was present but is not the preferred implementation choice. No actual Nix shell startup was verified. Use repository Nix environment when available or a pinned Rust toolchain in CI; do not claim local compilation. A02 may add a research-only dependency-minimal crate with its own pinned toolchain and bounded hosted CI, but no production blockchain or platform integration. No proof checker was run.
+
+## Session protocol
+
+- Pick the next QUEUE.tsv item; read its dependencies and stop criterion in CAMPAIGN.md.
+- Perform one bounded batch; save the actual artifact, expected versus observed results, evidence class, and any failure.
+- Update QUEUE.tsv, CLAIMS.tsv, LOG.md, STATUS.md and registry next action as appropriate; do not increment milestones without documented exit evidence.
+- Commit and verify persistence; run appropriate checks, report only real outcomes.
+- Continue only within the approved Campaign A. If a dependency is externally pending, use the waiting marker; if a meaningful owner decision is needed, stop for input. Never initiate Campaign B–G automatically.
+- Stop at A06 even if the conclusion is negative or unresolved. No forced proof, no token launch.
+
+No new research has been performed by this bootstrap. Twenty test vectors are written expectations, ten claim rows are unverified/deferred. The only active topic is ZET-0068.

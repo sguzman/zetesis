@@ -1,0 +1,21 @@
+id	cohort	observations	policy	state_or_event	expected_outcome	verification
+V01	a,b,c	a:600,b:300,c:100	Fixed(1000)	fresh	a:600,b:300,c:100; M=1000	expected-not-run
+V02	a,b,c	a:0,b:0,c:0	Fixed(1000)	fresh	a:0,b:0,c:0; M=0; record key	expected-not-run
+V03	a,b,c	a:0,b:missing,c:0	Fixed(1000)	fresh	Incomplete; no settlement or supply change	expected-not-run
+V04	a,b,c	a:2,b:1,c:0	Fixed(10)	fresh	a:7,b:3,c:0; M=10	expected-not-run
+V05	a,b,c	a:1,b:1,c:1	Fixed(2)	fresh	a:1,b:1,c:0; M=2; canonical tie	expected-not-run
+V06	a,b,c	c:1,b:1,a:1	Fixed(2)	fresh	same allocation as V05	expected-not-run
+V07	a,b,c	a:2,b:1,c:0	Linear(3)	fresh	a:6,b:3,c:0; M=9	expected-not-run
+V08	a,b,c	a:20,b:10,c:0	Fixed(10)	fresh	same allocation as V04	expected-not-run
+V09	a,b,c	a:0,b:0,c:0	Linear(3)	fresh	a:0,b:0,c:0; M=0; record key	expected-not-run
+V10	a,b,c	a:2,b:1,c:0	Fixed(10)	exact replay of settled V04	AlreadySettled; delta supply=0	expected-not-run
+V11	a,b,c	a:3,b:1,c:0	Fixed(10)	changed snapshot for V04 key	Conflict; delta supply=0	expected-not-run
+V12	a,b,c	a:2,b:1,c:0	Fixed(11)	changed policy for V04 key	Conflict; delta supply=0	expected-not-run
+V13	a,b,c	a:2,a:3,b:1,c:0	Fixed(10)	conflicting reports	Conflict; no settlement	expected-not-run
+V14	a,b,c	a:2,a:2,b:1,c:0	Fixed(10)	identical duplicate observation including provenance	deduplicate; same allocation as V04	expected-not-run
+V15	a,b,c	a:2,b:1,c:0,d:9	Fixed(10)	nonmember observation	Invalid; no settlement	expected-not-run
+V16	a,b,c	a:2,b:-1,c:0	Fixed(10)	negative count	Invalid; no settlement	expected-not-run
+V17	a,b,c	a:2,b:1,c:0	Fixed(0)	fresh	a:0,b:0,c:0; M=0; record key	expected-not-run
+V18	a,b,c	a:2,b:1,c:0	Fixed(10) and Linear(3)	same snapshot; distinct currencies	independent results V04 and V07; supplies 10 and 9	expected-not-run
+V19	a,b,c	a:0,b:0,c:0	Fixed(1000)	exact replay of V02	AlreadySettled; delta supply=0	expected-not-run
+V20	a,b,c	a:1000000001,b:1,c:0	Fixed(10)	outside initial domain	Invalid; no settlement	expected-not-run

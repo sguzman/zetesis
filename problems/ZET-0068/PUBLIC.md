@@ -30,4 +30,4 @@ External data can be unavailable, revised, incomplete or manipulated. Artificial
 
 ## Research status
 
-Parked; intake only. This is an AI-assisted candidate model, not a launched cryptocurrency, investment product, or verified monetary mechanism. No APIs, data, consensus protocols, or economic outcomes have been researched or tested.
+In formulation: a bounded first campaign is prepared to study synthetic observation records, deterministic allocation, two issuance rules, and their accounting and incentive properties. No production network, external platform integration, proof, experiment, or economic validation has been completed. The initial model and expected examples are provisional. Intake alone is complete; actual research begins on explicit resumption.

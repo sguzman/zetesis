@@ -32,3 +32,7 @@ Read docs/WEBSITE.md before creating or modifying PUBLIC.md. Publish only with e
 ## Parked work and progress
 
 A paused problem is a backlog entry, never an actionable task without explicit owner resumption. Keep PROGRESS.tsv in sync with documented milestone completion; do not inflate progress or treat it as a probability of solving a problem. No deadlines are implied.
+
+## Iteration setup
+
+Read [docs/ITERATION.md](docs/ITERATION.md) when activating or resuming a campaign. Use a bounded campaign queue and evidence ledger, distinguish setup from research, and follow any recorded High-to-Medium handoff gate. Do not begin a queued task before the owner explicitly resumes after a requested model switch. Do not scaffold or resume other parked problems.

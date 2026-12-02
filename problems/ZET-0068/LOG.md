@@ -6,3 +6,10 @@
 - Candidate definitions and examples are AI-assisted proposals, not established results or an attributed final design. Unspecified choices remain open.
 - Primary discipline: Finance and economics. Public statement included under standing instruction to publish every registered question; publication is not research completion.
 - Parked at 1/5; no research, literature audit, economic or legal assessment, implementation, live data access, launch, or investment action authorized or performed.
+
+## 2026-12-02 — First active campaign bootstrap (High)
+
+- Owner selected ZET-0068 for iteration, requested guidelines and setup before switching to Medium, and requested candidate paths. Scope: bounded Campaign A on explicit Medium resume, not a production currency. Other 68 entries unchanged and parked.
+- Created campaign scope, provisional A-v0 model, finite queue, candidate claim ledger, 20 unexecuted expected fixtures, handoff, and reusable iteration procedure. Fixed and linear policies are comparison baselines, not selected monetary policy. No final rounding, identity, oracle or consensus architecture selected.
+- Local environment PATH inspection found no rustc, cargo, lean, lake, elan or nix; Python available but Rust preferred. Real execution deferred to pinned research toolchain/CI. No new theorem, empirical finding, checked proof, executed test, or feasibility claim.
+- Registry changed to formalizing; progress unchanged (1/5). Website summary records setup, not research accomplishment; standing owner instruction covers public question status. Await explicit Medium resume at A01.

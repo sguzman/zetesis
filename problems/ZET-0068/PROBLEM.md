@@ -1,11 +1,11 @@
 # ZET-0068 — External-Activity-Indexed Currency Networks
 
-- Status: paused (parked candidate).
+- Status: formalizing (Campaign A bootstrap; awaiting explicit Medium resume).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
-- Owner authorization: minimal intake and public presentation under standing instruction that all registered questions appear on the site; no research or implementation.
-- Next action: none until explicitly resumed.
-- Research budget: none authorized.
+- Owner authorization: 2026-12-02 selected ZET-0068 for bounded research iteration; High setup now, Campaign A execution on explicit Medium resume. No production implementation, external APIs, real funds or launch.
+- Next action: A01 — freeze and reconcile the reference specification on Medium resume.
+- Research budget: CPU-only bounded synthetic analysis as defined in CAMPAIGN.md; no paid resources.
 
 ## Original intuition (verbatim)
 
@@ -45,8 +45,12 @@ External data can be unavailable, revised, incomplete or manipulated. Artificial
 
 ## Research status
 
-Parked; intake only. This is an AI-assisted candidate model, not a launched cryptocurrency, investment product, or verified monetary mechanism. No APIs, data, consensus protocols, or economic outcomes have been researched or tested.
+Active formalization campaign prepared; intake milestone only. This is an AI-assisted candidate model, not a launched cryptocurrency, investment product, or verified monetary mechanism. No APIs, data, consensus protocols, economic outcomes, or executable tests have been researched or tested in the bootstrap.
 
-## Possible first bounded task (not authorized)
+## Original candidate first bounded task (refined by Campaign A)
 
 Specify a synthetic observation record with three channels and two periods, a claim mapping and a deterministic issuance function. Define zero-activity versus missing-data behavior, rounding and duplicate-event rules, and compare fixed-budget versus volume-dependent minting. Later work may separately address identity, incentives, oracle trust, and multiple projections; no platform integration is authorized.
+
+## Active campaign and handoff
+
+[Campaign A](CAMPAIGN.md) defines the bounded question, acceptance criteria and future non-authorized paths. [MODEL.md](MODEL.md) is the provisional baseline, [QUEUE.tsv](QUEUE.tsv) the next work, [CLAIMS.tsv](CLAIMS.tsv) the candidate obligations, [TEST-VECTORS.tsv](TEST-VECTORS.tsv) unexecuted expectations, and [HANDOFF.md](HANDOFF.md) the Medium resumption procedure. These supersede the original candidate task; no other question is resumed.

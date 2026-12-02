@@ -45,3 +45,7 @@ A failed proof attempt is not a counterexample. A bounded search with no witness
 Stop at the agreed success/stop criterion; record outcome, residual questions, reproducibility and known limitations. Concluded does not mean solved. Preserve unsuccessful work and never silently replace earlier evidence.
 
 For graduation, record the destination repository and commit, link back to the original problem, and preserve provenance. For publication, prepare a self-contained candidate with theorem statements, evidence, references, AI contribution disclosure and review status. The owner approves any external submission; the math-papers index is a downstream presentation layer, not the canonical workspace.
+
+## Iteration protocol
+
+See [ITERATION.md](ITERATION.md) for bounded campaigns, durable research handoff, evidence tracking and the High/Medium setup boundary.
