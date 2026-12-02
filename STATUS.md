@@ -25,7 +25,7 @@ The initial repository license and Lean-oriented .gitignore are preserved.
 
 ## Next authorized action
 
-Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All sixty-four registered problems are parked; do not resume without explicit owner approval.
+Bootstrap is finished. The next research task requires the owner to supply or approve a question. Read AGENTS.md and problems/registry.tsv, allocate the next unused problem ID, preserve the raw curiosity, and begin formalization only within the authorized scope. All sixty-five registered problems are parked; do not resume without explicit owner approval.
 
 No outstanding bootstrap action. Do not start a research campaign autonomously.
 
@@ -60,3 +60,7 @@ ZET-0002 Iterated Function Algebra: historical manuscript preserved, preliminary
 Owner explicitly authorized minimal editorial publication of all 64 existing questions, without feasibility screening, research execution or additional idea collection. All 62 former draft-only entries now have approved PUBLIC.md statements; original PUBLIC-DRAFT.md snapshots retained. All 64 problem logs record approval. The existing questions and starting models remain provisional; targeted editorial changes clarify assumptions and avoid presenting unverified reference links as literature findings. Eight primary disciplines, grouped navigation, title/ID search and discipline/status filtering added. Shared disclosure distinguishes AI-assisted intake, publication and research results. No registry status, milestone ledger, original source or research claim ledger advanced. All 64 remain parked at intake (1/5).
 
 Completed: remote publication commit b4c111cda39b7ea4b1de426255a08083a633ee94 verified; all 64 public pages prepared, original 62 drafts retained, registry and milestone ledgers unchanged. [Structural CI](https://github.com/sguzman/zetesis/actions/runs/46939824539) and [website workflow](https://github.com/sguzman/zetesis/actions/runs/46939824501) passed. Owner inspected the live site and expressed approval on 2026-12-02; exhaustive human testing of every page, filter combination and responsive layout was not performed. Publication campaign complete. All 64 questions parked, no research authorized, no outstanding required work. Resume only on an explicit owner request.
+
+## Fiscal rights intake — 2026-12-02
+
+Owner approved the addition of ZET-0065, Fiscal Non-Extinguishment and Residual Taxpayer Rights, following recovery of the August 22 discussion. Preserved six proposed rights and the principle of non-extinguishment, with a provisional accounting-ledger specification. Published as a parked question in Finance and economics, not as a research result or statement of existing law. All 65 questions parked; no existing research progress changed. Pending verification: remote commit, structural checks, website build and deployment. No further research authorized.
