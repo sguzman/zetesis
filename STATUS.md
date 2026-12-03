@@ -117,3 +117,7 @@ A05 CI 47008418940 and Pages 47008419068 passed. Final closure commit requires s
 ## ZET-0068 — parked follow-on roadmap (planning only)
 
 Owner requested future campaign setup without execution. [Roadmap](problems/ZET-0068/roadmap/INDEX.md) defines B–G with six packages each (36 total), candidate obligations, dependency alternatives, resource bounds and activation gates. All six campaigns and all 36 packages parked. Campaign A 5/5 unchanged; closure structural CI 47013848379 and Pages 47013848375 passed. All 69 research topics paused; no new evidence, source review, code, experiments or research started. Await explicitly named campaign authorization. Roadmap persistence and structural/site checks to be verified on new commit.
+
+## Alternative combinator bases — intake (2026-12-02 local date)
+
+Added [ZET-0070](problems/ZET-0070/PROBLEM.md), Duality and Combinatorial Completeness of Alternative Combinator Bases. Owner authorized write-up only, explicitly postponing research. Original conjecture and uncertain Z definition preserved alongside tentative I/L/Z reconstruction and preliminary rightmost-leaf obstruction from the conversation. No new research, literature review, formal verification, computation or campaign activation. Public question summary under standing approval; intake 1/5. All 70 topics paused; no existing research evidence changed. Prior ZET-0068 roadmap structural CI 47020892780 and Pages 47020892806 passed. New intake persistence and structural/site checks pending.
