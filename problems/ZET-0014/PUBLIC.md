@@ -1,6 +1,6 @@
 ## Historical motivation
 
-This parked candidate arose from the author's historical mathematical notes (M057).
+This research question arose from the author's historical mathematical notes (M057).
 
 ## Proposed mathematical question
 
@@ -14,4 +14,4 @@ A smooth nonnegative bump supported between all finitely sampled nodes can make 
 
 ## Status
 
-Historical intake only. This is a candidate formulation, not an established open problem or a claimed novel result. Parked for possible future work.
+The owner resumed this question for a bounded study of local residual refinement, rigorous error estimates, Lean verification and a short mathematical note. Campaign setup only; no new proof or checked formalization yet. This is a candidate formulation, not an established open problem or a claimed novel result.

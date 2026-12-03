@@ -1,0 +1,30 @@
+# ZET-0014 — Campaign A: nested Riemann sums and certified residual error
+
+2026-12-03. Owner explicitly resumed the historical idea for a small formal, literature, Lean and paper campaign. Setup only in this commit. The next explicit continuation executes A01; Medium is suitable after setup, but the owner controls model selection. No unrelated campaign activated.
+
+## Objective
+
+Develop the original "use another riemann to calculate the error of the raw sum" intuition as a short self-contained mathematical note. Separate recursive local quadrature of the residual from the mere heuristic of comparing successive sums. Aim for a checked Lean core, clearly distinguished from any analytic argument not kernel-checked. Rediscovery of standard results is a valid conclusion; no novelty claim.
+
+## Proposed interpretation and scope
+
+Take a real-valued function on a compact interval, uniform partitions with left endpoints, and integer refinement factor r >= 2 (dyadic r=2 as default). On each coarse cell subtract its constant coarse sample value and approximate the integral of the residual by a finer sum on that cell. Compare the aggregate correction to the finer global quadrature, then examine the remaining error. Study Lipschitz functions with a supplied nonnegative Lipschitz constant as the primary certified class; use continuous functions only to illustrate the impossibility of a universal certificate from finitely many samples. A01 freezes exact domains, normalization and endpoint convention. Degenerate interval and zero function handled explicitly. No assumptions about derivative order or asymptotic error ratios unless stated and proved. No open-ended adaptive algorithm development, higher-dimensional integration, performance optimization or novel-method marketing.
+
+## Packages and stopping criteria
+
+| Package | Work | Exit artifact |
+| --- | --- | --- |
+| A01 | Freeze dyadic left sums, per-cell residuals, refinement map, signed correction, actual error, supplied-Lipschitz hypotheses and precise claim statements. | SPEC-v1.md, CLAIMS.tsv, expected examples; distinguish exact identities from estimated errors. |
+| A02 | Develop elementary derivations for finite refinement identity, telescoping corrections, Lipschitz certificate and a finite-sample blind-spot witness. Check a few exact rational examples. Bounded literature orientation for composite quadrature, error bounds and nested/adaptive estimates. | results/A02.md with proofs/counterexamples, exact examples and verified primary/standard authoritative sources (max 8). No novelty claim. |
+| A03 | Create isolated pinned Lean project using verified compatible Lean/mathlib versions, prove finite weighted-sum residual/refinement and telescoping statements. Run actual build and record axioms. | lean/ definitions, theorem files, pin and manifest, successful CI or explicitly blocked result. |
+| A04 | Target genuine real-analysis Lean theorem(s): interval-integral residual decomposition and a Lipschitz left-sum error bound (at least a single-cell lemma plus composite result if feasible). Check a concrete noncertification witness if practical. | checked Lean theorem names/statements, build and axiom outputs, results/A04.md; label each unavailable analytic proof separately. No substitution of a finite algebra theorem for a real integral theorem. |
+| A05 | Prepare concise LaTeX research note, approximately 4–8 pages as a target not quota, with provenance, definitions, derivations, example, comparison to known methods, limitations, AI-assistance disclosure, exact checked theorem mapping and verified bibliography. | paper/main.tex, bibliography, reproducible build command, compiled PDF or durable CI artifact with verified build; verify PDF pages and contents. |
+| A06 | Recheck evidence and manuscript consistency, audit Lean axioms and checked/unverified statements, preserve final source and PDF provenance, update public problem summary and conclude. | results/A06.md, paper/evidence manifest, final checks and explicit stop. No external submission or automatic transfer to another repository. |
+
+## Resource limits
+
+One compact campaign. At most two analysis/implementation batches and two concrete repair batches per package. CPU-only, no paid resources. At most 100 exact-rational example comparisons; no large experiments or GPU. At most eight relevant primary/authoritative references with titles, links and retrieval dates. Lean proof commands bounded to 60s per theorem/test command where practical; hosted CI job <= 10 minutes, initial toolchain and mathlib cache provisioning separately bounded to one attempt plus one repair within hosted limits. Pin isolated toolchain/dependencies, use existing compatible cached version where verifiable, do not edit root flake. No invented package pins or claimed cache availability. Local PATH checked at setup: lean, lake, elan, nix, rustc and cargo not found; latexmk and pdflatex present. Use hosted CI or an authorized local runner for Lean; verify actual outputs. If blocked, keep partial proof candidates separately labeled and conclude with explicit limitations rather than retry indefinitely. Paper may report verified algebra plus unverified analytic proof status if needed; do not claim full Lean formalization unless actual checks support it.
+
+## Final acceptance
+
+A rigorous scoped note with reproducible evidence, at least attempted real integral formalization, actual checked theorem inventory where available, and a compiled manuscript or recorded build blocker. A complete Lean build with no sorry/admit or unexpected axioms is the desired outcome, not a guaranteed outcome. A verified refutation of an overstrong error-estimate claim is equally valuable. Distinguish the signed correction from absolute error; do not call a two-level difference a certified bound without proved extra assumptions. Stop once A06 is audited. No extra papers, follow-on research, or external submission without owner authorization. Keep other 69 topics parked.

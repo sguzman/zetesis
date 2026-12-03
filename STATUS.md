@@ -125,3 +125,7 @@ Added [ZET-0070](problems/ZET-0070/PROBLEM.md), Duality and Combinatorial Comple
 ## ZET-0070 — broader motivation clarification (2026-12-03)
 
 Preserved the owner's general thesis of combinators as application-processing primitives and possible role-reversed dual operations. The specific I/L/Z conjecture remains illustrative, with its tentative Z definition and earlier obstruction intact. Next candidate of interest, not activated. All 70 topics remain paused; no research or milestone change. Initial intake CI 47022557650 and Pages 47022557690 passed. Updated clarification persistence and checks to be verified.
+
+## ZET-0014 — nested quadrature campaign setup (2026-12-03)
+
+Owner explicitly resumed [ZET-0014](problems/ZET-0014/PROBLEM.md) for a short mathematical investigation, Lean and paper. [Campaign A](problems/ZET-0014/CAMPAIGN.md) sets six bounded packages, candidate residual model, seven unverified obligations, and handoff. Original note reopened at pinned articles commit. Local PATH lacks Lean/Lake/elan/Nix/Rust; latexmk/pdflatex present. Actual Lean verification remains pending via compatible pinned hosted tooling. No new proof, research results, literature orientation, code or paper yet; intake 1/5. Registry formalizing, other 69 topics paused. A01 ready on explicit continuation; no external submission. Setup persistence and CI pending.

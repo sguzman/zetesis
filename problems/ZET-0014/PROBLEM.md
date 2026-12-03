@@ -1,11 +1,11 @@
 # ZET-0014 — Nested Quadrature and Certified Error
 
-- Status: paused (parked candidate).
+- Status: formalizing (Campaign A setup; A01 ready).
 - Field: Numerical analysis.
-- Owner authorization: historical idea audit and curated backlog intake, 2026-12-02. No research execution authorized.
+- Owner authorization: historical intake 2026-12-02; explicitly resumed 2026-12-03 for bounded mathematical research, Lean verification and a paper.
 - Source: [original notes](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/math.md), [complete audit](../../audit/2026-12-02-math-notes/ideas.tsv).
-- Next action: none until explicit owner resumption.
-- Research budget: not set.
+- Next action: A01, freeze nested residual quadrature specification.
+- Research budget: bounded CPU-only campaign; see CAMPAIGN.md.
 
 ## Original curiosities (verbatim)
 
@@ -36,3 +36,9 @@ If resumed, confirm the intended question and scope, audit the literature, and a
 ## Progress and disposition
 
 Historical intake complete (1/5 milestones). Formalization, investigation, verification and conclusion not started. Parked indefinitely; no obligation to resume.
+
+## 2026-12-03 — Campaign A activation and bounded setup
+
+Owner explicitly requested development of this historical nested Riemann-sum idea, including formalization, research, Lean and a paper. Original M057 line reopened and verified at pinned source commit. Proposed local residual refinement on uniform left grids, exact identity and Lipschitz certificate targets, and a finite-sample obstruction. Six packages defined, with isolated Lean verification and concise manuscript as explicit deliverables. No new proof or literature review undertaken; proposed statements unverified. Local PATH checked: no Lean/Lake/elan/Nix/Rust tools; latexmk/pdflatex present. Hosted CI is candidate for actual Lean verification. A01 ready on next continuation; progress 1/5, formalizing. Other 69 topics parked. No external submission authorized.
+
+[Campaign](CAMPAIGN.md) · [Candidate model](MODEL.md) · [Queue](QUEUE.tsv) · [Claims](CLAIMS.tsv) · [Handoff](HANDOFF.md)

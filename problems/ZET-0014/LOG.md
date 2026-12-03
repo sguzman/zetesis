@@ -13,3 +13,7 @@
 - Owner authorized public presentation of all 64 existing ideas, delegated minimal editorial decisions, and expressly excluded research or solution work.
 - Public page presents an AI-assisted provisional question, starting model and preliminary context. No novelty, feasibility, open-literature status or verified research result is asserted.
 - Parked; intake only. Existing milestone ledger and historical sources unchanged.
+
+## 2026-12-03 — Campaign A activation and bounded setup
+
+Owner explicitly requested development of this historical nested Riemann-sum idea, including formalization, research, Lean and a paper. Original M057 line reopened and verified at pinned source commit. Proposed local residual refinement on uniform left grids, exact identity and Lipschitz certificate targets, and a finite-sample obstruction. Six packages defined, with isolated Lean verification and concise manuscript as explicit deliverables. No new proof or literature review undertaken; proposed statements unverified. Local PATH checked: no Lean/Lake/elan/Nix/Rust tools; latexmk/pdflatex present. Hosted CI is candidate for actual Lean verification. A01 ready on next continuation; progress 1/5, formalizing. Other 69 topics parked. No external submission authorized.
