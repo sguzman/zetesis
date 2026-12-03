@@ -1,10 +1,10 @@
 # ZET-0014 — Nested Quadrature and Certified Error
 
-- Status: formalizing (Campaign A setup; A01 ready).
+- Status: exploring (Campaign A; A01 complete, A02 ready).
 - Field: Numerical analysis.
 - Owner authorization: historical intake 2026-12-02; explicitly resumed 2026-12-03 for bounded mathematical research, Lean verification and a paper.
 - Source: [original notes](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/math.md), [complete audit](../../audit/2026-12-02-math-notes/ideas.tsv).
-- Next action: A01, freeze nested residual quadrature specification.
+- Next action: A02, derivations, exact examples and bounded literature orientation.
 - Research budget: bounded CPU-only campaign; see CAMPAIGN.md.
 
 ## Original curiosities (verbatim)
@@ -42,3 +42,7 @@ Historical intake complete (1/5 milestones). Formalization, investigation, verif
 Owner explicitly requested development of this historical nested Riemann-sum idea, including formalization, research, Lean and a paper. Original M057 line reopened and verified at pinned source commit. Proposed local residual refinement on uniform left grids, exact identity and Lipschitz certificate targets, and a finite-sample obstruction. Six packages defined, with isolated Lean verification and concise manuscript as explicit deliverables. No new proof or literature review undertaken; proposed statements unverified. Local PATH checked: no Lean/Lake/elan/Nix/Rust tools; latexmk/pdflatex present. Hosted CI is candidate for actual Lean verification. A01 ready on next continuation; progress 1/5, formalizing. Other 69 topics parked. No external submission authorized.
 
 [Campaign](CAMPAIGN.md) · [Candidate model](MODEL.md) · [Queue](QUEUE.tsv) · [Claims](CLAIMS.tsv) · [Handoff](HANDOFF.md)
+
+## 2026-12-03 — A01 specification freeze
+
+Owner explicitly resumed on Medium. Frozen SPEC-v1.md: signed local residuals, uniform left rule, exact indexing, dyadic telescoping, supplied-Lipschitz certificate, finite-sample noncertification and explicit degenerate interval convention. Twelve expected fixtures in FIXTURES-v1.md; no executions or proofs yet. Clarified absolute versus signed residual and sharpened noncertification target. A-v0 and original historical wording preserved. Setup structural CI 47130438269 and Pages 47130438316 passed. Formalization complete (2/5); A02 ready. All other 69 topics paused. No Lean or manuscript work begun.

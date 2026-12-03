@@ -129,3 +129,9 @@ Preserved the owner's general thesis of combinators as application-processing pr
 ## ZET-0014 — nested quadrature campaign setup (2026-12-03)
 
 Owner explicitly resumed [ZET-0014](problems/ZET-0014/PROBLEM.md) for a short mathematical investigation, Lean and paper. [Campaign A](problems/ZET-0014/CAMPAIGN.md) sets six bounded packages, candidate residual model, seven unverified obligations, and handoff. Original note reopened at pinned articles commit. Local PATH lacks Lean/Lake/elan/Nix/Rust; latexmk/pdflatex present. Actual Lean verification remains pending via compatible pinned hosted tooling. No new proof, research results, literature orientation, code or paper yet; intake 1/5. Registry formalizing, other 69 topics paused. A01 ready on explicit continuation; no external submission. Setup persistence and CI pending.
+
+## 2026-12-03 — A01 specification freeze
+
+Owner explicitly resumed on Medium. Frozen SPEC-v1.md: signed local residuals, uniform left rule, exact indexing, dyadic telescoping, supplied-Lipschitz certificate, finite-sample noncertification and explicit degenerate interval convention. Twelve expected fixtures in FIXTURES-v1.md; no executions or proofs yet. Clarified absolute versus signed residual and sharpened noncertification target. A-v0 and original historical wording preserved. Setup structural CI 47130438269 and Pages 47130438316 passed. Formalization complete (2/5); A02 ready. All other 69 topics paused. No Lean or manuscript work begun.
+
+A01 remote persistence and structural/site verification pending. Next A02; no further campaign activated.

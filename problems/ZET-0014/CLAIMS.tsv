@@ -1,8 +1,8 @@
 id	kind	statement	conditions	status	evidence
-C001	candidate identity	Aggregated refined residual correction equals Q_(rN)-Q_N.	Uniform left rule; N>=1; integer r>=2; exact arithmetic.	unverified	-
-C002	candidate identity	True integral error decomposes into sum of per-cell signed residual integrals.	a<=b; integrable f; exact partition and interval integral.	unverified	-
-C003	candidate identity	Successive dyadic corrections telescope to Q_(2^k N)-Q_N.	Same nested rule; finite k.	unverified	-
-C004	candidate bound	Absolute left-sum error <= L(b-a)^2/(2N).	a<=b; N>=1; f Lipschitz with supplied L>=0.	unverified	-
-C005	candidate bound	Residual error after the correction is bounded by L(b-a)^2/(2rN).	C001 and C004 hypotheses.	unverified	-
-C006	candidate obstruction	A finite set of quadrature samples alone cannot certify arbitrary continuous integrals; identical sampled values may have different integrals.	Nondegenerate interval; no prescribed regularity bound.	unverified	-
-C007	open comparison	Determine relationship of the residual method to standard composite, adaptive and extrapolative quadrature.	Bounded literature orientation; do not infer novelty.	unverified	-
+C001	candidate identity	Aggregated refined residual correction equals Q_(rN)-Q_N.	Uniform left rule; N>=1; integer r>=2; exact arithmetic.	unverified	SPEC-v1.md
+C002	candidate identity	Actual signed integral error equals the sum of local signed residual integrals.	a<=b; Riemann-integrable f; exact partition; Lean interval-integral hypothesis explicit.	unverified	SPEC-v1.md section 3
+C003	candidate identity	Successive dyadic corrections telescope to Q_(2^k N)-Q_N.	Same nested rule; finite k.	unverified	SPEC-v1.md
+C004	candidate bound	Local error <= Lh^2/2 in magnitude; global absolute error <= L(b-a)^2/(2N).	a<=b; N>=1; f Lipschitz on interval with supplied L>=0.	unverified	SPEC-v1.md section 4
+C005	candidate bound	Residual error after the correction is bounded by L(b-a)^2/(2rN).	C001 and C004 hypotheses.	unverified	SPEC-v1.md
+C006	candidate obstruction	For any finite sample set on a nondegenerate interval, continuous functions agreeing on all-zero samples can have arbitrarily large positive integrals.	No supplied regularity bound; finite samples only.	unverified	SPEC-v1.md section 5
+C007	open comparison	Determine relationship of the residual method to standard composite, adaptive and extrapolative quadrature.	Bounded literature orientation; do not infer novelty.	unverified	SPEC-v1.md
