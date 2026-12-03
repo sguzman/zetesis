@@ -45,3 +45,7 @@ First findings: FINDINGS-01.md. Continue with E02 in QUEUE.tsv. No new problem I
 ## E02 batch 1
 
 Ten additional unique scripts screened; MathematicaMathFun now 28 screened-content + 1 mixed screened, 69 queued. See FINDINGS-02.md. E02 remains ready. The original JSON counts above are the E01 snapshot, not current counts.
+
+## E02 batch 2
+
+Twelve additional sources screened (nine non-Collatz content screens, three mixed/provisional). MathematicaMathFun now 37 screened-content + 4 mixed screened; 57 queued. Findings H12–H16 in FINDINGS-03.md. E02 remains ready. No new IDs or executed experiments.
