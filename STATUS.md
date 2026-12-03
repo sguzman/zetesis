@@ -157,3 +157,7 @@ Repaired Lean run 47158516537, job 144439119737, passed both direct checking and
 ## A04 candidate — 2026-12-03
 
 Authored separate analytic module with actual interval-integral residual identity, single-cell Lipschitz bound, finite adjacent-interval decomposition and composite uniform-step bound. Uses pinned mathlib interval integral APIs inspected at v4.19.0. Composite target uses h>=0, endpoint a+N*h and bound N*L*h²/2; normalization to h=(b-a)/N remains an elementary specialization unless separately checked. Dedicated CI now checks the analytic module after the existing finite core build. No analytic theorem accepted until actual compiler and axiom evidence; A04 remains ready. No change to pinned dependencies or previously checked source.
+
+## A04 repair 1 — 2026-12-03
+
+Run 47160677575 job 144446939865: pinned cache, seven finite proofs and build succeeded. Analytic check exited 1. local_residual accepted with standard axioms; local_lipschitz failed due to implicit measure metavariable, residual_decomposition due to endpoint parser ambiguity (`0..x` parsed as float field) and Set versus Finset membership, composite_bound cascaded from malformed decomposition. Repair explicitly types measure as volume, parenthesizes functional endpoints, uses Set.mem_Ico. All four statements retain intended mathematical meaning; no proof assumptions weakened. First of two authorized repair batches. No full analytic verification claimed until new CI. Structural/site checks 47160677371 and 47160677501 passed.

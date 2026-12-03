@@ -16,7 +16,7 @@ theorem local_lipschitz (f : ℝ → ℝ) (a b L : ℝ)
     (hab : a ≤ b) (hf : ContinuousOn f (Icc a b))
     (hl : ∀ t ∈ Icc a b, |f t - f a| ≤ L * (t-a)) :
     |(∫ t in a..b, f t) - (b-a)*f a| ≤ L*(b-a)^2/2 := by
-  have hi := hf.intervalIntegrable_of_Icc hab
+  have hi : IntervalIntegrable f volume a b := hf.intervalIntegrable_of_Icc hab
   have hg : ContinuousOn (fun t => |f t - f a|) (Icc a b) :=
     (hf.sub continuousOn_const).abs
   have hh : Continuous (fun t : ℝ => L * (t-a)) :=
@@ -38,14 +38,14 @@ theorem local_lipschitz (f : ℝ → ℝ) (a b L : ℝ)
 -- Finite adjacent-interval decomposition, including nonuniform grids.
 theorem residual_decomposition (f : ℝ → ℝ) (x : ℕ → ℝ) (N : ℕ)
     (hf : ∀ i < N, IntervalIntegrable f volume (x i) (x (i+1))) :
-    (∫ t in x 0..x N, f t) -
+    (∫ t in (x 0)..(x N), f t) -
       (∑ i ∈ Finset.range N, (x (i+1)-x i)*f (x i)) =
-      ∑ i ∈ Finset.range N, (∫ t in x i..x (i+1), f t-f (x i)) := by
-  have h : (∑ i ∈ Finset.range N, (∫ t in x i..x (i+1), f t)) =
-      ∫ t in x 0..x N, f t := by
+      ∑ i ∈ Finset.range N, (∫ t in (x i)..(x (i+1)), f t-f (x i)) := by
+  have h : (∑ i ∈ Finset.range N, (∫ t in (x i)..(x (i+1)), f t)) =
+      ∫ t in (x 0)..(x N), f t := by
     rw [← Nat.Ico_zero_eq_range]
     exact intervalIntegral.sum_integral_adjacent_intervals_Ico (Nat.zero_le N)
-      (fun i hi => hf i (Finset.mem_Ico.mp hi).2)
+      (fun i hi => hf i (Set.mem_Ico.mp hi).2)
   rw [← h, ← Finset.sum_sub_distrib]
   apply Finset.sum_congr rfl
   intro i hi
@@ -88,12 +88,12 @@ theorem composite_bound (f : ℝ → ℝ) (a h L : ℝ) (N : ℕ)
   rw [hsum] at hd
   have hx0 : x 0 = a := by simp [x]
   rw [hx0] at hd
-  change |(∫ t in a..x N, f t) - h * ∑ i ∈ Finset.range N, f (x i)| ≤ _
+  change |(∫ t in a..(x N), f t) - h * ∑ i ∈ Finset.range N, f (x i)| ≤ _
   rw [hd]
   calc
-    _ ≤ ∑ i ∈ Finset.range N, |∫ t in x i..x (i+1), f t-f (x i)| := by
+    _ ≤ ∑ i ∈ Finset.range N, |∫ t in (x i)..(x (i+1)), f t-f (x i)| := by
       simpa only [Real.norm_eq_abs] using
-        (norm_sum_le (Finset.range N) (fun i => ∫ t in x i..x (i+1), f t-f (x i)))
+        (norm_sum_le (Finset.range N) (fun i => ∫ t in (x i)..(x (i+1)), f t-f (x i)))
     _ ≤ ∑ _i ∈ Finset.range N, L*h^2/2 := by
       apply Finset.sum_le_sum
       intro i hi'
