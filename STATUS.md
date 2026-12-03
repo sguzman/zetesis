@@ -149,3 +149,7 @@ Created isolated Lean v4.19.0 project with mathlib release commit c44e0c8ee63ca1
 ## A03 repair 1 — 2026-12-03
 
 Initial dedicated run 47135709036, job 144357108589: Lean 4.19.0 (6caaee842e94), Lake 5.0.0, all 6641 cache files retrieved and decompressed, manifest check passed. Proof command exited 1 at line 66 (`exact refinement s _ _`): deterministic isDefEq timeout at 200000 heartbeats. Six other theorem axiom reports contain only propext, Classical.choice and Quot.sound; uniform_refinement contains sorryAx due to failed elaboration. Full build did not run. Repair supplies explicit N/r and both function arguments to refinement, retaining theorem statement, pins, heartbeat and wall-clock ceilings. No full verification claimed until new CI passes. Structural and site workflows 47135709001 and 47135709004 passed. A03 remains pending.
+
+## 2026-12-03 — A03 complete
+
+Repaired Lean run 47158516537, job 144439119737, passed both direct checking and Lake build. All seven finite theorems report only propext, Classical.choice, Quot.sound. Evidence in results/A03.md. Real-coordinate refinement checked; endpoint normalization and dyadic specialization not separately formalized. A04 ready for actual interval-integral and Lipschitz claims. Progress remains 2/5; other 69 topics parked. Structural and Pages checks for repair commit passed (47158516653, 47158516592).

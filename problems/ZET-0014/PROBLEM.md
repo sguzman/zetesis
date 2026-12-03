@@ -1,10 +1,10 @@
 # ZET-0014 — Nested Quadrature and Certified Error
 
-- Status: exploring (Campaign A; A02 complete, A03 ready).
+- Status: exploring (Campaign A; A03 complete, A04 ready).
 - Field: Numerical analysis.
 - Owner authorization: historical intake 2026-12-02; explicitly resumed 2026-12-03 for bounded mathematical research, Lean verification and a paper.
 - Source: [original notes](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/math.md), [complete audit](../../audit/2026-12-02-math-notes/ideas.tsv).
-- Next action: A03, pinned Lean project and finite refinement proofs.
+- Next action: A04, analytic interval-integral and Lipschitz formalization.
 - Research budget: bounded CPU-only campaign; see CAMPAIGN.md.
 
 ## Original curiosities (verbatim)
@@ -50,3 +50,7 @@ Owner explicitly resumed on Medium. Frozen SPEC-v1.md: signed local residuals, u
 ## 2026-12-03 — A02 complete
 
 Recorded C001–C006 elementary deductive arguments and C007 three-source orientation in results/A02.md. Exact rational fixtures: 12/12 passed in JavaScript BigInt tool runtime; saved candidate reproduction script and actual result table. No standalone Node rerun or Lean verification. Local residual correction equals ordinary uniform left-grid refinement; supplied Lipschitz certificate sharp for linear functions; finite sample-only obstruction proved informally with scaled polynomial witness. No novelty claim. A01 structural and Pages checks 47131654093 and 47131654128 passed. Progress remains 2/5; A03 ready. Other 69 topics parked.
+
+## 2026-12-03 — A03 complete
+
+Repaired Lean run 47158516537, job 144439119737, passed both direct checking and Lake build. All seven finite theorems report only propext, Classical.choice, Quot.sound. Evidence in results/A03.md. Real-coordinate refinement checked; endpoint normalization and dyadic specialization not separately formalized. A04 ready for actual interval-integral and Lipschitz claims. Progress remains 2/5; other 69 topics parked. Structural and Pages checks for repair commit passed (47158516653, 47158516592).
