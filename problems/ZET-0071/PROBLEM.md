@@ -1,0 +1,37 @@
+# ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
+
+- Status: paused (parked candidate).
+- Field: Computational number theory / signal processing.
+- Source: owner's new idea in conversation on 2026-12-03.
+- Owner authorization: lightly write up and preserve the concept while completing ZET-0014; no new research campaign authorized. Public summary under standing all-registered-questions archive instruction.
+- Next action: none until explicitly resumed.
+- Research budget: none authorized.
+
+## Original intuition (verbatim)
+
+> its the idea of creating a "factoring kernel". so treating a larger number as a sequantial thing. think of the way convolution kernels are used in computer vision or to process images to extract features. well idk if i want to make the integer a picture or process it some way or just retain it 1d sequent8ial but these are things i can play with. and then finding a kernel, maybe even tailored to the numbeer, to extract features. like the ultimate goal is to factor it but even if i dont factor it or its not feawsible to do ti with this papproach, i can still spit out "features" . like quasi-factored features that might tell us about its factors or narrow them down or something.
+
+## Proposed question
+
+Can a large integer be encoded as a sequence or array and processed by convolution-like kernels to extract features meaningfully associated with its multiplicative factors, even when those features are insufficient to recover a full factorization?
+
+The picture is an optional representation, not a requirement. The kernel could be fixed, learned across a class of integers, or tailored to the particular integer. No choice of encoding or kernel family is frozen. The primary ambition is full factor recovery; the fallback is a meaningful and measurable reduction of uncertainty or candidate-search cost.
+
+## Tentative formal vocabulary (agent-proposed, not a theorem)
+
+For an integer n>=2, choose a computable encoding E(n) (e.g. base-b digits, optionally reshaped into a 2D array, or an arithmetic sequence constructed from n). A candidate kernel K may act by a finite sliding-window operation such as
+
+$$y_i=\sum_{j=0}^{w-1} K_j E(n)_{i+j}.$$
+
+A feature map F can aggregate the responses (or use another kernel family). A number-conditioned version K(n) is permitted only when the complete cost of computing or selecting K(n) is included, and it does not receive the unknown factorization as an oracle. The output need not itself be a factor: it could be a candidate divisor score, factor size interval, residue constraint, or a ranking over possible factors. Any claimed exact divisor is checked by arithmetic.
+
+## Candidate research questions (not yet authorized)
+
+- Which encodings preserve or expose multiplicative structure? A mere reshaping of digits adds no new information, though it may change the inductive bias.
+- Are 1D convolutions, 2D spatial kernels, multi-scale windows, modular/residue encodings, or arithmetic operators useful feature maps? Can carrying in base-b multiplication frustrate local patterns?
+- What would count as a quasi-factored feature: a sound constraint, a calibrated probabilistic prediction, or a measurable search-space reduction? Distinguish these explicitly.
+- Can feature quality generalize to unseen integers, different bit lengths and factor distributions, without leakage from known factors or dataset construction?
+- Does any feature or factor-search speedup survive comparison against cheap ordinary arithmetic baselines, taking encoding, kernel selection/training, inference and final verification into account? For n-tailored kernels, count all per-instance work.
+- A negative result (features not predictive beyond baselines, or cost exceeding direct search) is an acceptable outcome.
+
+No empirical result, claimed shortcut, complexity bound, novel factorization method, literature search, code, or formalization is offered at intake. The term factoring kernel is the owner's provisional name, not an established technique asserted here. If resumed, first select a finite synthetic integer distribution, measurable targets and fair computational baselines; then authorize a bounded campaign. 

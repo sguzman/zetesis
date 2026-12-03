@@ -169,3 +169,9 @@ Run 47161478226 job 144449846682: finite core and Lake build passed; local_resid
 ## 2026-12-03 — A04 complete
 
 Final repair CI 47164081092 job 144459210911 passed. All eleven Lean theorems report only standard axioms propext, Classical.choice, Quot.sound. Four real interval-integral theorems directly checked after finite Lake build. Evidence results/A04.md. Endpoint normalization, combined corrected certificate, dyadic specialization, convergence and finite-sample obstruction remain human-readable derivations, not separate checked declarations. Investigation and verification milestones complete (4/5). A05 ready: concise paper. Structural and Pages 47164081151 and 47164081065 passed. Other 69 topics parked. No external submission authorized.
+
+## 2026-12-03 — A05 complete
+
+Five-page LaTeX manuscript compiled locally; rendered pages inspected, overfull line repaired, one underfull bibliography line remains. Three numerical-analysis sources reopened on 2026-12-03. Source includes mathematical derivations, eleven checked theorem names, exact limitations, six bibliography entries (three literature, three provenance/evidence), reproducibility instructions and AI disclosure. Neutral project byline chosen pending any personal author-byline decision. Local PDF provided to owner; durable source and CI build workflow committed, hosted PDF artifact pending. See paper/README.md for exact local hashes and build provenance. No external submission or transfer. Latest previous Lean 47173194931, structural 47173194714, Pages 47173194724 all passed. A06 ready for final evidence audit; no further research campaign. Separate ZET-0071 factoring-kernel idea parked at owner request.
+
+ZET-0071 Factoring Kernels and Feature Extraction from Integer Encodings registered and parked, no research authorization. 71 registered, one active (ZET-0014 A06), 70 paused. No change to other parked campaigns.

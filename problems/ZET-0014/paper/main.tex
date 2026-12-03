@@ -1,0 +1,171 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,hyperref}
+\hypersetup{colorlinks=true,linkcolor=blue,urlcolor=blue}
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newcommand{\R}{\mathbb R}
+\newcommand{\dd}{\,\mathrm dt}
+\title{Nested Riemann Sums: Local Residual Refinement and Certified Quadrature Error}
+\author{Zetesis Research Note ZET-0014}
+\date{December 3, 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+We reconstruct a historical proposal to approximate the error of a Riemann sum by another Riemann sum. On a uniform left-endpoint grid, summing the refined local signed residuals yields exactly the finer left-endpoint rule. For a supplied Lipschitz constant, the corrected rule has a deterministic error radius inversely proportional to the refined number of cells. Agreement of finitely many samples, by contrast, gives no finite universal error bound for unrestricted continuous functions. We give elementary proofs, exact rational examples, and a record of eleven Lean-checked declarations covering finite refinement, telescoping and real interval-integral bounds. This is an expository reconstruction of standard quadrature principles, not a claim of a new numerical integration algorithm.
+\end{abstract}
+\section{Motivation and definitions}
+The original note asks for a nested Riemann sum: while taking a Riemann sum, use another to calculate the error of the raw sum \cite{original}. We interpret this as signed local residual integration. An absolute local residual would be a different quantity and would not generally furnish a signed correction.
+
+Let $a\le b$, $N\ge1$ be an integer, $h=(b-a)/N$, and $x_i=a+ih$ for $0\le i\le N$. For $f:[a,b]\to\R$ define
+\[
+ Q_N=h\sum_{i=0}^{N-1}f(x_i),\qquad I=\int_a^b f(t)\dd,\qquad E_N=I-Q_N.
+\]
+The integral and error are used only when $f$ is Riemann integrable. For a coarse cell, let $g_i(t)=f(t)-f(x_i)$ and $E_i=\int_{x_i}^{x_{i+1}}g_i(t)\dd$. For an integer $r\ge2$, put $s=h/r$ and define the finite signed corrections
+\[
+ D_i=s\sum_{j=0}^{r-1}\bigl(f(x_i+js)-f(x_i)\bigr),\qquad
+ D_{N,r}=\sum_{i=0}^{N-1}D_i.
+\]
+The corrected approximation is $A_{N,r}=Q_N+D_{N,r}$. All expressions use exact arithmetic and left endpoints, without double-counting right endpoints. When $a=b$, all weighted sums and integrals vanish.
+\section{Exact refinement and residual identities}
+\begin{proposition}[Refinement]
+For every $f$ defined on the grid, $A_{N,r}=Q_{rN}$.
+\end{proposition}
+\begin{proof}
+Since $rs=h$, expanding the correction cancels the coarse sum:
+\begin{align*}
+ Q_N+D_{N,r}
+ &= h\sum_i f(x_i)+s\sum_i\sum_j f(x_i+js)-sr\sum_i f(x_i)\\
+ &=s\sum_{i=0}^{N-1}\sum_{j=0}^{r-1} f(a+(ri+j)s)\\
+ &=s\sum_{m=0}^{rN-1}f(a+ms)=Q_{rN}.
+\end{align*}
+The reindexing is a bijection by quotient and remainder modulo $r$. No integrability assumption is needed.
+\end{proof}
+\begin{proposition}[Actual residual decomposition]
+If $f$ is Riemann integrable, then
+\[
+ E_N=\sum_{i=0}^{N-1}E_i,\qquad
+ E_N-D_{N,r}=\sum_{i=0}^{N-1}(E_i-D_i)=I-Q_{rN}.
+\]
+\end{proposition}
+\begin{proof}
+Linearity of the integral and finite interval additivity give
+\[
+ \sum_i E_i=\sum_i\int_{x_i}^{x_{i+1}}f(t)\dd
+ -\sum_i h f(x_i)=I-Q_N.
+\]
+Subtract the sum of corrections and apply Proposition 1. The signed sum of errors is not generally the sum of their absolute values.
+\end{proof}
+\begin{proposition}[Finite dyadic telescope]
+For every integer $k\ge0$,
+\[
+ Q_N+\sum_{\ell=0}^{k-1}D_{2^\ell N,2}=Q_{2^kN}.
+\]
+\end{proposition}
+\begin{proof}
+Proposition 1 gives $D_{2^\ell N,2}=Q_{2^{\ell+1}N}-Q_{2^\ell N}$. Cancellation yields the statement, with the empty sum interpreted as zero.
+\end{proof}
+\section{Certified error under supplied regularity}
+\begin{theorem}[Sharp Lipschitz certificate]
+Suppose $L\ge0$ is supplied and $|f(t)-f(u)|\le L|t-u|$ for all $t,u\in[a,b]$. Then
+\[
+ |E_i|\le\frac{Lh^2}{2},\qquad |E_N|\le B_N:=\frac{L(b-a)^2}{2N}.
+\]
+The global constant is sharp for this class.
+\end{theorem}
+\begin{proof}
+Lipschitz continuity implies integrability. For $x_i\le t\le x_{i+1}$ the residual obeys $|g_i(t)|\le L(t-x_i)$. Thus
+\[
+ |E_i|\le\int_{x_i}^{x_{i+1}}|g_i(t)|\dd
+ \le\int_{x_i}^{x_{i+1}}L(t-x_i)\dd=\frac{Lh^2}{2}.
+\]
+Summing these inequalities with the triangle inequality gives $NLh^2/2=B_N$. For $f(t)=Lt+c$, each residual is $L(t-x_i)$ and equality holds, including the zero-radius cases.
+\end{proof}
+\begin{proposition}[Corrected certificate]
+Under the hypotheses of Theorem 1,
+\[
+ |E_N-D_{N,r}|\le B_{rN}=\frac{B_N}{r}.
+\]
+In particular, $I\in[A_{N,r}-B_{rN},A_{N,r}+B_{rN}]$ and
+\[
+ \max(0,|D_{N,r}|-B_{rN})\le |E_N|\le |D_{N,r}|+B_{rN}.
+\]
+\end{proposition}
+\begin{proof}
+Apply Theorem 1 to the refined grid and use Proposition 1. The remaining estimates follow from the triangle and reverse triangle inequalities.
+\end{proof}
+A sufficient stopping condition for a positive tolerance $\varepsilon$ is a positive integer grid size $M\ge L(b-a)^2/(2\varepsilon)$. The radius, not necessarily the actual error, shrinks under refinement. Moreover $|D_{2^\ell N,2}|\le B_{2^\ell N}+B_{2^{\ell+1}N}$, a summable geometric majorant. The telescope therefore converges absolutely and its infinite correction sum equals $I-Q_N$.
+\section{Finite-sample obstruction and examples}
+\begin{proposition}[Noncertification from samples alone]
+For $a<b$ and any finite $S\subset[a,b]$, continuous functions agreeing at all points of $S$ can have arbitrarily different integrals.
+\end{proposition}
+\begin{proof}
+Let $p(t)=\prod_{z\in S}(t-z)^2$, with empty product one. It vanishes on $S$, is nonnegative, and is positive on a nonempty subinterval, since a finite set cannot cover $(a,b)$. Its integral $J$ is positive. For every finite radius $B\ge0$, the functions $0$ and $(B+1)p/J$ give identical zero samples and integrals $0$ and $B+1$. Scaling further defeats any proposed finite interval of possible integrals. For a deterministic adaptive sampler that terminates on the zero function after finitely many queries, take $S$ to be those queried points; induction on the queries yields the same transcript for the constructed witness.
+\end{proof}
+This argument does not hold with an arbitrary fixed Lipschitz constraint on the scaled witness. It shows why a nested difference alone cannot certify unrestricted continuous integrals, not why quadrature with independent regularity information must fail.
+
+Table~\ref{tab:examples} illustrates the signed correction on $[0,1]$ with $N=r=2$ except in the last row, where $N=1,r=2$. The exact rational fixture ledger includes twelve checks, all passed in a JavaScript BigInt rational evaluator; finite tests do not prove universal statements.
+\begin{table}[ht]
+\centering
+\begin{tabular}{lrrrrr}
+\toprule
+$f(t)$ & $Q_N$ & $D_{N,r}$ & $Q_{rN}$ & $I$ & $E_N-D_{N,r}$\\
+\midrule
+$t$ & $1/4$ & $1/8$ & $3/8$ & $1/2$ & $1/8$\\
+$-t$ & $-1/4$ & $-1/8$ & $-3/8$ & $-1/2$ & $-1/8$\\
+$t^2$ & $1/8$ & $3/32$ & $7/32$ & $1/3$ & $11/96$\\
+$t(t-1/2)$ & $0$ & $0$ & $0$ & $1/12$ & $1/12$\\
+\bottomrule
+\end{tabular}
+\caption{Exact illustrative values. The negative-linear row is a sign reversal of the linear example; the executed negative-linear fixture used $N=1$.}
+\label{tab:examples}
+\end{table}
+\section{Relationship to established quadrature}
+Composite rules partition an interval and sum elementary quadrature contributions; the NIST DLMF presents composite trapezoidal and Simpson rules and Romberg integration \cite{dlmf}. Our residual construction produces precisely the composite refined left rule, without changing its order. Richardson extrapolation instead combines approximations to cancel leading terms of an error expansion \cite{persson}. Here adding the raw difference to the coarse approximation simply selects the finer one; no expansion is required or exploited. Adaptive Simpson quadrature uses local comparisons to decide where further subdivisions are needed \cite{clp}; our frozen construction refines every cell and uses a supplied regularity constant for the certificate. These comparisons are a bounded orientation, not an exhaustive priority search or a performance comparison.
+\section{Formal verification and reproducibility}
+The Lean project is pinned to Lean 4.19.0 and mathlib commit \href{https://github.com/leanprover-community/mathlib4/commit/c44e0c8ee63ca166450922a373c7409c5d26b00b}{\texttt{c44e0c8ee63c}}. The successful verification run \cite{ci} checks the finite module, builds it with Lake, and directly checks the analytic module. Table~\ref{tab:lean} lists the declarations in namespace \texttt{NestedQuadrature}. All eleven report only \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}; no \texttt{sorryAx} appears. The two modules and evidence reports are available in the problem repository \cite{repo}.
+\begin{table}[ht]
+\centering\small
+\begin{tabular}{p{0.42\linewidth}p{0.50\linewidth}}
+\toprule
+Checked declaration & Scope\\
+\midrule
+\texttt{block\_refinement} & Finite residual cancellation\\
+\texttt{reindex}, \texttt{index\_value} & Rectangular-to-global sum and index bijection\\
+\texttt{refinement} & Reindexed refinement identity\\
+\texttt{uniform\_refinement} & Real grid coordinates, fine step $s$, coarse step $sr$\\
+\texttt{telescope} & Abstract finite difference telescoping\\
+\texttt{telescope\_corrections} & Abstract telescoping given successive corrections\\
+\texttt{local\_residual} & Real interval-integrable residual identity\\
+\texttt{local\_lipschitz} & Continuous-on-interval local bound with pointwise residual bound\\
+\texttt{residual\_decomposition} & Adjacent interval-integral decomposition\\
+\texttt{composite\_bound} & Real uniform-grid bound $NLh^2/2$\\
+\bottomrule
+\end{tabular}
+\caption{Machine-checked core; eleven declarations.}
+\label{tab:lean}
+\end{table}
+
+The composite theorem assumes $h,L\ge0$, continuity on $[a,a+Nh]$, and the pairwise Lipschitz bound there. The Lean integrals are mathlib real interval integrals, which agree with classical Riemann integrals for continuous functions. The equivalence bridge is not separately formalized here. The endpoint normalization $h=(b-a)/N$, the combined corrected certificate, the dyadic specialization and infinite convergence, and the finite-sample obstruction are conventional mathematical derivations, not separate checked Lean declarations. In particular, the polynomial witness has not been formalized. The work does not certify floating-point evaluation or infer a Lipschitz constant from data.
+
+Reproduction from the problem's \texttt{lean/} directory (pinned dependencies in the manifest):
+\begin{verbatim}
+lake exe cache get
+lake env lean NestedQuadrature.lean
+lake build
+lake env lean NestedQuadrature/Analytic.lean
+\end{verbatim}
+The original run bounded each proof/build command to 60 seconds; cache retrieval was separate. The exact fixture ledger and reproduction script reside in \texttt{results/}. No independent peer review is claimed.
+\section{Conclusion}
+Nested signed residual integration gives a direct interpretation of uniform refinement, and its finite corrections telescope. With an externally justified Lipschitz constant it also yields a sharp deterministic error certificate; without such information, finite sample agreement alone cannot establish a universal guarantee. The main result is a documented and partially specialized machine-checked reconstruction, not a new fast integration method.
+
+\paragraph{Provenance and AI disclosure.} The idea originated in the repository owner's historical mathematics notes. Substantive AI assistance was used to reconstruct the specification, develop proofs, write Lean code, execute checks through hosted CI, and draft this manuscript. The note is a project research artifact; no independent human review or external submission is asserted.
+\begin{thebibliography}{9}
+\bibitem{original} Historical mathematics notes, M057. \url{https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/math.md}.
+\bibitem{dlmf} NIST Digital Library of Mathematical Functions, \S3.5, Quadrature. \url{https://dlmf.nist.gov/3.5}. Accessed December 3, 2026.
+\bibitem{persson} P.-O. Persson, Math 128A, Chapter 4: Numerical Differentiation and Integration, UC Berkeley. \url{https://persson.berkeley.edu/math128a/lecture_notes/math128a_lecture_notes_chapter_4.html}. Accessed December 3, 2026.
+\bibitem{clp} CLP-2 Integral Calculus, Adaptive Quadrature, University of British Columbia. \url{https://personal.math.ubc.ca/~CLP/CLP2/clp_2_ic/ap_adaptive.html}. Accessed December 3, 2026.
+\bibitem{ci} Zetesis, Lean verification run 47164081092. \url{https://github.com/sguzman/zetesis/actions/runs/47164081092}.
+\bibitem{repo} Zetesis, ZET-0014 research record and source. \url{https://github.com/sguzman/zetesis/tree/main/problems/ZET-0014}.
+\end{thebibliography}
+\end{document}

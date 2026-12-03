@@ -23,3 +23,5 @@ A02 records elementary deductive arguments: the signed local residual correction
 The finite refinement core now has seven checked Lean theorems, including real-coordinate refinement and abstract telescoping. Actual interval-integral error bounds remain human-readable arguments pending analytic formalization.
 
 All eleven Lean declarations now pass, including the four real interval-integral theorems establishing local residual and composite error bounds under explicit hypotheses. The geometric step-size bound is checked; endpoint normalization, corrected-certificate corollary and finite-sample obstruction remain human-readable arguments. A manuscript is next.
+
+The five-page manuscript, *Nested Riemann Sums: Local Residual Refinement and Certified Quadrature Error*, has been compiled locally. [Manuscript source](https://github.com/sguzman/zetesis/blob/main/problems/ZET-0014/paper/main.tex) and [reproduction notes](https://github.com/sguzman/zetesis/blob/main/problems/ZET-0014/paper/README.md) are available; final evidence audit remains pending.

@@ -1,0 +1,40 @@
+name: ZET-0014 paper build
+on:
+  push:
+    paths:
+      - 'problems/ZET-0014/paper/main.tex'
+      - '.github/workflows/zet0014-paper.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: problems/ZET-0014/paper
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install TeX
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends latexmk texlive-latex-extra poppler-utils
+      - name: Build and verify PDF
+        run: |
+          pdflatex --version | head -n 1
+          latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+          pdfinfo main.pdf
+          sha256sum main.tex main.pdf | tee SHA256SUMS
+          pdftotext main.pdf manuscript.txt
+          grep -F 'Nested Riemann Sums' manuscript.txt
+          grep -F 'composite' manuscript.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zet0014-paper
+          path: |
+            problems/ZET-0014/paper/main.pdf
+            problems/ZET-0014/paper/main.tex
+            problems/ZET-0014/paper/SHA256SUMS
+          retention-days: 90
+          if-no-files-found: error
