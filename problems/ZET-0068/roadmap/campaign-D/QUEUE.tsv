@@ -1,0 +1,7 @@
+id	state	depends_on	artifact_or_exit
+D01	parked	owner-authorization; A complete	D-SPEC.md; state transition definitions and dependencies on B/C or explicit stubs.
+D02	parked	D01	D-ARCHITECTURE.md; comparative design matrix, conditional isolation and replay arguments.
+D03	parked	D02	D-FIXTURES.tsv and Rust research tests; actual execution evidence, no network deployment.
+D04	parked	D03	D-EXPERIMENT.md and reproducible traces; compare outcomes against declared finality rules.
+D05	parked	D04	D-INTEROP.md and D-SOURCES.md; conservation, rollback and trust boundaries, no actual bridge.
+D06	parked	D05	D-CONCLUSION.md; candidate interfaces for E/G, explicit exclusions and stop.

@@ -1,0 +1,7 @@
+id	state	depends_on	artifact_or_exit
+G01	parked	owner-authorization; A complete	G-THEOREMS.md; dependency DAG, theorem-to-claim mapping and pinned Lean/mathlib availability plan.
+G02	parked	G01	lean-toolchain, Lake manifest and source; actual build evidence or toolchain blocker; no root flake changes.
+G03	parked	G02	Lean theorem files, build output and axiom inventory; no sorry/admit in claimed checked results.
+G04	parked	G03	Lean theorem files and checked examples; explicit separation between abstract transition and implementation.
+G05	parked	G04	G-VERIFICATION.md; per-theorem status, exact commands and limitations; no blanket correctness claim.
+G06	parked	G05	G-CONCLUSION.md; no automatic formalization of B–F or Rust refinement; stop.

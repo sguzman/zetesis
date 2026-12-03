@@ -57,3 +57,7 @@ A01: on explicit Medium resume, check this provisional MODEL.md against the orig
 ## A01 checkpoint
 
 The owner resumed on 2026-12-02. A01 completed with SPEC-v1.md and FIXTURES-v1.md. MODEL.md remains historical A-v0. The next package is A02; QUEUE.tsv is authoritative for task state. No other campaign authorized.
+
+## Follow-on roadmap prepared — 2026-12-02 local date
+
+Owner authorized planning only for campaigns B–G, explicitly postponing research. [Roadmap](roadmap/INDEX.md) contains six independent plans, 36 parked packages, candidate obligations, dependencies, resource ceilings, activation and stop gates. Campaign A remains complete (5/5); final closure structural CI 47013848379 and Pages 47013848375 passed. No research or implementation begun, no campaign selected, no progress reset, no public summary changed. All 69 topics remain parked. Future explicit authorization must identify a campaign; generic continue does not activate one.

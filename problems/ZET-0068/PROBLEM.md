@@ -1,10 +1,10 @@
 # ZET-0068 — External-Activity-Indexed Currency Networks
 
-- Status: exploring (Campaign A; A01 complete, A02 ready).
+- Status: paused (Campaign A completed; follow-on roadmap parked).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: 2026-12-02 selected ZET-0068 for bounded research iteration; High setup now, Campaign A execution on explicit Medium resume. No production implementation, external APIs, real funds or launch.
-- Next action: A02 — implement and execute the bounded reference evaluator against A-v1 fixtures.
+- Next action: await explicit owner authorization of one follow-on campaign; see roadmap/INDEX.md.
 - Research budget: CPU-only bounded synthetic analysis as defined in CAMPAIGN.md; no paid resources.
 
 ## Original intuition (verbatim)
@@ -82,3 +82,7 @@ Recorded conditional indistinguishability argument, threat/assumption table, ent
 ## Campaign A closure — 2026-12-02 local date
 
 A06 evidence inventory and synthesis recorded in results/A06.md. Recounted persisted grid and fixture-result rows, verified A05 CI/site success, reopened three primary sources. Six packages complete, five milestones complete for Campaign A. No new tests or machine-checked proofs; broader research remains open. Paused awaiting explicit owner authorization; no B–G campaign started. Closure publication checks pending.
+
+## Follow-on roadmap prepared — 2026-12-02 local date
+
+Owner authorized planning only for campaigns B–G, explicitly postponing research. [Roadmap](roadmap/INDEX.md) contains six independent plans, 36 parked packages, candidate obligations, dependencies, resource ceilings, activation and stop gates. Campaign A remains complete (5/5); final closure structural CI 47013848379 and Pages 47013848375 passed. No research or implementation begun, no campaign selected, no progress reset, no public summary changed. All 69 topics remain parked. Future explicit authorization must identify a campaign; generic continue does not activate one.

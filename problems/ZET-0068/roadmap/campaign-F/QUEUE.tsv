@@ -1,0 +1,7 @@
+id	state	depends_on	artifact_or_exit
+F01	parked	owner-authorization; A complete	F-SCOPE.md; named metric, provider, docs-only baseline and separate gate for any live access.
+F02	parked	F01	F-SOURCES.md and F-METRICS.tsv; at most eight primary documents per provider; flag unknowns, no legal assurance.
+F03	parked	F02	F-GAP.md; requirement-to-evidence matrix; no inferred undocumented endpoints.
+F04	parked	F03	F-COSTS.md and bounded calculation script/results; no actual paid usage, clearly label estimates.
+F05	parked	F04	F-PILOT.md; proposed or measured result distinguished; no credentials in repo; no collection of personal data.
+F06	parked	F05	F-CONCLUSION.md; conditional go/no-go/unknown per requirement, not a launch decision; stop.

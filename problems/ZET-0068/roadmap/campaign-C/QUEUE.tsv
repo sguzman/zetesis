@@ -1,0 +1,7 @@
+id	state	depends_on	artifact_or_exit
+C01	parked	owner-authorization; A complete	C-SPEC.md; explicit states and competing policy definitions, no final legal entitlement choice.
+C02	parked	C01	C-POLICIES.md; case table including rotation, loss, disputed and unclaimed states.
+C03	parked	C02	C-FIXTURES.tsv, research-only Rust evaluator/tests; executed evidence or explicit blocker.
+C04	parked	C03	C-EXPERIMENT.md with reproducible bounded traces and counterexamples; no actual identities.
+C05	parked	C04	C-ASSUMPTIONS.md and C-SOURCES.md; trust/residual-risk matrix and source provenance.
+C06	parked	C05	C-CONCLUSION.md; unresolved governance/ownership choices and stop.

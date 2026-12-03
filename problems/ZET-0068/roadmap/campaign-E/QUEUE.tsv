@@ -1,0 +1,7 @@
+id	state	depends_on	artifact_or_exit
+E01	parked	owner-authorization; A complete	E-SPEC.md; explicit objective functions, units, equilibrium notion and null hypotheses; separate calibration from assumptions.
+E02	parked	E01	E-ANALYSIS.md; exact assumptions and derivations; no forecast or claim of real value.
+E03	parked	E02	E-FIXTURES.tsv, Rust tests and deterministic simulations; actual runs recorded.
+E04	parked	E03	E-EXPERIMENT.md; distributions, null/negative results, parameter ranges and counterexamples; no real-world extrapolation.
+E05	parked	E04	E-LIMITS.md and E-SOURCES.md; compare baseline/alternative costs without invented empirical data.
+E06	parked	E05	E-CONCLUSION.md; no final monetary policy choice or investment/launch recommendation; stop.

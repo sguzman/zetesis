@@ -1,0 +1,7 @@
+id	state	depends_on	artifact_or_exit
+B01	parked	owner-authorization; A complete	B-SPEC.md; explicit latent-world/report model, failure taxonomy, candidate claims and exact bounds.
+B02	parked	B01	B-TRUST.md; hypotheses and boundaries for each rule; no consensus claim.
+B03	parked	B02	B-FIXTURES.tsv and research-only Rust tests; actual CI evidence or explicit blocked result.
+B04	parked	B03	B-EXPERIMENT.md plus deterministic script/output; at most 10,000 comparisons; state assumptions, not empirical reliability.
+B05	parked	B04	B-REVISIONS.md and B-SOURCES.md; formal version lifecycle, trust matrix and verified source provenance.
+B06	parked	B05	B-CONCLUSION.md and evidence inventory; record unresolved truth/availability assumptions; stop.
