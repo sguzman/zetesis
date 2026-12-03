@@ -195,3 +195,5 @@ Owner requested non-Collatz audit of historical repositories before kernel resea
 2026-12-03 — Historical excavation E02 batch 5: twelve complex/iteration scripts screened. H26–H30 in audit/2026-12-03-historical-excavation/FINDINGS-06.md; recovered quadratic affine conjugacy, complex potential-field experiments and harmonic operator identities. E02 ready; no kernel experiments or new IDs.
 
 2026-12-03 — Historical excavation E02 batch 6: fourteen further sources screened, historical sliding-window digit and text statistics recovered. H31–H35 in audit/2026-12-03-historical-excavation/FINDINGS-07.md. E02 complete, E03 ready; no kernel experiments or new IDs.
+
+2026-12-03 — Historical excavation E03 batch 1: all seven remaining queued MathematicaMathFun sources retrieved and selected input cells screened. H36–H39 in audit/2026-12-03-historical-excavation/FINDINGS-08.md. E03 still ready for ambiguous exclusion review; no kernel experiments or new IDs.

@@ -65,3 +65,7 @@ Twelve additional sources screened (eleven content, one mixed). MathematicaMathF
 ## E02 batch 6
 
 Fourteen additional queued sources screened, one mixed/provisional, plus direct reread of units-as-context. MathematicaMathFun now 82 screened-content + 9 mixed screened, 7 queued. Findings H31–H35 in FINDINGS-07.md. E02 complete; E03 ready for larger notebooks and ambiguous mixed-file review. No new IDs or executed experiments.
+
+## E03 batch 1
+
+Seven remaining queued sources screened, including the 2.96 MB connections.wls export. No queued MathematicaMathFun files remain: 89 screened-content + 9 mixed screened, 28 provisional Collatz exclusions, 5 duplicates, 2 metadata. Findings H36–H39 in FINDINGS-08.md. E03 remains ready to review ambiguous exclusions. Notebook scanner was heuristic; compressed outputs not decoded.
