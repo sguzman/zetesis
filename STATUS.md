@@ -183,3 +183,5 @@ Final archival audit complete; see results/A06.md. Six packages complete, five m
 ## 2026-12-03 — Historical research excavation E01
 
 Owner requested non-Collatz audit of historical repositories before kernel research. Pinned four source trees, inventoried 259 blob entries, first content screen and findings in audit/2026-12-03-historical-excavation/README.md. collatz-junk excluded. ZET-0071 remains paused during excavation. Recovered historical logarithmic factor encoding, arithmetic convolution and original alternative-combinator definitions; no new mathematical results or problem IDs. E02 ready. No other campaign resumed.
+
+2026-12-03 — Historical excavation E02 batch 1: ten iteration-related scripts screened, five existing problem statements reopened for deduplication. Findings H08–H11 preserved in audit/2026-12-03-historical-excavation/FINDINGS-02.md. No new IDs, no experiments. E02 remains ready; kernel parked.

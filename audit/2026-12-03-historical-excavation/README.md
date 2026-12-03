@@ -41,3 +41,7 @@ Pinned source trees in SOURCES.tsv; exact blob inventory in INVENTORY.tsv. Scree
 ```
 
 First findings: FINDINGS-01.md. Continue with E02 in QUEUE.tsv. No new problem IDs yet. Before registering a new question compare exact existing PROBLEM.md, not titles alone. Distinguish original source from proposed formalization and standard baseline, and retain exact source path, commit, lines. Stop after coverage audit; no autonomous expansion to other repos. No GPU, external submissions or paid resources. Source retrieval batches bounded to approximately 10–15 files per turn; large notebook inputs inspect text/cell structure in chunks and report inaccessible material. User asked for broad excavation; do not start factoring implementation until this review is concluded.
+
+## E02 batch 1
+
+Ten additional unique scripts screened; MathematicaMathFun now 28 screened-content + 1 mixed screened, 69 queued. See FINDINGS-02.md. E02 remains ready. The original JSON counts above are the E01 snapshot, not current counts.

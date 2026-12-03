@@ -1,0 +1,29 @@
+# E02 batch 1 — iteration and arithmetic structure
+
+Ten unique Wolfram exports retrieved; selected mathematical cells inspected. No execution. No explicit Collatz keyword found in these ten, but this is not a semantic proof of absence. Reopened existing ZET-0002, 0005, 0018, 0027 and 0021 problem statements for overlap.
+
+## H08 — Coefficient arrays of iterated maps
+
+[iterated_coefficients.wls lines 242–262](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iterated_coefficients.wls#L242-L262) compares recurrence solving for affine, monomial and quadratic maps. [Lines 428–530](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iterated_coefficients.wls#L428-L530) extract coefficients from iterated affine functions, then coefficients in the parameter a. [iterated_calculus.wls lines 337–457](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iterated_calculus.wls#L337-L457) shifts operation labels and constructs coefficient arrays. [iterate_algebra.wls lines 81–113](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iterate_algebra.wls#L81-L113) attempts RSolve for the same classes.
+
+Existing ZET-0002 already covers affine/monomial formulas and rank-shift transfer, including a failed unrestricted claim. Do not register duplicates. Concrete new connection to H04: exact coefficient arithmetic for nonlinear iterates is a candidate feature-extraction problem, not necessarily a closed-form iteration problem. A proposed bounded future baseline uses truncated formal power series and compares coefficient valuations or denominator growth against ordinary composition. No claim that the source contains this precise proposed experiment.
+
+## H09 — Symbolic expression graphs and operation-rank transfer
+
+[iteration_as_graph.wls lines 275–430](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iteration_as_graph.wls#L275-L430) explicitly constructs ExpressionGraph of iterates, maps Plus/Times/Power to color or abstract operator labels, compares expanded affine and monomial expressions, and experiments with operation rank substitution. This supplies actual historical exploratory code behind ZET-0002, not a second independent problem. The expression graphs might be useful for testing whether syntax-only features retain semantic distinctions. Cross-reference ZET-0027 and ZET-0016; exact scope of latter still to be checked. No universal rank-shift identity inferred.
+
+## H10 — Complex embedding versus genuine iteration
+
+[iterated_arith_as_complex_num.wls lines 89–228](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iterated_arith_as_complex_num.wls#L89-L228) expresses affine maps on complex inputs and compares powers of the resulting complex expression, with substitutions y=a x+b. [iter_as_matrix_rotation.wls lines 157–337](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iter_as_matrix_rotation.wls#L157-L337) explores coefficient arrays and rotations. [iteration_as_linear_trans.wls lines 189–277](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iteration_as_linear_trans.wls#L189-L277) investigates expressions involving 3^n and integral geometry. [iteration_as_complex_algebra.wls lines 13–133](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/iteration_as_complex_algebra.wls#L13-L133) tests logarithmic/exponential equations and recurrences.
+
+A useful distinction for future work: ordinary complex powers, matrix powers, and self-composition of a nonlinear function are not interchangeable. For affine maps the homogeneous-coordinate matrix [[a,b],[0,1]] gives an exact composition representation; this is an elementary proposed baseline, not a recovered theorem. ZET-0002 and ZET-0005 already cover the principal iteration questions. A distinct finite-dimensional representation obstruction could be considered only after the rest of this cluster is reviewed.
+
+## H11 — Geometry, formal series and conjugacy
+
+[real_iteration.wls lines 17–238](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/real_iteration.wls#L17-L238) experiments with arc-length normalization and writes a conjugacy expression using an inverse function. [Lines 254–294](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/real_iteration.wls#L254-L294) compare Taylor coefficients of repeated cosine composition. [series-iter.wls lines 349–433](https://github.com/sguzman/MathematicaMathFun/blob/f8cd2d6bd96ec6e356c4067e959504919bccf427/wls/series-iter.wls#L349-L433) tries solving a curvature equality, Fourier/Laplace transformations, Padé approximation and inverse series.
+
+The curvature experiments overlap ZET-0018, while conjugacy/fractional iteration overlaps ZET-0005. The sine and cosine coefficient experiments together strengthen H04 as a potential distinct candidate: for odd sine formal iterates, exact rational coefficient structure can be examined at fixed truncation degree and iterate count; cosine compositions may have nonzero/transcendental constants, so do not assume the same rational formal-series model. Inverse series and Padé approximants are standard methods. No recovered general formula or numerical claim.
+
+## Disposition
+
+Ten more source files screened, all still read-only. H08–H11 are evidence and candidate directions, not new registered problems. H04 gains corroborating source material; H09/H10 attach to existing iteration work. E02 remains ready for additional unique non-Collatz scripts; no kernel implementation or other campaign activated.
