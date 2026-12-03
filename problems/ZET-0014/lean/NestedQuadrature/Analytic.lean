@@ -29,9 +29,14 @@ theorem local_lipschitz (f : ℝ → ℝ) (a b L : ℝ)
       intervalIntegral.integral_mono_on hab
         (hg.intervalIntegrable_of_Icc hab) (hh.intervalIntegrable a b) hl
     _ = L*(b-a)^2/2 := by
-      rw [intervalIntegral.integral_const_mul,
-        intervalIntegral.integral_sub (continuous_id.intervalIntegrable a b)
-          (continuous_const.intervalIntegrable a b)]
+      have hid : IntervalIntegrable (fun t : ℝ => t) volume a b :=
+        continuous_id.intervalIntegrable a b
+      have hc : IntervalIntegrable (fun _ : ℝ => a) volume a b :=
+        continuous_const.intervalIntegrable a b
+      have hsub : (∫ t in a..b, t - a) =
+          (∫ t in a..b, t) - (∫ _ in a..b, a) :=
+        intervalIntegral.integral_sub hid hc
+      rw [intervalIntegral.integral_const_mul, hsub]
       simp only [integral_id, intervalIntegral.integral_const, smul_eq_mul]
       ring
 
@@ -53,7 +58,7 @@ theorem residual_decomposition (f : ℝ → ℝ) (x : ℕ → ℝ) (N : ℕ)
 
 -- Composite uniform-step certificate in geometric form N*L*h^2/2.
 theorem composite_bound (f : ℝ → ℝ) (a h L : ℝ) (N : ℕ)
-    (hh : 0 ≤ h) (hL : 0 ≤ L) (hf : ContinuousOn f (Icc a (a+(N:ℝ)*h)))
+    (hh : 0 ≤ h) (_hL : 0 ≤ L) (hf : ContinuousOn f (Icc a (a+(N:ℝ)*h)))
     (hl : ∀ s ∈ Icc a (a+(N:ℝ)*h), ∀ t ∈ Icc a (a+(N:ℝ)*h),
       |f t-f s| ≤ L*|t-s|) :
     |(∫ t in a..a+(N:ℝ)*h, f t) -
