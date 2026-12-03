@@ -63,7 +63,9 @@ theorem uniform_refinement {N r : ℕ} (a s : ℝ) (f : ℝ → ℝ) :
     congr 1
     ring
   rw [h]
-  exact refinement s _ _
+  exact refinement (N := N) (r := r) s
+    (fun i : Fin N => f (a + (i.val : ℝ) * (s * r)))
+    (fun m : Fin (N * r) => f (a + (m.val : ℝ) * s))
 
 theorem telescope (Q : ℕ → ℝ) (k : ℕ) :
     Q 0 + ∑ l ∈ Finset.range k, (Q (l + 1) - Q l) = Q k := by
