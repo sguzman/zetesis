@@ -25,3 +25,7 @@ Owner explicitly resumed on Medium. Frozen SPEC-v1.md: signed local residuals, u
 ## 2026-12-03 — A02 complete
 
 Recorded C001–C006 elementary deductive arguments and C007 three-source orientation in results/A02.md. Exact rational fixtures: 12/12 passed in JavaScript BigInt tool runtime; saved candidate reproduction script and actual result table. No standalone Node rerun or Lean verification. Local residual correction equals ordinary uniform left-grid refinement; supplied Lipschitz certificate sharp for linear functions; finite sample-only obstruction proved informally with scaled polynomial witness. No novelty claim. A01 structural and Pages checks 47131654093 and 47131654128 passed. Progress remains 2/5; A03 ready. Other 69 topics parked.
+
+## 2026-12-03 — A03 proof candidate and CI dispatch
+
+Created isolated Lean v4.19.0 project with mathlib release commit c44e0c8ee63ca166450922a373c7409c5d26b00b, upstream compatible toolchain and transitive manifest retrieved. Authored seven finite theorem candidates including explicit rectangular-to-global index equivalence and real sample-coordinate refinement; finite telescoping is abstract over sequence/correction, not yet instantiated at dyadic grid sizes. Dedicated 10-minute hosted workflow runs cache provisioning, pinned-manifest check and 60-second proof/build commands with axiom prints. No local Lean run, no proof or cache success claimed. A03 remains ready pending actual CI evidence; A04 not started. A02 structural/site workflows 47134421655 and 47134421822 succeeded.

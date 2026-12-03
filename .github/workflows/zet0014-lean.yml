@@ -1,0 +1,32 @@
+name: ZET-0014 Lean verification
+on:
+  push:
+    paths:
+      - 'problems/ZET-0014/lean/**'
+      - '.github/workflows/zet0014-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: problems/ZET-0014/lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve and obtain pinned cache
+        run: |
+          lean --version
+          lake --version
+          lake exe cache get
+          git diff --exit-code -- lake-manifest.json lean-toolchain
+      - name: Check finite proofs and axioms
+        run: |
+          timeout 60s lake env lean NestedQuadrature.lean
+          timeout 60s lake build
