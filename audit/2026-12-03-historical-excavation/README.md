@@ -1,0 +1,43 @@
+# Historical research excavation
+
+Owner request 2026-12-03: study MathematicaMathFun, articles, math-portfolio, math-research for promising original ideas before working on the factoring kernel; ignore Collatz because it has a separate project. collatz-junk excluded entirely. Original repositories read-only; no execution or claims of mathematical novelty. This is a bounded archival review, not a research campaign on every candidate.
+
+Pinned source trees in SOURCES.tsv; exact blob inventory in INVENTORY.tsv. Screened-content means retrieved content and inspected selected relevant cells or passages, not exhaustive proof or line-by-line review. Excluded-collatz-provisional uses filename and portfolio categorization, so mixed non-Collatz cells may still need selective screening; do not treat filename classification as proof of sole content. No Wolfram execution. Duplicate detection is within each repository by blob hash. Generated documents and nonmath materials lower priority. Counts:
+
+```json
+{
+  "MathematicaMathFun": {
+    "total": 133,
+    "metadata": 2,
+    "queued": 79,
+    "screened-content": 18,
+    "excluded-collatz-provisional": 28,
+    "duplicate": 5,
+    "mixed-collatz-screened": 1
+  },
+  "articles": {
+    "total": 103,
+    "metadata": 15,
+    "nonmath-or-low-priority": 16,
+    "derived-or-binary": 35,
+    "queued": 19,
+    "duplicate": 15,
+    "screened-content": 3
+  },
+  "math-portfolio": {
+    "total": 17,
+    "metadata": 3,
+    "screened-content": 6,
+    "queued": 7,
+    "excluded-collatz": 1
+  },
+  "math-research": {
+    "total": 6,
+    "metadata": 2,
+    "screened-content": 1,
+    "derived-or-binary": 3
+  }
+}
+```
+
+First findings: FINDINGS-01.md. Continue with E02 in QUEUE.tsv. No new problem IDs yet. Before registering a new question compare exact existing PROBLEM.md, not titles alone. Distinguish original source from proposed formalization and standard baseline, and retain exact source path, commit, lines. Stop after coverage audit; no autonomous expansion to other repos. No GPU, external submissions or paid resources. Source retrieval batches bounded to approximately 10–15 files per turn; large notebook inputs inspect text/cell structure in chunks and report inaccessible material. User asked for broad excavation; do not start factoring implementation until this review is concluded.

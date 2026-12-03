@@ -179,3 +179,7 @@ ZET-0071 Factoring Kernels and Feature Extraction from Integer Encodings registe
 ## 2026-12-03 — A06 concluded
 
 Final archival audit complete; see results/A06.md. Six packages complete, five milestones complete. Eleven checked Lean declarations, twelve exact rational fixtures, five-page manuscript and successful hosted PDF artifact 15769375490 (expires 2027-03-03). Durable LaTeX source and rebuild recipe remain in repo; PDF binary not committed. Source/hash and artifact metadata verified; artifact ZIP not independently rehashed. Owner wants this informal draft retained, publication editing later in math-papers. No transfer or external submission. ZET-0071 factoring-kernel idea preserved and parked. Stop: no active campaigns, 70 paused topics and one concluded. Closure commit CI pending until verified.
+
+## 2026-12-03 — Historical research excavation E01
+
+Owner requested non-Collatz audit of historical repositories before kernel research. Pinned four source trees, inventoried 259 blob entries, first content screen and findings in audit/2026-12-03-historical-excavation/README.md. collatz-junk excluded. ZET-0071 remains paused during excavation. Recovered historical logarithmic factor encoding, arithmetic convolution and original alternative-combinator definitions; no new mathematical results or problem IDs. E02 ready. No other campaign resumed.

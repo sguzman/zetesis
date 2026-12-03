@@ -1,0 +1,6 @@
+repo	commit	tree	scope
+MathematicaMathFun	f8cd2d6bd96ec6e356c4067e959504919bccf427	7290df9a5d3d97065e52c2e9965d1bad2df2af2c	read-only source; non-Collatz content
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	957f27abfadd016489646ee2d7f273593d44aed4	read-only source; non-Collatz content
+math-portfolio	0e2c5b2d1681114d145e7d301f5a544a4e9866c0	87f5e88230ec8d3fa4d7f4ce39c57c6e373cd3aa	read-only source; non-Collatz content
+math-research	704b140efc5760d1e60380cf95727619cc9ee2bc	9f1282a0f55169aba8b62d7fda6d313cdcf4f939	read-only source; non-Collatz content
+collatz-junk	-	-	excluded entire repository by owner instruction
