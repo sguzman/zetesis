@@ -3,5 +3,5 @@ A01	complete	-	SPEC-v1.md; reconciled fixture definitions and domain
 A02	complete	A01	research-only reference evaluator; actual test evidence
 A03	complete	A02	bounded proof/counterexample report C001-C007
 A04	complete	A03	synthetic sensitivity and concentration report C008
-A05	ready	A04	trust/entitlement comparison and source orientation C009
-A06	queued	A01-A05	synthesis, evidence audit, conclusion and explicit stop
+A05	complete	A04	trust/entitlement comparison and source orientation C009
+A06	ready	A01-A05	synthesis, evidence audit, conclusion and explicit stop

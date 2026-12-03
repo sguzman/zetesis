@@ -101,3 +101,9 @@ A03 evidence and public summary committed next; structural/site verification pen
 
 Executed 7670 bounded synthetic comparisons in JavaScript, preserved script and full output. Split comparisons: 385 gains, 224 losses, 3141 unchanged. Unilateral increments: 0 focal losses, 46 unchanged competitors gaining. Deductive sensitivity, missing-data and supply/concentration examples recorded in results/A04.md. Independent small-integer evaluator, not Rust execution; no real platform data or economic viability claim. A05 ready; milestone remains 2/5.
 Pending remote persistence and structural/site checks for A04. Next A05; other 68 questions remain parked.
+
+## A05 complete — 2026-12-02 local date
+
+Recorded conditional indistinguishability argument, threat/assumption table, entitlement and correction alternatives, and three primary-source orientations in results/A05.md. No real oracle, identity or correction implementation and no final design decision. A03 and A04 structural/site workflows passed (47005886225, 47005886212, 47007348888, 47007349355). All investigation packages A02–A05 documented; progress 3/5. A06 ready for evidence audit and conclusion. Other 68 questions remain parked.
+
+A05 remote persistence and publication checks pending; next A06. No further campaigns authorized.

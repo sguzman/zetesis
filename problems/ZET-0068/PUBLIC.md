@@ -43,3 +43,7 @@ Seven human-readable deductive arguments support the abstract reference model's 
 ## Synthetic incentive analysis
 
 A bounded grid of 7,670 synthetic comparisons found that largest-remainder rounding can change a group's payout when its activity is split among multiple entity identifiers, even though aggregate activity is unchanged. Both gains and losses occur. Exact linear issuance is additive in counts; ideal rational fixed-budget shares are also group-additive before rounding. This distinguishes accounting conservation from incentive neutrality. These are abstract comparisons, not real platform evidence or economic validation.
+
+## Observation and entitlement boundaries
+
+A conditional information argument shows that a ledger restricted to identical observation transcripts cannot distinguish external worlds with different true activity. Authenticated reports, append-only history and deterministic settlement provide different guarantees from measurement truth. Entitlement and correction alternatives are documented, but no final oracle or account-control protocol is selected. The bounded investigation is complete; evidence audit and synthesis remain.
