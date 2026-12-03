@@ -1,10 +1,10 @@
 # ZET-0014 — Nested Quadrature and Certified Error
 
-- Status: exploring (Campaign A; A05 complete, A06 ready).
+- Status: concluded (Campaign A; A01–A06 complete).
 - Field: Numerical analysis.
 - Owner authorization: historical intake 2026-12-02; explicitly resumed 2026-12-03 for bounded mathematical research, Lean verification and a paper.
 - Source: [original notes](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/math.md), [complete audit](../../audit/2026-12-02-math-notes/ideas.tsv).
-- Next action: A06, final evidence audit and conclusion.
+- Next action: none; archived research draft.
 - Research budget: bounded CPU-only campaign; see CAMPAIGN.md.
 
 ## Original curiosities (verbatim)
@@ -62,3 +62,7 @@ Final repair CI 47164081092 job 144459210911 passed. All eleven Lean theorems re
 ## 2026-12-03 — A05 complete
 
 Five-page LaTeX manuscript compiled locally; rendered pages inspected, overfull line repaired, one underfull bibliography line remains. Three numerical-analysis sources reopened on 2026-12-03. Source includes mathematical derivations, eleven checked theorem names, exact limitations, six bibliography entries (three literature, three provenance/evidence), reproducibility instructions and AI disclosure. Neutral project byline chosen pending any personal author-byline decision. Local PDF provided to owner; durable source and CI build workflow committed, hosted PDF artifact pending. See paper/README.md for exact local hashes and build provenance. No external submission or transfer. Latest previous Lean 47173194931, structural 47173194714, Pages 47173194724 all passed. A06 ready for final evidence audit; no further research campaign. Separate ZET-0071 factoring-kernel idea parked at owner request.
+
+## 2026-12-03 — A06 concluded
+
+Final archival audit complete; see results/A06.md. Six packages complete, five milestones complete. Eleven checked Lean declarations, twelve exact rational fixtures, five-page manuscript and successful hosted PDF artifact 15769375490 (expires 2027-03-03). Durable LaTeX source and rebuild recipe remain in repo; PDF binary not committed. Source/hash and artifact metadata verified; artifact ZIP not independently rehashed. Owner wants this informal draft retained, publication editing later in math-papers. No transfer or external submission. ZET-0071 factoring-kernel idea preserved and parked. Stop: no active campaigns, 70 paused topics and one concluded. Closure commit CI pending until verified.
