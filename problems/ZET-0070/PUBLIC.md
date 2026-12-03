@@ -2,6 +2,14 @@
 
 The standard SKI combinatory basis motivates a possible dual system obtained by reversing which argument is retained by a projection and which argument is duplicated by a distribution rule. Does such a transformation preserve combinatory completeness, and if not, what distinguishes complete alternative bases from incomplete ones?
 
+## Broader thesis: combinators as primitives of application
+
+The owner's clarification on 2026-12-03 shifts the emphasis from a single alternative basis to a general intuition about the operations available in combinatory systems. Combinators provide ways to process application expressions. A primitive's particular choice of argument role need not be the only conceivable choice: if $K$ selects the first input, consider a corresponding primitive $L$ that selects the second; if $S$ distributes an argument across functions, consider a corresponding operation $Z$ that distributes a function across arguments.
+
+The central question is whether such role-reversed operations can support alternative systems with comparable expressive power, and whether a systematic notion of duality could explain which transformations preserve completeness. The tentative I/L/Z basis is an illustrative instance, not the entire thesis. The earlier obstruction for that instance must not be mistaken for a refutation of the broader research direction.
+
+The terms "process," "execute," "distribute," "dual," and "equivalent" express the owner's intuition here. Their precise mathematical meanings, including what structure a duality would preserve and whether equivalence means definability, abstraction completeness or some other translation, are deliberately left for future authorized research. No theorem that all combinators have such duals, or that dual bases must be complete, is asserted.
+
 ## Tentative reconstruction
 
 Application associates to the left. The standard rules are

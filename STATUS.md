@@ -121,3 +121,7 @@ Owner requested future campaign setup without execution. [Roadmap](problems/ZET-
 ## Alternative combinator bases — intake (2026-12-02 local date)
 
 Added [ZET-0070](problems/ZET-0070/PROBLEM.md), Duality and Combinatorial Completeness of Alternative Combinator Bases. Owner authorized write-up only, explicitly postponing research. Original conjecture and uncertain Z definition preserved alongside tentative I/L/Z reconstruction and preliminary rightmost-leaf obstruction from the conversation. No new research, literature review, formal verification, computation or campaign activation. Public question summary under standing approval; intake 1/5. All 70 topics paused; no existing research evidence changed. Prior ZET-0068 roadmap structural CI 47020892780 and Pages 47020892806 passed. New intake persistence and structural/site checks pending.
+
+## ZET-0070 — broader motivation clarification (2026-12-03)
+
+Preserved the owner's general thesis of combinators as application-processing primitives and possible role-reversed dual operations. The specific I/L/Z conjecture remains illustrative, with its tentative Z definition and earlier obstruction intact. Next candidate of interest, not activated. All 70 topics remain paused; no research or milestone change. Initial intake CI 47022557650 and Pages 47022557690 passed. Updated clarification persistence and checks to be verified.
