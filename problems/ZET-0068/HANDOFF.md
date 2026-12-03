@@ -26,3 +26,7 @@ Use SPEC-v1.md rather than MODEL.md for implementation. Read FIXTURES-v1.md and 
 ## A02 implementation checkpoint
 
 Evaluator and 40 named tests are in evaluator/. Verify the dedicated ZET-0068 workflow on the implementation commit; record actual test outcomes and repair within campaign bounds if required. A03 remains queued until A02 exit evidence. No verified claims yet.
+
+## A02 verification complete (2026-12-02 UTC)
+
+All 40 acceptance tests passed on pinned Rust 1.85.1 in hosted CI, confirmed from actual job logs; no failures or repairs. Evidence: results/A02.md and results/A02-tests.tsv. A02 complete, A03 ready. C001–C007 have finite test evidence only, no general proof. Research progress remains 2/5. All other investigations stay parked.

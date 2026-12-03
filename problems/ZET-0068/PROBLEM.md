@@ -62,3 +62,7 @@ Specify a synthetic observation record with three channels and two periods, a cl
 ## A02 implementation checkpoint
 
 Research evaluator and V01–V40 tests authored in evaluator/; execution evidence pending. A-v1 unchanged.
+
+## A02 verification complete (2026-12-02 UTC)
+
+All 40 acceptance tests passed on pinned Rust 1.85.1 in hosted CI, confirmed from actual job logs; no failures or repairs. Evidence: results/A02.md and results/A02-tests.tsv. A02 complete, A03 ready. C001–C007 have finite test evidence only, no general proof. Research progress remains 2/5. All other investigations stay parked.

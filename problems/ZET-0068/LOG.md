@@ -21,3 +21,7 @@ Owner explicitly resumed Campaign A. Preserved A-v0 and original intuition. A-v1
 ## 2026-12-02 — A02 implementation candidate
 
 Committed dependency-free Rust evaluator targeting A-v1 and 40 named acceptance tests V01–V40; pinned Rust 1.85.1, locked offline Cargo tests, bounded hosted CI. No execution claimed until workflow results arrive. Research-only synthetic ledger; no real currency or platform integration. A01 structural and website workflows passed (46981042680, 46981043174).
+
+## A02 verification complete (2026-12-02 UTC)
+
+All 40 acceptance tests passed on pinned Rust 1.85.1 in hosted CI, confirmed from actual job logs; no failures or repairs. Evidence: results/A02.md and results/A02-tests.tsv. A02 complete, A03 ready. C001–C007 have finite test evidence only, no general proof. Research progress remains 2/5. All other investigations stay parked.

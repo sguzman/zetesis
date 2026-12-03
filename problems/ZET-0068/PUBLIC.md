@@ -31,3 +31,7 @@ External data can be unavailable, revised, incomplete or manipulated. Artificial
 ## Research status
 
 Under investigation: the first campaign's synthetic reference specification has been frozen. It compares fixed-budget and linear activity-dependent issuance, uses exact integer allocation with deterministic rounding, distinguishes incomplete data from observed zeros, and specifies replay-safe settlement as an abstract atomic transition. Forty acceptance cases are specified but not yet executed. Intake and formalization are complete; no proof, experiment, production network, external platform integration, or economic validation has been completed.
+
+## Reference evaluator evidence
+
+The synthetic A-v1 Rust evaluator passed all 40 specified acceptance cases in hosted CI on 2026-12-02 UTC. This includes finite examples of zero versus missing observations, deterministic rounding, replay rejection, independent currencies and overflow handling. This is computational acceptance evidence, not a proof of general correctness or economic feasibility. Mathematical analysis remains underway.
