@@ -7,3 +7,7 @@ Read AGENTS.md, docs/ITERATION.md, CAMPAIGN.md, MODEL.md, QUEUE.tsv, CLAIMS.tsv,
 ## 2026-12-03 — A01 specification freeze
 
 Owner explicitly resumed on Medium. Frozen SPEC-v1.md: signed local residuals, uniform left rule, exact indexing, dyadic telescoping, supplied-Lipschitz certificate, finite-sample noncertification and explicit degenerate interval convention. Twelve expected fixtures in FIXTURES-v1.md; no executions or proofs yet. Clarified absolute versus signed residual and sharpened noncertification target. A-v0 and original historical wording preserved. Setup structural CI 47130438269 and Pages 47130438316 passed. Formalization complete (2/5); A02 ready. All other 69 topics paused. No Lean or manuscript work begun.
+
+## 2026-12-03 — A02 complete
+
+Recorded C001–C006 elementary deductive arguments and C007 three-source orientation in results/A02.md. Exact rational fixtures: 12/12 passed in JavaScript BigInt tool runtime; saved candidate reproduction script and actual result table. No standalone Node rerun or Lean verification. Local residual correction equals ordinary uniform left-grid refinement; supplied Lipschitz certificate sharp for linear functions; finite sample-only obstruction proved informally with scaled polynomial witness. No novelty claim. A01 structural and Pages checks 47131654093 and 47131654128 passed. Progress remains 2/5; A03 ready. Other 69 topics parked.
