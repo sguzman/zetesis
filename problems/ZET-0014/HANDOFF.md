@@ -23,3 +23,7 @@ Initial dedicated run 47135709036, job 144357108589: Lean 4.19.0 (6caaee842e94),
 ## 2026-12-03 — A03 complete
 
 Repaired Lean run 47158516537, job 144439119737, passed both direct checking and Lake build. All seven finite theorems report only propext, Classical.choice, Quot.sound. Evidence in results/A03.md. Real-coordinate refinement checked; endpoint normalization and dyadic specialization not separately formalized. A04 ready for actual interval-integral and Lipschitz claims. Progress remains 2/5; other 69 topics parked. Structural and Pages checks for repair commit passed (47158516653, 47158516592).
+
+## A04 candidate — 2026-12-03
+
+Authored separate analytic module with actual interval-integral residual identity, single-cell Lipschitz bound, finite adjacent-interval decomposition and composite uniform-step bound. Uses pinned mathlib interval integral APIs inspected at v4.19.0. Composite target uses h>=0, endpoint a+N*h and bound N*L*h²/2; normalization to h=(b-a)/N remains an elementary specialization unless separately checked. Dedicated CI now checks the analytic module after the existing finite core build. No analytic theorem accepted until actual compiler and axiom evidence; A04 remains ready. No change to pinned dependencies or previously checked source.
