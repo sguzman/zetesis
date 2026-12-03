@@ -35,3 +35,7 @@ Under investigation: the first campaign's synthetic reference specification has 
 ## Reference evaluator evidence
 
 The synthetic A-v1 Rust evaluator passed all 40 specified acceptance cases in hosted CI on 2026-12-02 UTC. This includes finite examples of zero versus missing observations, deterministic rounding, replay rejection, independent currencies and overflow handling. This is computational acceptance evidence, not a proof of general correctness or economic feasibility. Mathematical analysis remains underway.
+
+## Mathematical analysis
+
+Seven human-readable deductive arguments support the abstract reference model's allocation conservation, zero/missing distinction, deterministic calculation, replay protection, fixed-budget scaling invariance, exact linear issuance and independent currency state. These are conditional on the frozen model's assumptions, including serial atomic settlement and externally accepted observations. They have not been machine checked or independently reviewed; they do not prove correctness of all implementation behavior or real economic viability. Incentive analysis remains underway.

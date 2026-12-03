@@ -25,3 +25,7 @@ Committed dependency-free Rust evaluator targeting A-v1 and 40 named acceptance 
 ## A02 verification complete (2026-12-02 UTC)
 
 All 40 acceptance tests passed on pinned Rust 1.85.1 in hosted CI, confirmed from actual job logs; no failures or repairs. Evidence: results/A02.md and results/A02-tests.tsv. A02 complete, A03 ready. C001–C007 have finite test evidence only, no general proof. Research progress remains 2/5. All other investigations stay parked.
+
+## A03 complete — 2026-12-02 (owner local date)
+
+Recorded seven deductive arguments for C001–C007 under frozen A-v1 assumptions in results/A03.md. Clarified fresh-key zero settlement and pure-calculation scope. No machine-checked proof, new execution or implementation refinement proof. A02 evidence publication workflows 47001786606 and 47001786592 passed. A04 ready; progress remains 2/5, three of six packages complete. Other 68 questions parked.
