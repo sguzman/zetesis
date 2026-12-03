@@ -189,3 +189,5 @@ Owner requested non-Collatz audit of historical repositories before kernel resea
 2026-12-03 — Historical excavation E02 batch 2: twelve additional Mathematica sources screened, with formula-level Collatz exclusions. H12–H16 recorded in audit/2026-12-03-historical-excavation/FINDINGS-03.md; modular root probes and generating-function signatures identified as possible directions. E02 ready; no kernel experiments or new IDs.
 
 2026-12-03 — Historical excavation E02 batch 3: twelve additional sources screened, H17–H21 recorded in audit/2026-12-03-historical-excavation/FINDINGS-04.md. Recovered nonlinear logarithmic-derivative operator, prime-log inverse attempts, convolution and image-decomposition experiments. No new IDs or execution; E02 ready.
+
+2026-12-03 — Historical excavation E02 batch 4: twelve geometry/variational sources screened, four existing problem statements reopened. H22–H25 in audit/2026-12-03-historical-excavation/FINDINGS-05.md. Recovered exact curvature-integral convention and tangent correlation experiments. E02 ready; no kernel experiments or new IDs.

@@ -53,3 +53,7 @@ Twelve additional sources screened (nine non-Collatz content screens, three mixe
 ## E02 batch 3
 
 Twelve further source screens (eleven content, one mixed/provisional), MathematicaMathFun now 48 screened-content + 5 mixed screened, 45 queued. Findings H17–H21 in FINDINGS-04.md. Embedded image data not decoded. E02 remains ready.
+
+## E02 batch 4
+
+Twelve additional sources screened (ten content, two mixed). MathematicaMathFun now 58 screened-content + 7 mixed screened, 33 queued. Findings H22–H25 in FINDINGS-05.md. H22 clarifies the original curvature-2 claim using horizontal-coordinate integration rather than standard arc-length curvature. No new IDs; E02 remains ready.
