@@ -2,6 +2,6 @@ id	state	depends_on	artifact_or_exit
 A01	complete	-	Freeze nested residual specification and exact obligations
 A02	complete	A01	Deductive analysis, exact examples, verified bounded literature orientation
 A03	complete	A02	Pinned Lean project and checked finite identities or documented blocker
-A04	ready	A03	Real integral and Lipschitz Lean proof targets; actual evidence and limitations
-A05	queued	A04	Concise LaTeX note, citations, compiled PDF and reproducibility record
+A04	complete	A03	Real integral and Lipschitz Lean proof targets; actual evidence and limitations
+A05	ready	A04	Concise LaTeX note, citations, compiled PDF and reproducibility record
 A06	queued	A01-A05	Final evidence audit, public summary, manuscript and campaign closure

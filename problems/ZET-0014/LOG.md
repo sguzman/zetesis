@@ -49,3 +49,7 @@ Run 47160677575 job 144446939865: pinned cache, seven finite proofs and build su
 ## A04 repair 2 — 2026-12-03
 
 Run 47161478226 job 144449846682: finite core and Lake build passed; local_residual and residual_decomposition have only standard axioms. Remaining failure at local_lipschitz line 33: rewrite could not match `id x` against lambda expression `x`. Composite bound elaborated except transitive sorryAx from local_lipschitz; unused hL warning. Repair uses explicitly typed identity and constant interval-integrability witnesses, then a separately typed subtraction integral equality before rewriting. Renamed unused hL parameter to _hL, retaining hypothesis and statement. Second and final authorized repair batch; new CI pending. If unsuccessful, report partial evidence and close A04 without further repairs. Structural/site workflows 47161478239 and 47161478482 passed.
+
+## 2026-12-03 — A04 complete
+
+Final repair CI 47164081092 job 144459210911 passed. All eleven Lean theorems report only standard axioms propext, Classical.choice, Quot.sound. Four real interval-integral theorems directly checked after finite Lake build. Evidence results/A04.md. Endpoint normalization, combined corrected certificate, dyadic specialization, convergence and finite-sample obstruction remain human-readable derivations, not separate checked declarations. Investigation and verification milestones complete (4/5). A05 ready: concise paper. Structural and Pages 47164081151 and 47164081065 passed. Other 69 topics parked. No external submission authorized.

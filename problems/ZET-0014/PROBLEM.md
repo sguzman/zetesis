@@ -1,10 +1,10 @@
 # ZET-0014 — Nested Quadrature and Certified Error
 
-- Status: exploring (Campaign A; A03 complete, A04 ready).
+- Status: exploring (Campaign A; A04 complete, A05 ready).
 - Field: Numerical analysis.
 - Owner authorization: historical intake 2026-12-02; explicitly resumed 2026-12-03 for bounded mathematical research, Lean verification and a paper.
 - Source: [original notes](https://github.com/sguzman/articles/blob/c264c26cdfbeb55fbaa230ab47a3875710cee183/notes/math.md), [complete audit](../../audit/2026-12-02-math-notes/ideas.tsv).
-- Next action: A04, analytic interval-integral and Lipschitz formalization.
+- Next action: A05, prepare and compile concise LaTeX paper.
 - Research budget: bounded CPU-only campaign; see CAMPAIGN.md.
 
 ## Original curiosities (verbatim)
@@ -54,3 +54,7 @@ Recorded C001–C006 elementary deductive arguments and C007 three-source orient
 ## 2026-12-03 — A03 complete
 
 Repaired Lean run 47158516537, job 144439119737, passed both direct checking and Lake build. All seven finite theorems report only propext, Classical.choice, Quot.sound. Evidence in results/A03.md. Real-coordinate refinement checked; endpoint normalization and dyadic specialization not separately formalized. A04 ready for actual interval-integral and Lipschitz claims. Progress remains 2/5; other 69 topics parked. Structural and Pages checks for repair commit passed (47158516653, 47158516592).
+
+## 2026-12-03 — A04 complete
+
+Final repair CI 47164081092 job 144459210911 passed. All eleven Lean theorems report only standard axioms propext, Classical.choice, Quot.sound. Four real interval-integral theorems directly checked after finite Lake build. Evidence results/A04.md. Endpoint normalization, combined corrected certificate, dyadic specialization, convergence and finite-sample obstruction remain human-readable derivations, not separate checked declarations. Investigation and verification milestones complete (4/5). A05 ready: concise paper. Structural and Pages 47164081151 and 47164081065 passed. Other 69 topics parked. No external submission authorized.
