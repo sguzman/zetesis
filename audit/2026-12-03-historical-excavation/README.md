@@ -49,3 +49,7 @@ Ten additional unique scripts screened; MathematicaMathFun now 28 screened-conte
 ## E02 batch 2
 
 Twelve additional sources screened (nine non-Collatz content screens, three mixed/provisional). MathematicaMathFun now 37 screened-content + 4 mixed screened; 57 queued. Findings H12–H16 in FINDINGS-03.md. E02 remains ready. No new IDs or executed experiments.
+
+## E02 batch 3
+
+Twelve further source screens (eleven content, one mixed/provisional), MathematicaMathFun now 48 screened-content + 5 mixed screened, 45 queued. Findings H17–H21 in FINDINGS-04.md. Embedded image data not decoded. E02 remains ready.
