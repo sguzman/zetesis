@@ -39,3 +39,7 @@ The synthetic A-v1 Rust evaluator passed all 40 specified acceptance cases in ho
 ## Mathematical analysis
 
 Seven human-readable deductive arguments support the abstract reference model's allocation conservation, zero/missing distinction, deterministic calculation, replay protection, fixed-budget scaling invariance, exact linear issuance and independent currency state. These are conditional on the frozen model's assumptions, including serial atomic settlement and externally accepted observations. They have not been machine checked or independently reviewed; they do not prove correctness of all implementation behavior or real economic viability. Incentive analysis remains underway.
+
+## Synthetic incentive analysis
+
+A bounded grid of 7,670 synthetic comparisons found that largest-remainder rounding can change a group's payout when its activity is split among multiple entity identifiers, even though aggregate activity is unchanged. Both gains and losses occur. Exact linear issuance is additive in counts; ideal rational fixed-budget shares are also group-additive before rounding. This distinguishes accounting conservation from incentive neutrality. These are abstract comparisons, not real platform evidence or economic validation.

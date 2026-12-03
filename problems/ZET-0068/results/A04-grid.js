@@ -1,0 +1,6 @@
+// Deterministic synthetic grid; run with node results/A04-grid.js from problem directory.
+function alloc(v,B){const V=v.reduce((a,b)=>a+b,0);if(!V)return v.map(()=>0);const q=v.map(x=>Math.floor(B*x/V)),rem=v.map((x,i)=>[i,B*x%V]).sort((a,b)=>b[1]-a[1]||a[0]-b[0]);const L=B-q.reduce((a,b)=>a+b,0);for(let i=0;i<L;i++)q[rem[i][0]]++;return q}
+const rows=[];let ownLoss=0,splitGain=0,splitLoss=0,splitEqual=0,otherGain=0,firstGain=null,firstLoss=null,firstOther=null;
+for(let B=1;B<=10;B++)for(let a=1;a<=8;a++)for(let b=0;b<=6;b++)for(let c=0;c<=6;c++){const x=alloc([a,b,c],B),y=alloc([a+1,b,c],B);if(y[0]<x[0])ownLoss++;if(y[1]>x[1]||y[2]>x[2]){otherGain++;firstOther??={B,a,b,c,x,y}};rows.push(["increment",B,a,b,c,"-",x.join(","),y.join(","),y[0]-x[0]])}
+for(let B=1;B<=10;B++)for(let a=2;a<=6;a++)for(let b=0;b<=4;b++)for(let c=0;c<=4;c++)for(let s=1;s<a;s++){const x=alloc([a,b,c],B),y=alloc([s,a-s,b,c],B),d=y[0]+y[1]-x[0];if(d>0){splitGain++;firstGain??={B,a,b,c,s,x,y,d}}else if(d<0){splitLoss++;firstLoss??={B,a,b,c,s,x,y,d}}else splitEqual++;rows.push(["split",B,a,b,c,s,x.join(","),y.join(","),d])}
+console.log(JSON.stringify({cases:rows.length,ownLoss,otherGain,splitGain,splitLoss,splitEqual,firstGain,firstLoss,firstOther}));

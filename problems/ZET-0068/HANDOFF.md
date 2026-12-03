@@ -34,3 +34,7 @@ All 40 acceptance tests passed on pinned Rust 1.85.1 in hosted CI, confirmed fro
 ## A03 complete — 2026-12-02 (owner local date)
 
 Recorded seven deductive arguments for C001–C007 under frozen A-v1 assumptions in results/A03.md. Clarified fresh-key zero settlement and pure-calculation scope. No machine-checked proof, new execution or implementation refinement proof. A02 evidence publication workflows 47001786606 and 47001786592 passed. A04 ready; progress remains 2/5, three of six packages complete. Other 68 questions parked.
+
+## A04 complete — 2026-12-02 local date
+
+Executed 7670 bounded synthetic comparisons in JavaScript, preserved script and full output. Split comparisons: 385 gains, 224 losses, 3141 unchanged. Unilateral increments: 0 focal losses, 46 unchanged competitors gaining. Deductive sensitivity, missing-data and supply/concentration examples recorded in results/A04.md. Independent small-integer evaluator, not Rust execution; no real platform data or economic viability claim. A05 ready; milestone remains 2/5.
