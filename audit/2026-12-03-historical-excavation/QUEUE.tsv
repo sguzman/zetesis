@@ -1,7 +1,7 @@
 id	state	work
 E01	complete	Pin source trees; inventory; first content screen and historical antecedents
-E02	ready	Read remaining high-priority unique non-Collatz Mathematica scripts, extract concrete questions and compare existing problem scope
-E03	queued	Review large notebooks and mixed scratch files in bounded sections; classify remaining sources, avoid Collatz content
+E02	complete	Read remaining high-priority unique non-Collatz Mathematica scripts, extract concrete questions and compare existing problem scope
+E03	ready	Review large notebooks and mixed scratch files in bounded sections; classify remaining sources, avoid Collatz content
 E04	queued	Semantic crosswalk for math-research expanded list, portfolio and articles; no duplicate IDs
 E05	queued	Consolidate genuinely distinct candidates and provenance; present shortlist, preserve parked entries when clearly supported
 E06	queued	Final coverage audit and handoff to separately authorized ZET-0071 campaign

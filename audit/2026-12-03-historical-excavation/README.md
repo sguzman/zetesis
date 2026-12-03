@@ -61,3 +61,7 @@ Twelve additional sources screened (ten content, two mixed). MathematicaMathFun 
 ## E02 batch 5
 
 Twelve additional sources screened (eleven content, one mixed). MathematicaMathFun now 69 screened-content + 8 mixed screened, 21 queued. Findings H26–H30 in FINDINGS-06.md. E02 remains ready. No executed experiments or new IDs.
+
+## E02 batch 6
+
+Fourteen additional queued sources screened, one mixed/provisional, plus direct reread of units-as-context. MathematicaMathFun now 82 screened-content + 9 mixed screened, 7 queued. Findings H31–H35 in FINDINGS-07.md. E02 complete; E03 ready for larger notebooks and ambiguous mixed-file review. No new IDs or executed experiments.
