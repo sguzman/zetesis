@@ -78,3 +78,7 @@ Executed 7670 bounded synthetic comparisons in JavaScript, preserved script and 
 ## A05 complete — 2026-12-02 local date
 
 Recorded conditional indistinguishability argument, threat/assumption table, entitlement and correction alternatives, and three primary-source orientations in results/A05.md. No real oracle, identity or correction implementation and no final design decision. A03 and A04 structural/site workflows passed (47005886225, 47005886212, 47007348888, 47007349355). All investigation packages A02–A05 documented; progress 3/5. A06 ready for evidence audit and conclusion. Other 68 questions remain parked.
+
+## Campaign A closure — 2026-12-02 local date
+
+A06 evidence inventory and synthesis recorded in results/A06.md. Recounted persisted grid and fixture-result rows, verified A05 CI/site success, reopened three primary sources. Six packages complete, five milestones complete for Campaign A. No new tests or machine-checked proofs; broader research remains open. Paused awaiting explicit owner authorization; no B–G campaign started. Closure publication checks pending.

@@ -28,22 +28,12 @@ Other possible inputs include sports results and national economic statistics; e
 
 External data can be unavailable, revised, incomplete or manipulated. Artificial views, bots, duplicated observations, disputed identities, platform access and reporting limits, and measurement incentives need explicit treatment. The denominator must identify an actual observed population; complete platform-wide counts may not be available. Missing observations are not zero activity. Oracle trust, finality, consensus, governance, data storage and corrections are separate from issuance allocation. Blockchain storage cannot certify the correctness of an external observation on its own. No economic value, fair reward, fraud resistance, environmental benefit or feasibility is established.
 
-## Research status
+## Campaign A — completed bounded investigation
 
-Under investigation: the first campaign's synthetic reference specification has been frozen. It compares fixed-budget and linear activity-dependent issuance, uses exact integer allocation with deterministic rounding, distinguishes incomplete data from observed zeros, and specifies replay-safe settlement as an abstract atomic transition. Forty acceptance cases are specified but not yet executed. Intake and formalization are complete; no proof, experiment, production network, external platform integration, or economic validation has been completed.
+The A-v1 synthetic reference model compares fixed-budget and linear activity-dependent issuance over complete, versioned observations. A dependency-free Rust evaluator passed all 40 specified acceptance cases in hosted CI. Seven human-readable deductive arguments support conditional accounting properties, including conservation, deterministic rounding, replay protection and independent currency state. These arguments are not machine checked or independently reviewed.
 
-## Reference evaluator evidence
+A grid of 7,670 synthetic comparisons included 3,750 count-preserving identity splits: 385 increased group payout, 224 decreased it, and 3,141 left it unchanged under fixed-budget largest-remainder allocation. Exact linear issuance is additive in counts; neither policy is selected. A conditional information argument also identifies the boundary between recorded observations and external measurement truth. Account entitlement, correction policy, consensus and economic value remain unresolved.
 
-The synthetic A-v1 Rust evaluator passed all 40 specified acceptance cases in hosted CI on 2026-12-02 UTC. This includes finite examples of zero versus missing observations, deterministic rounding, replay rejection, independent currencies and overflow handling. This is computational acceptance evidence, not a proof of general correctness or economic feasibility. Mathematical analysis remains underway.
+Campaign A is complete and the topic is paused pending owner authorization for further work. The five research milestones describe completed work within this campaign, not a solved economic or distributed-system problem. No production network, external-platform integration, economic validation, environmental benefit or fraud resistance established.
 
-## Mathematical analysis
-
-Seven human-readable deductive arguments support the abstract reference model's allocation conservation, zero/missing distinction, deterministic calculation, replay protection, fixed-budget scaling invariance, exact linear issuance and independent currency state. These are conditional on the frozen model's assumptions, including serial atomic settlement and externally accepted observations. They have not been machine checked or independently reviewed; they do not prove correctness of all implementation behavior or real economic viability. Incentive analysis remains underway.
-
-## Synthetic incentive analysis
-
-A bounded grid of 7,670 synthetic comparisons found that largest-remainder rounding can change a group's payout when its activity is split among multiple entity identifiers, even though aggregate activity is unchanged. Both gains and losses occur. Exact linear issuance is additive in counts; ideal rational fixed-budget shares are also group-additive before rounding. This distinguishes accounting conservation from incentive neutrality. These are abstract comparisons, not real platform evidence or economic validation.
-
-## Observation and entitlement boundaries
-
-A conditional information argument shows that a ledger restricted to identical observation transcripts cannot distinguish external worlds with different true activity. Authenticated reports, append-only history and deterministic settlement provide different guarantees from measurement truth. Entitlement and correction alternatives are documented, but no final oracle or account-control protocol is selected. The bounded investigation is complete; evidence audit and synthesis remain.
+[Final synthesis and evidence inventory](results/A06.md) (repository research record).
