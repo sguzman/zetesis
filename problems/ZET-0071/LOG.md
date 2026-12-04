@@ -104,3 +104,5 @@ Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 /
 2026-12-04 — D03 verified: 11 new Lean declarations passed, D02 rechecked, no unexpected axioms, zero repairs; structural and Pages CI passed. CRT completeness and valuation bridge informal. D03 complete, D04 ready.
 
 2026-12-04 — D04 geometry candidate proofs and five fixtures committed; Boolean basis, tensor and modular-rank arguments documented, hosted workflow extended. Verification pending.
+
+2026-12-04 — D04 initial CI failed quadraticLift_injective projection elaboration; repair 1/2 replaces proof with explicit pair projection, preserves statement. Remaining nine new declarations reported standard/no axioms. D04 not complete; rerun pending.

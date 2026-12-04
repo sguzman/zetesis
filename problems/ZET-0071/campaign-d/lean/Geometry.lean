@@ -6,9 +6,9 @@ def quadraticLift (x y : ℤ) : ℤ × ℤ × ℤ := (x,y,x*y)
 theorem quadraticLift_injective :
     Function.Injective (fun p : ℤ × ℤ => quadraticLift p.1 p.2) := by
   intro a b h
-  apply Prod.ext
-  · exact congrArg Prod.fst h
-  · exact congrArg (fun t : ℤ × ℤ × ℤ => t.2.1) h
+  have hp := congrArg (fun t : ℤ × ℤ × ℤ => (t.1, t.2.1)) h
+  change (a.1, a.2) = (b.1, b.2) at hp
+  simpa only [Prod.mk.eta] using hp
 
 def bit (b : Bool) : ℤ := if b then 1 else 0
 

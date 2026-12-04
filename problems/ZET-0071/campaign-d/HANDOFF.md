@@ -18,3 +18,6 @@ Run 47425939971 job 145366336268 passed all eleven new declarations and rechecke
 
 ## D04 implementation checkpoint
 Geometry.lean five general candidate declarations plus five fixtures, D workflow extended, D04-DERIVATION.md documents Boolean basis, outer-product and modular-rank bridges. Inspect actual hosted run and axiom output before closing. General Boolean polynomial expansion/basis and determinant/rank statements are informal, not claimed checked. Max two substantive repairs. D05 remains gated, fixed rank-only study.
+
+## D04 repair 1
+Initial hosted run 47433392693 failed only quadraticLift_injective, nine other new declarations reported expected axioms; D02/D03 clean. Explicit pair projection repair committed, same theorem statement. Await clean CI; one repair remains if needed. D05 not started.
