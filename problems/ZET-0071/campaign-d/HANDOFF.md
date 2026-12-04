@@ -15,3 +15,6 @@ Structure.lean seven general candidate declarations and four fixtures; dedicated
 
 ## D03 complete
 Run 47425939971 job 145366336268 passed all eleven new declarations and rechecked D02, no sorryAx, zero repairs. D03-VALIDATION.md archives actual axiom results. General CRT completeness, translated interval and full valuation monoid remain informal. D04 ready: polynomial lift, XOR, Boolean indicator basis, known-operand tensor and rank-minor interpretation per frozen MODEL, DF08–DF12. Use separate D module and pinned hosted workflow. No factor recovery or training; D05 remains fixed rank-only comparison. No local QA.
+
+## D04 implementation checkpoint
+Geometry.lean five general candidate declarations plus five fixtures, D workflow extended, D04-DERIVATION.md documents Boolean basis, outer-product and modular-rank bridges. Inspect actual hosted run and axiom output before closing. General Boolean polynomial expansion/basis and determinant/rank statements are informal, not claimed checked. Max two substantive repairs. D05 remains gated, fixed rank-only study.

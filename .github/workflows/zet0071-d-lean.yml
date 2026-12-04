@@ -32,4 +32,6 @@ jobs:
           if grep -E 'sorryAx|declaration uses .sorry.' /tmp/d-information.log; then exit 1; fi
           timeout 90s lake env lean Structure.lean | tee /tmp/d-structure.log
           if grep -E 'sorryAx|declaration uses .sorry.' /tmp/d-structure.log; then exit 1; fi
+          timeout 90s lake env lean Geometry.lean | tee /tmp/d-geometry.log
+          if grep -E 'sorryAx|declaration uses .sorry.' /tmp/d-geometry.log; then exit 1; fi
           timeout 90s lake build
