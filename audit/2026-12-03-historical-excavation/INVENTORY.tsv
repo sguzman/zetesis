@@ -217,22 +217,22 @@ articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/praxis-for-ambigui
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/praxis-for-ambiguity/simple/praxis-for-ambiguity - Copy.tex	93910304a3a345165404fe94c9fd0984bd85c6f1	8505	duplicate	data/drafts/praxis-for-ambiguity/literary/praxis-for-ambiguity.tex
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/praxis-for-ambiguity/simple/praxis-for-ambiguity.simple.tex	93910304a3a345165404fe94c9fd0984bd85c6f1	8505	duplicate	data/drafts/praxis-for-ambiguity/literary/praxis-for-ambiguity.tex
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/que-es-matematica/que-es-matematica.pdf	e135ffe5bc1673d778eb7521845ef308612c5fae	192883	derived-or-binary	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/que-es-matematica/que-es-matematica.tex	d0f0adc95e478b5a4d30f40ebd4d966850d8973e	5708	queued	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-genius-of-symbols/.#the-genius-of-symbols.org	821a61514a52792f789dcb801377580d4883be8b	41	queued	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-genius-of-symbols/the-genius-of-symbols.org	0c12b08d9b6765ecec9717faca1bd5f5f9cc7f23	183	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/que-es-matematica/que-es-matematica.tex	d0f0adc95e478b5a4d30f40ebd4d966850d8973e	5708	screened-content	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-genius-of-symbols/.#the-genius-of-symbols.org	821a61514a52792f789dcb801377580d4883be8b	41	metadata	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-genius-of-symbols/the-genius-of-symbols.org	0c12b08d9b6765ecec9717faca1bd5f5f9cc7f23	183	nonmath-or-low-priority	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-utopia-within/Tectonic.toml	918da156407aaa757186b23a7f2f3f6fbe1f6b22	151	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-utopia-within/build/default/default.pdf	037019ed087ef3b218af5efd1d3a3e8190eca667	46513	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-utopia-within/build/the-utopia-within/the-utopia-within.pdf	258597d462e478cca9d5434ad5454efea66efb72	46517	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-utopia-within/src/_postamble.tex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	duplicate	data/done/aggression-as-iteration-rate/src/_postamble.tex
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-utopia-within/src/_preamble.tex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	duplicate	data/done/aggression-as-iteration-rate/src/_postamble.tex
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/the-utopia-within/src/index.tex	04762a1c28745e3bac4d4fdc990ffbab3db20115	11788	nonmath-or-low-priority	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/trash-bin/math-as-divinely-inspired/math-as-divinely-inspired.org	89f2d91f64310b6d57e12b2a45b96c431ac036cf	6521	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/trash-bin/math-as-divinely-inspired/math-as-divinely-inspired.org	89f2d91f64310b6d57e12b2a45b96c431ac036cf	6521	nonmath-or-low-priority	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/trash-bin/math-as-divinely-inspired/math-as-divinely-inspired.pdf	01fb074b2b9c88e72e76125a4de8f9a6f535b50b	33045	derived-or-binary	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/trash-bin/math-as-divinely-inspired/math-as-divinely-inspired.tex	3d576ec45b2e7de015e7b394de62653b301e33d5	7735	queued	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/cs.md	98d54404169260a0bb218b36b234351e69621ad2	833	queued	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/math-brags.md	d5594f722b21f35a289516e40f639a3b99bb1444	338	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/trash-bin/math-as-divinely-inspired/math-as-divinely-inspired.tex	3d576ec45b2e7de015e7b394de62653b301e33d5	7735	nonmath-or-low-priority	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/cs.md	98d54404169260a0bb218b36b234351e69621ad2	833	screened-content	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/math-brags.md	d5594f722b21f35a289516e40f639a3b99bb1444	338	screened-content	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/math.md	2e701bdaf11b765a50232a48c8b82f2a46ed0616	8080	screened-content	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/reading-stuff.md	9790adf85888a60d50913c552cff8a4ad3798785	670	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/reading-stuff.md	9790adf85888a60d50913c552cff8a4ad3798785	670	nonmath-or-low-priority	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/to-research.md	f18278314e9ef8b68725b41fa8717bf34258cc01	3406	screened-content	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	notes/treatise.md	1c44dd59b14151bf8aa368051b43a70ed6b49c13	10472	screened-content	
 math-portfolio	0e2c5b2d1681114d145e7d301f5a544a4e9866c0	.gitignore	1c2f433de18bc8240b1b871e183178960fa43471	3	metadata	
