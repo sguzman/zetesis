@@ -81,3 +81,7 @@ Seven queued math-portfolio notes screened and reconciled; no queued portfolio s
 ## E04 batch 2
 
 Eleven articles inventory entries resolved: three manuscript originals, seven alternate/derived manuscript versions, and one empty postamble. H47 in FINDINGS-13.md recovers the normalized impulse model and identifies a possible distinct hybrid-dynamics question for E05 comparison, without registering or activating it. Eight queued articles entries remain; math-research semantic crosswalk pending. No experiments, novelty claim or local structural tests.
+
+## E04 batch 3 — complete
+
+All eight remaining articles entries resolved. H48 and source dispositions in FINDINGS-14.md; MATH-RESEARCH-CROSSWALK.tsv indexes all 194 bullet entries with source lines and provisional semantic dispositions. All 259 source inventory entries classified, zero queued. E04 complete; E05 ready for exact problem-definition comparisons and shortlist consolidation. No new registrations or experiments; structural tests not run.
