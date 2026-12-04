@@ -18,3 +18,6 @@ Observation.lean proof candidates and Rust c03 finite mask enumerator authored, 
 
 ## C03 hosted execution checkpoint
 Owner local run passed five tests/build but did not start experiment (missing /usr/bin/time). Owner asks why not use Actions; switch bounded C workloads to hosted CI by default. Wrapper portability fixed, dedicated Rust workflow with result audit/logs/artifacts added. C03 Lean declarations checked and evidence saved. Next inspect Rust workflow exact run, audit counts/witness summary and hashes, persist compact evidence, close C03 only after success. No human rerun required. C04 not started.
+
+## C03 complete
+Hosted Rust run 47393207831 passed, 5 tests, 1880 products, 153120 observations, 1954 metrics, 1394 independently validated listed witnesses. Compact summary/hashes archived, full artifact metadata verified, ZIP not independently rehashed. Lean theorem check passed separately. C04 ready: exact affine threshold obstruction and bounded rectangle search per frozen model, use hosted CI, no local QA required. Preserve C03 results and masks; do not enlarge domain or rerun C03 needlessly.
