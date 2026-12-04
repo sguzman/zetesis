@@ -1,10 +1,10 @@
 # Project state
 
-Last updated: 2026-12-02.
+Last updated: 2026-12-03.
 
 ## Scope
 
-Bootstrap a durable, agent-friendly laboratory for owner-defined mathematical questions. Two historical papers, eighteen historical math-note candidates, nine new mathematical drafts, four historical CS-note drafts, and thirty-one historical treatise-title drafts are archived; no research execution has been approved.
+Bootstrap a durable, agent-friendly registry and laboratory for owner-defined theoretical and practical problems, including engineering and design. Two historical papers, eighteen historical math-note candidates, nine new mathematical drafts, four historical CS-note drafts, and thirty-one historical treatise-title drafts are archived; no research execution has been approved.
 
 ## Bootstrap: complete
 
@@ -223,3 +223,7 @@ ZET-0071 Campaign A concluded with negative bounded prediction and search-cost e
 
 ## 2026-12-03 — Campaign B architecture
 ZET-0071 resumed by owner in High for inverse-discovery planning. Campaign B scoped in problems/ZET-0071/campaign-b/; fresh small synthetic products, known-factor target, inverse diagnostics and shared transfer, 1D/2D/3D and raw/Gray controls. No computation or results. A remains concluded, B01 ready upon Medium continuation accepting proposed budget. ZET-0079 and other parked questions unchanged.
+
+## 2026-12-03 — General engineering scope and ZET-0080 intake
+
+Owner expanded Zetesis to any owner-defined problem, including practical engineering. README and research charter updated. Registered [ZET-0080 — DNA as a Computer Storage Medium](problems/ZET-0080/PROBLEM.md) as paused, intake 1/5; no research, architecture commitment, hardware procurement, synthesis, fabrication or website publication authorized in this batch. Registry now contains 80 problems. Existing campaign B for ZET-0071 and all other entries remain unchanged. On explicit ZET-0080 resumption, begin with requirements and a bounded survey of existing DNA data storage approaches and interfaces. No local tests or experiments performed; remote CI to be checked separately.

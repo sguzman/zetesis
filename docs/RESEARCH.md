@@ -1,6 +1,6 @@
 # Research charter
 
-Zetesis is for personal mathematical inquiry, including invented mathematical systems, recreational questions, computational experiments, algorithms, and questions already studied elsewhere.
+Zetesis is a general owner-directed problem registry and investigation laboratory. It welcomes theoretical and practical questions, including mathematics, algorithms, experimental science, engineering, design, infrastructure and existing technologies. A problem may begin as a vague curiosity; it need not be mathematically formal, novel or unresolved by humanity.
 
 ## Lifecycle
 
@@ -19,8 +19,8 @@ States describe work, not the truth of claims. A campaign may return to a prior 
 ## Intake and formalization
 
 1. Preserve the original question verbatim where appropriate; avoid private information in this public repo.
-2. Separate motivation from mathematical content. List competing interpretations and choose or ask the owner where necessary.
-3. Specify objects, domain, definitions, examples, assumptions, quantifiers and target question. Record known special cases.
+2. Separate motivation from the proposed technical or mathematical specification. List competing interpretations and choose or ask the owner where necessary.
+3. Specify the question, assumptions, constraints and relevant objects. For mathematical problems, include definitions and quantifiers; for engineering problems, include requirements, interfaces, candidate architectures, tradeoffs and measurable acceptance criteria when appropriate. Unknown requirements can remain open during intake.
 4. Identify a tractable first investigation and stopping criteria. Establish the compute and tool budget.
 5. Search relevant literature before novelty claims; record primary sources, search terms and dates. Rediscovery is valuable too.
 6. Obtain owner authorization for a campaign before moving beyond intake and agreed formalization.
@@ -38,7 +38,7 @@ Each problem maintains a local claim ledger in PROBLEM.md or a separate linked f
 - Negative result: precise excluded method or proven impossibility, not a blanket impossibility claim.
 - Open question: unresolved, with the best known boundary.
 
-A failed proof attempt is not a counterexample. A bounded search with no witness is not a universal theorem. Separate mathematical validity from novelty and peer review.
+Engineering evidence may include simulations, design reviews, benchmark results, prototype measurements and standards-conformance tests. Record the artifact, conditions, actual versus target values, and limitations; a schematic or simulation does not establish physical performance. A failed proof attempt is not a counterexample. A bounded search with no witness is not a universal theorem. Separate mathematical validity from novelty and peer review.
 
 ## Conclude or graduate
 

@@ -1,6 +1,6 @@
 # Zetesis
 
-A personal laboratory for mathematical, computational, financial, economic and other formalizable research questions.
+A personal laboratory and general problem registry for owner-defined questions in mathematics, computing, science, finance, economics, engineering, design and other fields. Practical problems, vague curiosities and existing technologies are welcome; formal mathematical novelty is not required.
 
 A question does not need academic prestige, commercial value, novelty, or a prospective publication to belong here. The purpose is to understand things that are interesting to the owner.
 
@@ -22,7 +22,7 @@ A question does not need academic prestige, commercial value, novelty, or a pros
 
 ## Research lifecycle
 
-Curiosity → formalization → exploration → conjectures and counterexamples → proof or other results → optional publication.
+Curiosity → specification or formalization → exploration → evidence, prototypes, proofs or other results → optional publication.
 
 A negative result, rediscovery of known mathematics, or a well-documented unresolved question is a legitimate outcome. Progress is measured by understanding, not by number of papers.
 
