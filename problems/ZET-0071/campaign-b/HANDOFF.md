@@ -34,3 +34,6 @@ Replication generator uses existing seed/exclusion support, audit accepts third 
 
 ## B05 closure
 Owner run passed 17 tests and all checksum/overlap/refit/prediction gates (validity, not predictive acceptance). All four transfer acceptance gates failed across both realizations. B05 evidence archived. B06 ready: write final bounded report, reconcile root status/registry/progress and claims, audit reproducibility and structural CI if available; stop. No new campaign or fits.
+
+## Final closure
+B01–B06 complete. REPORT.md summarizes all evidence and parked directions. No active work, no new experiments, no third seed, no publication without approval. Owner may resume with a new bounded High architecture decision. Raw artifacts remain on owner machine; manifests are committed. Prior CI c637911 passed structural and website checks. Final closure CI not yet observed at commit creation.

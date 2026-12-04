@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: exploring (Campaign B B02; Campaign A concluded).
+- Status: concluded (Campaigns A and B completed; original question unresolved).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: B02 single-instance inverse discovery; see campaign-b/QUEUE.tsv.
+- Next action: await explicit owner resumption; no active work.
 - Research budget: proposed bounded CPU-only defaults in campaign-b/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -56,3 +56,6 @@ Owner switched to High and continued after Campaign A closure. See [Campaign B](
 
 ## B01 closure
 Owner verified nine tests, 4608 fresh products, zero A product overlap and 64 matched inverse cases. See campaign-b/B01-VALIDATION.md. B02 ready; no inverse fits yet.
+
+## Campaign B conclusion
+See [final report](campaign-b/REPORT.md) and [claim ledger](campaign-b/CLAIMS.tsv). All six packages complete; all four transfer acceptance gates failed, no demonstrated useful factor-bit prediction beyond matched controls. Inverse fitting is feasible, but single-product fits overfit and selected shared coefficients were unstable across fresh realizations. Negative bounded result, not universal impossibility. Further arithmetic-aware representations and theoretical limitations parked as proposals only. Five lifecycle milestones complete; no new campaign authorized.

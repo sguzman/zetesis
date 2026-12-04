@@ -1,6 +1,6 @@
 # Project state
 
-Last updated: 2026-12-03.
+Last updated: 2026-12-04.
 
 ## Scope
 
@@ -227,3 +227,6 @@ ZET-0071 resumed by owner in High for inverse-discovery planning. Campaign B sco
 ## 2026-12-03 — General engineering scope and ZET-0080 intake
 
 Owner expanded Zetesis to any owner-defined problem, including practical engineering. README and research charter updated. Registered [ZET-0080 — DNA as a Computer Storage Medium](problems/ZET-0080/PROBLEM.md) as paused, intake 1/5; no research, architecture commitment, hardware procurement, synthesis, fabrication or website publication authorized in this batch. Registry now contains 80 problems. Existing campaign B for ZET-0071 and all other entries remain unchanged. On explicit ZET-0080 resumption, begin with requirements and a bounded survey of existing DNA data storage approaches and interfaces. No local tests or experiments performed; remote CI to be checked separately.
+
+## 2026-12-04 — ZET-0071 Campaign B concluded
+All six packages complete, five milestones complete; [final report](problems/ZET-0071/campaign-b/REPORT.md). 9216 fresh products, 17280 inverse fits, 30720 heldout predictions across two realizations. All four predefined transfer gates failed; original question unresolved. Owner completed 17 tests at final experiment and required checksums. c637911 structural CI (47383897594) and website workflow (47383897695) passed. Final closure CI pending at commit creation; no independent Rust rerun or external publication. Registry 80 entries: 78 paused, two concluded, zero active. No automatic follow-on; await explicit owner authorization. Other problems and PUBLIC.md untouched.
