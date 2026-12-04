@@ -1,0 +1,14 @@
+id	verification	limits
+DF01	Lean fixture01	finite collision for any map Fin 5 to Bool pair
+DF02	Lean fixture02	concrete equal observation lift
+DF03	D02-DERIVATION.md	informal analytic log spacing
+DF04	Lean fixture04	concrete period
+DF05	Lean fixture05	concrete modular multiplication
+DF06	Lean fixture06	positive real log identity
+DF07	Lean fixture07	vector and power arithmetic only; not general valuation theorem
+DF08	Lean fixture08 and xor_quadratic	Boolean XOR
+DF09	Lean fixture09	feature count arithmetic; general count informal
+DF10	Lean fixture10	concrete antidiagonal arithmetic
+DF11	Lean fixture11 and Rust exact_minor	2x2 determinant and nonzero reduction
+DF12	Lean fixture12 and Rust deficient_modular	modular rank can underestimate rational rank
+DF13	Rust dimensions test; six feature maps and counts	fixed moduli and dimensions

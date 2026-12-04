@@ -30,3 +30,6 @@ Fixed rank-only Rust executable and independent Bareiss certificate check, four 
 
 ## D05 complete
 Hosted run 47445297386 job 145433094903 passed four tests and all twelve minor checks; separate closure audit confirmed twelve minors. Exact ranks 11,12,14,14,6,14, all analytic upper bounds reached. Compact results/certificates/hashes archived. D06 ready: final synthesis, evidence ledger and closure only; no automatic E. Prefer High for final synthesis. No factor recovery or training. Artifact ZIP not independently rehashed.
+
+## D06 complete — STOP
+Campaign D concluded. REPORT.md, EVIDENCE.tsv, FIXTURE-EVIDENCE.tsv and CLAIMS.tsv summarize results and exact scope. 28 distinct audited Lean declarations, four Rust tests, twelve independently checked minor certificates, six exact rational ranks. Original question open. Five lifecycle milestones complete. Recommend residue representation geometry as a conditional mathematical research direction only; no automatic E. Closure structural/site CI pending at commit creation. No new experiment or publication; owner must authorize future work.

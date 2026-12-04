@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: exploring (Campaign D D06; Campaigns A/B/C complete).
+- Status: concluded (Campaigns A/B/C/D complete; original question remains open).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: D06 final synthesis; see campaign-d/HANDOFF.md.
+- Next action: none; await explicit owner authorization. See campaign-d/REPORT.md and HANDOFF.md.
 - Research budget: proposed bounded CPU-only defaults in campaign-d/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -92,3 +92,6 @@ D03 complete: seven general representation-law declarations and four fixtures ch
 D04 complete: five general declarations and five fixtures checked after one repair; general polynomial basis and matrix-rank bridges informal. D05 ready.
 
 D05 complete: six fixed maps on fourteen products, twelve certified minors, exact rational ranks 11,12,14,14,6,14. No target fitting or factoring utility established. D06 ready.
+
+## Campaign D conclusion
+[Final synthesis](campaign-d/REPORT.md), [evidence index](campaign-d/EVIDENCE.tsv), [fixture audit](campaign-d/FIXTURE-EVIDENCE.tsv). Six packages complete; 28 audited Lean declarations, four Rust tests, twelve certified modular minors, six exact rational ranks. One-hot residues achieve full finite row rank with half the materialized bits of the quadratic maps, not evidence of transferable factor prediction or efficiency. All five lifecycle milestones complete. Original question remains open. Stop; no automatic Campaign E.

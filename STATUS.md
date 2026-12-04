@@ -251,3 +251,6 @@ Owner approved representation-first six-package campaign in High. Scope and hand
 2026-12-04 — ZET-0071 D04 complete: hosted Lean run 47440220347 passed ten new declarations and eighteen prior, no unexpected axioms, one repair. Boolean basis and matrix bridges informal. D05 ready; lifecycle remains 2/5 pending investigation completion. Other campaigns unchanged.
 
 2026-12-04 — ZET-0071 D05 complete: hosted run 47445297386 passed four tests; twelve minor certificates separately verified; six exact rational ranks 11,12,14,14,6,14. Lifecycle 4/5. D06 ready, no new training or factoring. Other campaigns unchanged.
+
+## 2026-12-04 — ZET-0071 Campaign D concluded
+All six packages complete, five lifecycle milestones complete. [Final synthesis](problems/ZET-0071/campaign-d/REPORT.md), evidence and fixture ledgers. 28 audited Lean declarations, 4 Rust tests, 12 independently checked minor certificates, exact finite ranks 11,12,14,14,6,14. One-hot residue geometry is a conditional mathematical research lead only; no transferable prediction, factoring speedup or universal impossibility established. Registry 80: 78 paused, 2 concluded, zero active. D05 archival CI passed; final closure structural/site CI pending at creation. A/B/C preserved, PUBLIC.md untouched, no automatic E or external publication. No human action required.

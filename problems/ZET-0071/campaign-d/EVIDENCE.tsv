@@ -1,0 +1,7 @@
+package	status	artifact	source_commit	verification
+D01	defined	MODEL.md; D01-TAXONOMY.tsv; D01-VALIDATION.md	86f1eebd5872baccbb40d3a67e23cf9559caba28	13 manually preflighted fixture expectations
+D02	lean-checked core; informal precision	D02-VALIDATION.md; D02-DERIVATION.md	262b4b40da9cb13297486e5739d3a3bf608e1091	47423694760 job 145358551527; 7 declarations
+D03	lean-checked core; informal CRT/valuation	D03-VALIDATION.md; D03-DERIVATION.md	456421d04d87755c48d345772730a3dc4f941492	47425939971 job 145366336268; 11 declarations
+D04	lean-checked core; informal Boolean/matrix bridges	D04-VALIDATION.md; D04-DERIVATION.md	f60a302bcb432cddeec12a3eab07f88c72c61927	47440220347 job 145415708699; 10 declarations; initial run 47433392693 failed, one repair
+D05	finite exact rank evidence	D05-RESULTS.tsv; D05-CERTIFICATES.tsv; D05-HASHES.sha256; D05-VALIDATION.md	a38192b3f780cf3aa40838664517615a5cd03bd2	47445297386 job 145433094903; 4 tests, artifact 15900137244; 12 independently audited minors at 2b00f97
+D06	synthesis	REPORT.md; EVIDENCE.tsv; FIXTURE-EVIDENCE.tsv	closure commit	archive review and remote persistence; closure CI pending at creation
