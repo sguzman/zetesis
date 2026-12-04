@@ -1,8 +1,8 @@
 id	kind	statement	state	evidence_target
 D-C001	definition	N-only representation with explicit coordinate cost and forward law	defined	MODEL.md; D01-VALIDATION.md
-D-C002	proof-candidate	Finite coordinate alphabet capacity bounds injectivity	unverified	D02
-D-C003	proof-candidate	Deterministic lift cannot distinguish equal observations	unverified	D02
-D-C004	informal-argument	Adjacent log spacing lies between 1/(n+1) and 1/n for n>=1	unverified	D02
+D-C002	proof-candidate	Finite coordinate alphabet capacity bounds injectivity	lean-checked	D02-VALIDATION.md
+D-C003	proof-candidate	Deterministic lift cannot distinguish equal observations	lean-checked	D02-VALIDATION.md
+D-C004	informal-argument	Adjacent log spacing lies between 1/(n+1) and 1/n for n>=1	informal-derivation	D02-DERIVATION.md; D02-VALIDATION.md
 D-C005	proof-candidate	Fixed CRT residue embedding preserves ring operations and is injective on interval length <=M	unverified	D03
 D-C006	informal-argument	Log and phase characters preserve multiplication through addition or coordinate product	unverified	D03
 D-C007	informal-argument	Full prime valuation monoid is an additive reference requiring factorization to construct	unverified	D03

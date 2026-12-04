@@ -6,3 +6,6 @@ Frozen model and D01-TAXONOMY.tsv, D01-VALIDATION.md archived. No checked proof 
 
 ## D02 implementation checkpoint
 Separate D Lean project copied exact C pins, Information.lean five general declarations and two fixtures, D02-DERIVATION.md analytic bounds and finite precision argument. Hosted workflow added; inspect actual run and axiom output; no verified proof yet. D02 remains ready. No changes to C. D03 gated on disposition.
+
+## D02 complete
+Run 47423694760 job 145358551527 passed all seven declarations, no sorryAx, zero repairs. D02-VALIDATION.md archives exact axiom results; log spacing and error bounds remain informal. D03 ready: fixed modular representation laws, CRT injectivity and log/phase/valuation reference structure per frozen MODEL. Prefer direct Lean core proofs and explicitly identify any informal bridges. Separate D workflow, unchanged C pins. No new factoring or numerical experiments.
