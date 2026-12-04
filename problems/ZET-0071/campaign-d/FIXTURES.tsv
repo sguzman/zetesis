@@ -1,0 +1,14 @@
+id	package	input	expected	evidence
+DF01	D02	five inputs; two binary coordinates	at least one collision	manual expectation
+DF02	D02	x=y=(1,0); quadratic lift	equal lifted coordinates	manual expectation
+DF03	D02	n=1; log adjacent spacing	1/2 <= log 2 <= 1	manual expectation
+DF04	D03	moduli 3,5; n=2 and n=17	equal residue tuples (2,2); M=15	manual expectation
+DF05	D03	moduli 3,5; operands 4,7	(1,4)*(1,2)=(1,3) mod respective moduli; product 28	manual expectation
+DF06	D03	log 2 + log 3	log 6	manual expectation
+DF07	D03	prime-exponent reference (2,3,5); 12*5	(2,1,0)+(0,0,1)=(2,1,1) for 60	manual expectation
+DF08	D04	XOR on four Boolean pairs	0,1,1,0; quadratic expression exact	manual expectation
+DF09	D04	w=12; squarefree degree <=2	79 features including constant	manual expectation
+DF10	D04	operand vectors [3,1],[7,1]	outer product [[21,3],[7,1]]; antidiagonal [21,10,1]	manual expectation
+DF11	D04	integer matrix [[1,2],[3,4]]; mod 101	det -2 nonzero mod101; rational rank2	manual expectation
+DF12	D04	integer matrix [[101]]; mod101	modular rank0, rational rank1	manual expectation
+DF13	D05	five moduli 3,5,7,11,13	product15015; scalar6 and one-hot40 columns including constant	manual expectation
