@@ -3,7 +3,7 @@ use zet0071_campaign_b::data::{read,cases,Row};
 fn factors(rows:&[Row])->BTreeSet<u32>{rows.iter().flat_map(|r|[u32::from(r.p),r.q]).collect()}
 fn products(rows:&[Row])->BTreeSet<u32>{rows.iter().map(|r|r.n).collect()}
 fn main()->Result<(),Box<dyn std::error::Error>>{
-    let a:Vec<_>=std::env::args().collect();if a.len()!=4{return Err("usage: audit B_PRIMARY A_PRIMARY A_REPLICATION".into());}
+    let a:Vec<_>=std::env::args().collect();if a.len()!=4&&a.len()!=5{return Err("usage: audit NEW_DATA A_PRIMARY A_REPLICATION [B_PRIMARY]".into());}
     let splits=["train","validation","test"];
     let b:Vec<_>=splits.iter().map(|s|read(Path::new(&a[1]),s)).collect::<Result<_,_>>()?;
     for i in 0..3{for j in i+1..3{
@@ -17,6 +17,6 @@ fn main()->Result<(),Box<dyn std::error::Error>>{
             if n!=0{return Err("old product overlap".into());}
         }
     }}
-    let c=cases(&b[0])?;println!("matched_inverse_cases={} decoys_per_case=8",c.len());
+    if a.len()==4{let c=cases(&b[0])?;println!("matched_inverse_cases={} decoys_per_case=8",c.len());}
     Ok(())
 }

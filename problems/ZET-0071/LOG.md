@@ -51,3 +51,5 @@
 2026-12-04 — B04 frozen evaluator implemented: split leakage audit, per-bit/sign/interior MSE, paired clustered intervals, fixed gates, coefficient summaries and raw prediction artifact. Hash-gated bounded wrapper ready. Source not compiled by agent; no holdout metrics yet. Owner QA required.
 
 2026-12-04 — B04 owner run 5b1eb6e verified 16 tests, 18 hashes, 15360 predictions. Matched +.0345% and unseen32 -.3454% relative MSE improvement; both gates false. Archived summary metrics, paired intervals and output hashes. B05 ready; no tuning.
+
+2026-12-04 — B05 fixed-config replication trainer, third-prior overlap audit and hash-gated bounded wrapper implemented. No re-selection, no new dataset or prediction results yet. Source uncompiled by agent; owner QA required.

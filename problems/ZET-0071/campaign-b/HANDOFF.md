@@ -28,3 +28,6 @@ Prediction-only evaluator and hash-gated wrapper implemented; no fitting or resu
 
 ## B04 closure
 Owner verified all tests and hashes, both primary gates failed. Read B04-VALIDATION.md and B04-PAIRED.tsv. B05 ready: new seed ...12 with all A and B primary products excluded, verify archived hashes, audit cross-realization overlaps; refit fixed B03 configs (no validation selection) and conditional shuffle, evaluate using existing evaluator. Preserve primary results. No third seed or tuning. B06 report then stop.
+
+## B05 QA gate
+Replication generator uses existing seed/exclusion support, audit accepts third prior realization, refit_shared verifies frozen B03 manifest and refits ten roles without validation selection. run-b05.sh verifies prior hashes, generates and hashes new dataset, audits 27 overlap pairs, freezes models and runs unchanged evaluator. Run cargo test --locked && bash run-b05.sh from b01; return full summary and hashes. No measured B05 outcomes yet. B06 final report after acceptance; stop.
