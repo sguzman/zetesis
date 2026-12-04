@@ -17,3 +17,7 @@ A01 complete; see A01-VALIDATION.md. Owner validation accepted, exact checkout S
 ## A02 implementation checkpoint
 
 Baseline features and conventional search in a01/src/baseline.rs. Read A02-BASELINES.md. Next implement shared classifier/validation runner; tests and actual validation metrics pending. Batch owner verification once runner ready. A02 not complete.
+
+## A02 QA gate
+
+Classifier and validation runner implemented. Owner should pull, run cargo test --locked and cargo run --release --locked --bin validate_baselines -- generated/primary from a01. Existing primary data remains untouched. Archive output and verify before A03. No replication or holdout access.
