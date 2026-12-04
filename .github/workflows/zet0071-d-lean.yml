@@ -1,0 +1,33 @@
+name: ZET-0071 D representation proofs
+on:
+  push:
+    paths:
+      - 'problems/ZET-0071/campaign-d/lean/**'
+      - '.github/workflows/zet0071-d-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: problems/ZET-0071/campaign-d/lean
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install pinned Lean
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Resolve pinned cache
+        run: |
+          lean --version
+          lake exe cache get
+          git diff --exit-code -- lake-manifest.json lean-toolchain
+      - name: Check declarations and axiom audit
+        run: |
+          set -euo pipefail
+          timeout 90s lake env lean Information.lean | tee /tmp/d-information.log
+          if grep -E 'sorryAx|declaration uses .sorry.' /tmp/d-information.log; then exit 1; fi
+          timeout 90s lake build

@@ -3,3 +3,6 @@ Architecture approved by owner in High on 2026-12-04. Read CAMPAIGN.md, MODEL.md
 
 ## D01 complete
 Frozen model and D01-TAXONOMY.tsv, D01-VALIDATION.md archived. No checked proof or computation yet. D02 ready: finite cardinality obstruction, deterministic-lift equality and log spacing precision arguments; explicit proof scope and DF01–DF03. Separate D Lean project with exact C pins, hosted CI, max two repair batches. No local QA or scope expansion.
+
+## D02 implementation checkpoint
+Separate D Lean project copied exact C pins, Information.lean five general declarations and two fixtures, D02-DERIVATION.md analytic bounds and finite precision argument. Hosted workflow added; inspect actual run and axiom output; no verified proof yet. D02 remains ready. No changes to C. D03 gated on disposition.
