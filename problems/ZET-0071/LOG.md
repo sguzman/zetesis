@@ -29,3 +29,5 @@
 2026-12-03 — Owner suggested discovering optimized convolution kernels from precomputed factors, possible 1D/2D/3D layouts and preprocessing. Preserved verbatim in INVERSE-KERNEL-DISCOVERY.md with candidate inverse/transfer experiment and anti-memorization controls; no follow-on campaign activated. A05 replication-only fixed configuration trainer implemented; pending cost runner and local verification, no replication or additional holdout run yet.
 
 2026-12-03 — A05 cost runner implemented, fixed synthetic support and exact fallback, paired timing/checks, factor overlap audit and batch replication wrapper. No new model selection; Pollard rho omitted; timing overhead and partial training accounting documented. Source not compiled by agent. Owner local QA required. A05 remains ready. ZET-0079 parked; inverse discovery remains proposed.
+
+2026-12-03 — Owner A05 run passed 13 tests and all primary checksums; replication and 27648 exact timed searches completed. Archived metrics, overlap, hashes and limitations. A06 report and ledger closed: negative bounded prediction and cost results; no further experiments. Await explicit follow-on authorization.

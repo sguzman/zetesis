@@ -217,3 +217,6 @@ Owner supplied successful deterministic generator runs, 2/2 tests and 4608 rows;
 ## 2026-12-03 — ZET-0079 intake only
 
 Registered real-valued conditional operators as paused at explicit owner request. No research or website publication authorized. ZET-0071 remains active; A05 cost runner and replication pending. No new campaign started.
+
+## Campaign A closure — 2026-12-03 local
+ZET-0071 Campaign A concluded with negative bounded prediction and search-cost evidence. Owner tests and two realizations recorded in CAMPAIGN-A-REPORT.md. Inverse discovery proposed, no active follow-on campaign. ZET-0079 remains parked.

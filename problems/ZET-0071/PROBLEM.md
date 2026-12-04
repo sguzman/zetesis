@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: exploring (Campaign A A02).
+- Status: concluded (Campaign A only; negative bounded result).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: A02 conventional baselines; see QUEUE.tsv.
+- Next action: await explicit approval of inverse-discovery scope and budget; no active campaign.
 - Research budget: bounded CPU-only defaults in CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -47,3 +47,6 @@ See [CAMPAIGN.md](CAMPAIGN.md), [MODEL.md](MODEL.md), [QUEUE.tsv](QUEUE.tsv), [C
 ## A01 result
 
 Primary generator verified by owner runs; see A01-VALIDATION.md. Formalization complete, investigation underway. No predictive evidence yet.
+
+## Campaign A conclusion
+See CAMPAIGN-A-REPORT.md. Both predictive and cost gates failed in both realizations. All planned packages closed with documented limitations. Inverse kernel discovery remains proposed, not activated.

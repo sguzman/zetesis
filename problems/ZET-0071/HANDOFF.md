@@ -45,3 +45,6 @@ Owner inverse-kernel proposal in INVERSE-KERNEL-DISCOVERY.md, parked until Campa
 
 ## A05 QA gate
 From a01 run cargo test --locked then bash run-a05.sh, return complete output. Wrapper verifies primary hashes, generates only the predeclared replication seed, refits fixed models, evaluates replication once, benchmarks both and prints hashes. No automatic retry after partial output. Archive results, evaluate gates and proceed A06. New inverse campaign requires separate authorization after A closes.
+
+## Campaign A closed
+Read CAMPAIGN-A-REPORT.md and A05-VALIDATION.md. A01–A06 complete; no active work. Both gates failed. Next candidate INVERSE-KERNEL-DISCOVERY.md; establish precise scope and budget only after owner explicitly authorizes. Do not rerun or retune A holdouts. ZET-0079 parked.

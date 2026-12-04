@@ -1,8 +1,8 @@
 id	kind	statement	state	evidence
 C001	definition	Target Y=k-bit_length(p) on specified synthetic semiprimes	defined	MODEL.md
 C002	baseline-observation	Injective digit representation preserves N and reshaping alone adds no information	standard-unverified-here	MODEL.md
-C003	question	Fixed kernel bank improves held-out log loss over strongest declared arithmetic baseline	untested	A04
-C004	question	Frozen signal replicates and transfers to unseen bit length	untested	A04/A05
-C005	question	Guided candidate search improves measured total factoring cost on bounded inputs	untested	A05
-C006	validity	No shared factors across dataset splits, no labels or generator metadata in inference	partial-owner-verified	A01-VALIDATION.md; inference pending A04
-C007	question	Compressed feature collisions may obstruct deterministic label recovery	untested	A03/A04
+C003	question	Fixed kernel bank improves held-out log loss over strongest declared arithmetic baseline	negative-bounded	A04-CLUSTERS.tsv; A05-CLUSTERS.tsv
+C004	question	Frozen signal replicates and transfers to unseen bit length	negative-bounded	A04-CLUSTERS.tsv; A05-CLUSTERS.tsv
+C005	question	Guided candidate search improves measured total factoring cost on bounded inputs	negative-bounded	A05-COST.tsv
+C006	validity	No shared factors across dataset splits, no labels or generator metadata in inference	owner-run-and-source-audit	A01-VALIDATION.md; A04-VALIDATION.md; A05-VALIDATION.md; within realization only
+C007	question	Compressed feature collisions may obstruct deterministic label recovery	no-mixed-label-collisions-observed	A04/A05 validation; not injectivity proof
