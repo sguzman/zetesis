@@ -12,3 +12,6 @@ Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 /
 
 ## C02 complete
 Verified successful Lean run 47391147122, seven general declarations and four finite fixture theorems, no sorryAx, Lake build passed. See C02-VALIDATION.md. Probability derivation explicitly informal. C03 ready: general observation-fiber iff proof candidate and exact finite semiprime mask enumerator per frozen MODEL, with budget guard and tests. Correct any erroneous *fixture expectations* against arithmetic before execution and record correction; do not change frozen domains or search parameters. Preserve C02 checked source. No C03 code yet.
+
+## C03 implementation checkpoint
+Observation.lean proof candidates and Rust c03 finite mask enumerator authored, CI dispatched. Owner run c03/run.sh with Nix, return transcript and generated metrics.tsv/witnesses.tsv for audit. No proof or experiment verified yet. C03 ready pending both evidence streams.
