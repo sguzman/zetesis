@@ -1,0 +1,7 @@
+id	state	depends_on	bounded_work	exit_evidence
+B01	ready	architecture	Freeze fresh data, representation and fixtures; bounded literature orientation	Validated generator, exclusion audit, hashes, exact conventions, fixtures
+B02	queued	B01	Single-instance inverse discovery, true vs decoy and held-position checks	Coefficient artifacts, diagnostic distributions, solver fixtures
+B03	queued	B02	Shared ridge kernels, dimension/encoding controls and validation freeze	All validation results, frozen configs/models/checksums
+B04	queued	B03	Frozen primary matched/unseen holdouts	Paired metrics and cluster intervals, validity gates
+B05	queued	B04	Second realization and fixed-config refit/replication	Replication hashes, overlap and results, cost accounting
+B06	queued	B05	Conclude and audit	Final report, claim states, reproducibility, stop

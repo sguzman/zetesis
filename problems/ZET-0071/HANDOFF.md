@@ -48,3 +48,6 @@ From a01 run cargo test --locked then bash run-a05.sh, return complete output. W
 
 ## Campaign A closed
 Read CAMPAIGN-A-REPORT.md and A05-VALIDATION.md. A01–A06 complete; no active work. Both gates failed. Next candidate INVERSE-KERNEL-DISCOVERY.md; establish precise scope and budget only after owner explicitly authorizes. Do not rerun or retune A holdouts. ZET-0079 parked.
+
+## Campaign B architecture complete
+Active handoff is campaign-b/HANDOFF.md. High setup only, Medium explicit continuation accepts proposed bounds and executes B01. Do not alter or rerun A. Other investigations parked.

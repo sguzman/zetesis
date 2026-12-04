@@ -1,11 +1,11 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: concluded (Campaign A only; negative bounded result).
+- Status: formalizing (Campaign B inverse-discovery architecture; Campaign A concluded).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: await explicit approval of inverse-discovery scope and budget; no active campaign.
-- Research budget: bounded CPU-only defaults in CAMPAIGN.md; no paid/GPU/external-target work.
+- Next action: switch to Medium and explicitly continue B01 after accepting proposed campaign bounds.
+- Research budget: proposed bounded CPU-only defaults in campaign-b/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
 
@@ -50,3 +50,6 @@ Primary generator verified by owner runs; see A01-VALIDATION.md. Formalization c
 
 ## Campaign A conclusion
 See CAMPAIGN-A-REPORT.md. Both predictive and cost gates failed in both realizations. All planned packages closed with documented limitations. Inverse kernel discovery remains proposed, not activated.
+
+## Campaign B — inverse discovery architecture
+Owner switched to High and continued after Campaign A closure. See [Campaign B](campaign-b/CAMPAIGN.md), [model](campaign-b/MODEL.md), [queue](campaign-b/QUEUE.tsv), [claims](campaign-b/CLAIMS.tsv), [handoff](campaign-b/HANDOFF.md). Architecture only, exact parameters agent proposed; Medium continuation accepts them and begins B01. Prior A result preserved. New lifecycle formalization in progress; no B measurements yet.

@@ -220,3 +220,6 @@ Registered real-valued conditional operators as paused at explicit owner request
 
 ## Campaign A closure — 2026-12-03 local
 ZET-0071 Campaign A concluded with negative bounded prediction and search-cost evidence. Owner tests and two realizations recorded in CAMPAIGN-A-REPORT.md. Inverse discovery proposed, no active follow-on campaign. ZET-0079 remains parked.
+
+## 2026-12-03 — Campaign B architecture
+ZET-0071 resumed by owner in High for inverse-discovery planning. Campaign B scoped in problems/ZET-0071/campaign-b/; fresh small synthetic products, known-factor target, inverse diagnostics and shared transfer, 1D/2D/3D and raw/Gray controls. No computation or results. A remains concluded, B01 ready upon Medium continuation accepting proposed budget. ZET-0079 and other parked questions unchanged.
