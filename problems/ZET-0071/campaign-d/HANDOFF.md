@@ -9,3 +9,6 @@ Separate D Lean project copied exact C pins, Information.lean five general decla
 
 ## D02 complete
 Run 47423694760 job 145358551527 passed all seven declarations, no sorryAx, zero repairs. D02-VALIDATION.md archives exact axiom results; log spacing and error bounds remain informal. D03 ready: fixed modular representation laws, CRT injectivity and log/phase/valuation reference structure per frozen MODEL. Prefer direct Lean core proofs and explicitly identify any informal bridges. Separate D workflow, unchanged C pins. No new factoring or numerical experiments.
+
+## D03 implementation checkpoint
+Structure.lean seven general candidate declarations and four fixtures; dedicated D workflow extended. D03-DERIVATION.md documents CRT completeness and translated interval proof, valuation monoid/reference restriction, phase periodicity and cost. CRT completeness itself and valuation law remain informal; Lean conditional injectivity not a complete CRT formalization. Inspect hosted run/axioms; no D03 results yet. Max two repairs, no numerical experiment.
