@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: formalizing (Campaign A setup; execution gate pending).
+- Status: exploring (Campaign A A02).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: A01 after High-to-Medium handoff; see CAMPAIGN.md and QUEUE.tsv.
+- Next action: A02 conventional baselines; see QUEUE.tsv.
 - Research budget: bounded CPU-only defaults in CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -43,3 +43,7 @@ See [HISTORICAL-ANTECEDENTS.md](HISTORICAL-ANTECEDENTS.md) for the source-linked
 ## Campaign A — activated for bounded formalization
 
 See [CAMPAIGN.md](CAMPAIGN.md), [MODEL.md](MODEL.md), [QUEUE.tsv](QUEUE.tsv), [CLAIMS.tsv](CLAIMS.tsv) and [HANDOFF.md](HANDOFF.md). Initial design restricts synthetic small semiprimes, measures incremental predictive value and total search cost separately, and predeclares validity/stop conditions. No implementation, experiments, or mathematical results yet. Intake remains the only completed lifecycle milestone until A01 verifies the formalization and fixtures.
+
+## A01 result
+
+Primary generator verified by owner runs; see A01-VALIDATION.md. Formalization complete, investigation underway. No predictive evidence yet.

@@ -209,3 +209,7 @@ All six stages complete. Final audit and kernel provenance handoff committed. 25
 ## 2026-12-03 — ZET-0071 Campaign A architecture
 
 Owner resumed factoring kernels with High reasoning. Campaign A and model, queue, claims, handoff stored under problems/ZET-0071/. Initial bounded synthetic study only; CPU-only, no code/experiments/results yet. Registry 78: 76 paused, 1 formalizing, 1 concluded. Intake remains 1/5. Next A01 after owner switches to Medium and explicitly continues. E06 structural CI passed; this setup commit CI pending. Other campaigns remain parked; B–E are proposed, not authorized.
+
+## 2026-12-03 — ZET-0071 A01 complete
+
+Owner supplied successful deterministic generator runs, 2/2 tests and 4608 rows; six identical checksums archived. Formalization 2/5 milestones; A02 ready. No holdout prediction metrics, replication or research results. Exact local commit/toolchain unreported. Other problems unchanged.

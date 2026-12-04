@@ -9,3 +9,7 @@ Initial source orientation (search-only, 2026-12-03 local): Menezes et al., Hand
 ## A01 checkpoint
 
 Medium gate satisfied by owner. Generator source and fixtures in a01/, preflight in A01-PREFLIGHT.md. Next verify compilation and primary generation, record hashes/counts and bounded literature orientation. Do not generate replication until A05 or fit models before A01 validity verified. No Rust available on local PATH. A01 remains ready.
+
+## A01 closure / A02 handoff
+
+A01 complete; see A01-VALIDATION.md. Owner validation accepted, exact checkout SHA/toolchain unreported. Next A02 implement and verify B0/B1/B2 features, classifier validation-only fitting, conventional search baseline. Never open test labels for predictive evaluation until A04. Keep generated data and target caches. A02 may be split into implementation and owner execution if local Rust unavailable.
