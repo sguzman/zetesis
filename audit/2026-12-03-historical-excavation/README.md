@@ -69,3 +69,7 @@ Fourteen additional queued sources screened, one mixed/provisional, plus direct 
 ## E03 batch 1
 
 Seven remaining queued sources screened, including the 2.96 MB connections.wls export. No queued MathematicaMathFun files remain: 89 screened-content + 9 mixed screened, 28 provisional Collatz exclusions, 5 duplicates, 2 metadata. Findings H36–H39 in FINDINGS-08.md. E03 remains ready to review ambiguous exclusions. Notebook scanner was heuristic; compressed outputs not decoded.
+
+## E03 batches 2–4 — complete
+
+All 28 provisional exclusions selectively reviewed; ten retained as mixed-screened (including independently useful cells), eighteen excluded after screening. See FINDINGS-09.md through FINDINGS-11.md (H40–H46). Reconciled MathematicaMathFun inventory: 89 screened-content, 19 mixed-collatz-screened, 18 excluded-collatz, 5 duplicate, 2 metadata; total 133, no queued or provisional entries. Screening is not exhaustive proof of content absence. E03 complete; E04 ready with 19 queued articles and 7 queued math-portfolio sources, plus crosswalk of math-research and existing problems. No experiments or new registrations. Structural CI/local checks unverified in this batch.
