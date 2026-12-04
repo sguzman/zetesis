@@ -2,6 +2,6 @@ id	state	depends_on	bounded_work	exit_evidence
 D01	complete	architecture	Freeze taxonomy and fixture assumptions; bounded literature orientation	MODEL freeze; source notes; exact fixture expectations
 D02	complete	D01	Information preservation and finite precision	Proof derivations, Lean check or bounded failure report
 D03	complete	D02	Multiplicative/additive representation laws	Exact hypotheses, checked core or informal derivations; reference-map exclusion
-D04	ready	D03	Polynomial and tensor geometry	Exact algebra, XOR and rank certificate theorem scope
-D05	queued	D04	Six finite feature maps, 14 products, bounded rank audit	Verified dimension/storage/cost and modular minor certificates or documented failure
+D04	complete	D03	Polynomial and tensor geometry	Exact algebra, XOR and rank certificate theorem scope
+D05	ready	D04	Six finite feature maps, 14 products, bounded rank audit	Verified dimension/storage/cost and modular minor certificates or documented failure
 D06	queued	D05	Final synthesis and stop	Report, evidence ledger, registry closure

@@ -21,3 +21,6 @@ Geometry.lean five general candidate declarations plus five fixtures, D workflow
 
 ## D04 repair 1
 Initial hosted run 47433392693 failed only quadraticLift_injective, nine other new declarations reported expected axioms; D02/D03 clean. Explicit pair projection repair committed, same theorem statement. Await clean CI; one repair remains if needed. D05 not started.
+
+## D04 complete
+Run 47440220347 job 145415708699 succeeded after one repair. Ten new declarations and all eighteen previous rechecked; no sorryAx. D04-VALIDATION.md contains exact audit. General Boolean basis and matrix bridges remain informal. D05 ready: fixed six feature matrices on the existing 14 C03 b=6 product values, rank over F101/F103, independent modular minor verification, explicit combined operation cap 1M, no target labels or fitting. Use Rust std-only and hosted CI, archive results and checksums; preserve frozen model. No new data or factoring search. D06 final synthesis afterward.

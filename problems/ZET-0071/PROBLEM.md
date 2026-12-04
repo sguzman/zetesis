@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: proving (Campaign D D04; Campaigns A/B/C complete).
+- Status: exploring (Campaign D D05; Campaigns A/B/C complete).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: D04 polynomial and tensor expressivity; see campaign-d/HANDOFF.md.
+- Next action: D05 fixed finite representation comparison; see campaign-d/HANDOFF.md.
 - Research budget: proposed bounded CPU-only defaults in campaign-d/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -88,3 +88,5 @@ D01 complete: six-family taxonomy, frozen model, thirteen manual fixture expecta
 D02 complete: five general information/collision/injectivity declarations and two fixtures checked in Lean; logarithmic precision argument informal. D03 ready.
 
 D03 complete: seven general representation-law declarations and four fixtures checked in Lean; CRT completeness and valuation bridge informal. D04 ready.
+
+D04 complete: five general declarations and five fixtures checked after one repair; general polynomial basis and matrix-rank bridges informal. D05 ready.
