@@ -21,3 +21,6 @@ Owner local run passed five tests/build but did not start experiment (missing /u
 
 ## C03 complete
 Hosted Rust run 47393207831 passed, 5 tests, 1880 products, 153120 observations, 1954 metrics, 1394 independently validated listed witnesses. Compact summary/hashes archived, full artifact metadata verified, ZIP not independently rehashed. Lean theorem check passed separately. C04 ready: exact affine threshold obstruction and bounded rectangle search per frozen model, use hosted CI, no local QA required. Preserve C03 results and masks; do not enlarge domain or rerun C03 needlessly.
+
+## C04 implementation checkpoint
+C04-PROTOCOL.md, lean/Affine.lean and c04 Rust exact certificate search implemented. Dedicated hosted Lean and Rust workflows triggered by source commit; inspect both runs and their logs before accepting results. No owner execution. C04 remains ready; no C05 until disposition. Full-width and local masks at b=6 only; no rectangle does not establish separability.

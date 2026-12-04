@@ -1,0 +1,64 @@
+name: ZET-0071 C04 affine certificates
+on:
+  push:
+    paths:
+      - 'problems/ZET-0071/campaign-c/c04/**'
+      - '.github/workflows/zet0071-c04.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  c04:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: problems/ZET-0071/campaign-c/c04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust 1.85.1
+        run: rustup toolchain install 1.85.1 --profile minimal
+      - name: Execute bounded search
+        run: |
+          export RUSTUP_TOOLCHAIN=1.85.1 CARGO_BUILD_JOBS=2
+          bash run.sh
+      - name: Verify certificates independently
+        run: |
+          python3 - <<'PY'
+          import csv
+          from collections import Counter
+          def read(p):
+              with open(p) as f: return list(csv.DictReader(f,delimiter='\t'))
+          rows=read('generated/results.tsv')
+          ws=read('generated/witnesses.tsv')
+          key=lambda r:(r['encoding'],r['mask'],r['target'])
+          assert len(rows)==288 and len({key(r) for r in rows})==len(rows)
+          assert len(ws)==len({key(w) for w in ws})
+          assert {key(r) for r in rows if r['status'] in ('collision','rectangle')}=={key(w) for w in ws}
+          assert sum(int(r['checks']) for r in rows)<=100000
+          def prime(n): return n>1 and all(n%d for d in range(2,int(n**.5)+1))
+          for w in ws:
+              m=int(w['mask'],16);j=int(w['target'][3:]);xs=[]
+              for i in range(1,5):
+                  p,q,n=[int(w[f'{k}{i}']) for k in ('p','q','n')]
+                  assert 32<=p<q<64 and prime(p) and prime(q) and p*q==n and n.bit_length()==12
+                  assert ((p>>j)&1)==int(i<=2)
+                  e=n^(n>>1) if w['encoding']=='gray' else n
+                  xs.append([(e>>k)&1 for k in range(12) if m>>k&1])
+              assert all(a+b==c+d for a,b,c,d in zip(*xs))
+              if w['status']=='collision': assert xs[0]==xs[2]
+              else: assert w['status']=='rectangle' and xs[0]!=xs[2]
+          for e in ('binary','gray'):
+              for group in ('full','local'):
+                  rr=[r for r in rows if r['encoding']==e and (r['mask']=='000fff')==(group=='full')]
+                  print('AUDIT',e,group,len(rr),dict(sorted(Counter(r['status'] for r in rr).items())))
+          print('AUDIT certificates',len(ws),'checks',sum(int(r['checks']) for r in rows))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zet0071-c04-evidence
+          path: |
+            problems/ZET-0071/campaign-c/c04/generated/*.tsv
+            problems/ZET-0071/campaign-c/c04/c04-summary.tsv
+          if-no-files-found: error
+          retention-days: 90

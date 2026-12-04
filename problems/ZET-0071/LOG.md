@@ -74,3 +74,5 @@ Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 /
 2026-12-04 — C03 Lean CI 47392269238 passed, three new audited declarations. Owner local Rust tests/build passed, execution failed before start (missing /usr/bin/time). At owner request move bounded C experiments to hosted GitHub Actions, fix time lookup, add independent output witness audit and artifact retention. Hosted Rust evidence pending.
 
 2026-12-04 — C03 hosted experiment and independent witness audit passed, 1880 products, 153120 observations, 1394 witnesses, 0.02s execution. All 39 local masks per encoding at b=10 conflict for smaller factor and every interior bit. Best exact-p bounds binary 338/1718 and Gray 342/1718. Compact log summary, hashes and artifact metadata archived; no independent ZIP rehash. C03 closed, C04 ready.
+
+2026-12-04 — C04 authored generic affine midpoint proof candidates, exact bounded rectangle/collision search over 14 b=6 products and all frozen masks, tests and independent hosted witness audit. No execution or proof evidence yet. C04 remains ready.
