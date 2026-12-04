@@ -34,3 +34,7 @@ Secondary: for the bounded synthetic inputs only, compare exact checked factor r
 ## Validity and claim types
 
 A collision of a compressed feature map across differing labels rules out deterministic exact label decoding from that map on those examples, not all probabilistic signal. Injective digits preserve N; reshaping alone adds no information. Exact known divisor check is arithmetic, and predictive size bins are not certified constraints. Treat generation time, sample selection, feature cost and candidate search honestly. Record failures; no theorem or result yet. No extrapolation to production cryptography or other factor distributions.
+
+## A01 executable conventions (before any sampled evaluation)
+
+SplitMix64 wrapping u64 mixer and PRNG; prime partition bucket mix(p XOR seed) mod 10. Exact half-open q bounds ceil(lo/p) inclusive, ceil(hi/p) exclusive, q>p. Reject duplicate products globally; shuffle rows after generation. Separate input/label TSV per split. See a01/src/main.rs. Feature widths remain to be frozen in A02/A03 before holdout. Preflight is pool feasibility only; full generator execution pending.
