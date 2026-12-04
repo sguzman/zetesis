@@ -17,3 +17,5 @@
 2026-12-03 — A02 complete: owner fast-forwarded to 8c8a1f9 and passed all seven fixtures; nine validation configurations, constant controls and exact trial division measured. Archived raw table and limitations in A02-RESULTS.tsv and A02-VALIDATION.md. Best arithmetic baseline B0 lambda 0.01; no meaningful predictive advantage established. A03 ready; holdout untouched. No additional lifecycle milestone yet.
 
 2026-12-03 — A03 fixed kernel bank implemented (K1 30, K2 110, K3 12; all 152). Frozen candidate set and ablations documented before evaluation in A03-KERNELS.md. Added deterministic fixtures, no compilation/run yet. A02 closure CI passed (47254134805). Next validation-only runner and model freeze; A03 remains ready. No holdout metrics or replication.
+
+2026-12-03 — A03 validation-only runner and exact model serialization implemented. Fixed 21 fits, shuffled-label control, two baseline refits with numerical consistency gate, new-directory freeze and selection metadata. Source uncompiled; owner QA pending. No holdout predictions or replication.

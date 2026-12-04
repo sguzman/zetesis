@@ -82,3 +82,40 @@ mod tests {
         assert_eq!(p,xs.iter().map(|x|Model::fit(&xs,&ys,0.01).predict(x)).collect::<Vec<_>>());
     }
 }
+
+impl Model {
+    // Exact f64 bit patterns, architecture-independent text encoding.
+    pub fn encode(&self)->String {
+        let mut out=format!("ZET0071-MODEL-1\n{}\n",self.mean.len());
+        for a in [&self.mean,&self.scale,&self.weights] {
+            for v in a {out.push_str(&format!("{:016x}\n",v.to_bits()));}
+        }
+        out
+    }
+    pub fn decode(s:&str)->Result<Self,String>{
+        let mut lines=s.lines();
+        if lines.next()!=Some("ZET0071-MODEL-1"){return Err("model header".into());}
+        let d:usize=lines.next().ok_or("missing width")?.parse().map_err(|_|"bad width")?;
+        if d==0||d>218{return Err("width out of bounds".into());}
+        let mut take=|n:usize|->Result<Vec<f64>,String>{
+            (0..n).map(|_|{
+                let v=f64::from_bits(u64::from_str_radix(lines.next().ok_or("truncated model")?,16).map_err(|_|"bad hex")?);
+                if !v.is_finite(){return Err("nonfinite model".into());}Ok(v)
+            }).collect()
+        };
+        let mean=take(d)?;let scale=take(d)?;let weights=take(4*(d+1))?;
+        if scale.iter().any(|&x|x<=0.0)||lines.next().is_some(){return Err("invalid scale or trailing data".into());}
+        Ok(Self{mean,scale,weights})
+    }
+    pub fn width(&self)->usize{self.mean.len()}
+}
+#[cfg(test)]
+mod serialization_tests{
+    use super::*;
+    #[test] fn exact_roundtrip(){
+        let xs=vec![vec![0.0],vec![1.0],vec![2.0],vec![3.0]];let ys=[0,1,2,3];
+        let m=Model::fit(&xs,&ys,0.01);let s=m.encode();let r=Model::decode(&s).unwrap();
+        assert_eq!(s,r.encode());assert_eq!(m.predict(&[1.5]),r.predict(&[1.5]));
+        assert!(Model::decode("bad").is_err());
+    }
+}

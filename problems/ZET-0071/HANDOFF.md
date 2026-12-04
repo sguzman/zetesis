@@ -27,3 +27,6 @@ A02 complete, owner local verification in A02-VALIDATION.md and A02-RESULTS.tsv.
 
 ## A03 implementation checkpoint
 Fixed kernel bank in a01/src/kernels.rs; A03-KERNELS.md freezes exact candidates and feature conventions. Next shared validation runner with same classifier/three lambdas, pure-family ablations, shuffle control, serialization and freeze; batch owner QA. No holdout evaluation until A04. A03 not complete.
+
+## A03 QA gate
+Run cargo test --locked; then cargo run --release --locked --bin validate_kernels -- generated/primary generated/frozen-primary; sha256sum generated/frozen-primary/* . Do not overwrite a freeze directory or open holdout files. Archive output, selected family and hashes, assess shuffle diagnostic before A04. No A03 closure until owner run verified.
