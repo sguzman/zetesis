@@ -1,0 +1,16 @@
+id	verification	limits
+F01	Lean fixture01	finite explicit list
+F02	Lean fixture02	finite explicit list
+F03	Lean fixture03	finite explicit list
+F04	Lean fixture04	finite counts not formal probability
+F05	Rust fixture_products	residue arithmetic checked
+F06	Rust fixture_products	residue arithmetic checked
+F07	Rust fixture_products	residue arithmetic checked
+F08	Rust fixture_products; Lean fixture08	residue equality and differing targets checked; prime domain independently audited for listed witnesses
+F09	Rust fixture_mse	MSE checked; majority and mean elementary hand calculation
+F10	Rust fixture_mse	MSE checked; majority and mean elementary hand calculation
+F11	Lean xor_fixture; Rust xor	general affine contradiction plus exact search fixture
+F12	Lean fixture12	weighted value, carries and output digits checked
+F13	Lean fixture13	weighted value, carries and output digits checked
+F14	Lean fixture14; carry_bound	weighted value, carries and digits checked; bound 18 by applying elementary bound derivation
+F15	C07 hand derivation	35+7+5+1=48; no formal check

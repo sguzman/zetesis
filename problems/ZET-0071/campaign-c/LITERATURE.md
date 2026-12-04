@@ -9,3 +9,6 @@ Reopened arXiv:2406.20071 abstract and Tao's 2014 notes introductory sections on
 
 ## C07 source verification
 Actually inspected Tao notes equations (20), (29), (30) and convolution discussion, and NIST DLMF sections 27.4 and 25.2 on 2026-12-04. C07-ORACLE-AUDIT.md records hypotheses and independent symbolic derivations. No numerical search or novelty claim.
+
+## C08 final source recheck
+On 2026-12-04 directly reopened the arXiv abstract 2406.20071, Tao notes and DLMF 27.4 and 25.2. Tao equations (29),(30) explicitly state the log derivative identities for real s>1, reference (20) for the divisor identity; DLMF 27.4.3 and 25.2.1 give the complex absolute convergence half-plane. C07's extension follows by its absolute convergence argument. Ajani/Bright abstract confirms a different partial-information setting; no claim of applicability to our N-only observations. This recheck corroborates earlier source notes, not a full review or novelty claim.

@@ -1,0 +1,11 @@
+package	status	artifact	source_commit	verification
+C01	defined	MODEL.md; C01-VALIDATION.md	75f76b5abf0eb1084844443253dc05af047ccdf1	frozen definitions and manual fixture expectations
+C02	lean-checked; informal probability	C02-VALIDATION.md; C02-DERIVATION.md	d737f100eb4cafdbabfd898f6f6761f2a6792872	47391147122 job 145244546262; initial 47390475227 failed, one repair
+C03	lean-checked	C03-LEAN-VALIDATION.md	958e6b9461c1ae111a6201daa16b87be19ea7334	47392269238 job 145248477416
+C03	finite evidence	C03-VALIDATION.md; C03-RESULTS.tsv; C03-HASHES.sha256	a08ac6d603ccd1e7d33eb6afeed27883e3195154	47393207831 job 145251766958; artifact 15873730823
+C04	lean-checked	C04-VALIDATION.md	532f46dadd5246f9415be9f41b08f67a11a226c0	47398814219 job 145271378879
+C04	finite evidence	C04-RESULTS.tsv; C04-HASHES.sha256	532f46dadd5246f9415be9f41b08f67a11a226c0	47398813860 job 145271378254; artifact 15876428304
+C05	lean-checked core; informal bridge	C05-VALIDATION.md; C05-DERIVATION.md	104997d88db601c0993fe7c2b1f1c29047f4d21a	47408325632 job 145304755328
+C06	finite evidence	C06-VALIDATION.md; C06-RESULTS.tsv; C06-HASHES.sha256	da4e1d08a37d51cb1bbaa1ee27f4bfdac59100cd	47411929150 job 145317426886; artifact 15883656335
+C07	informal derivation	C07-ORACLE-AUDIT.md	520b80e09df1cb688e8b25f957edc18ece49084f	Tao/NIST sources rechecked C08; no compiler or numerical claim
+C08	synthesis	REPORT.md; EVIDENCE.tsv; FIXTURE-EVIDENCE.tsv	closure commit	archive audit; structural CI pending at creation

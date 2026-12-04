@@ -42,3 +42,6 @@ Hosted run 47411929150 succeeded, 78/78 exact answers, 83400 transitions, two te
 
 ## C07 complete
 Symbolic oracle-cost audit archived, sources inspected, F15 hand-checked. No Lean or numerical work for C07, as scoped. C08 ready: final synthesis/evidence ledger, scope/limits, reproducibility, stop. Prefer High for final synthesis; no automatic campaign D. Verify registry/progress and source evidence; preserve all earlier campaign reports. No human action.
+
+## C08 complete — STOP
+Campaign C concluded. Read REPORT.md, EVIDENCE.tsv, FIXTURE-EVIDENCE.tsv, CLAIMS.tsv, and A/B reports before any owner-authorized new campaign. 28 audited Lean declarations, all scoped finite studies and symbolic audit complete, no efficient general kernel established. Five lifecycle milestones complete; registry concluded describes work, not solution. Final closure structural/site CI pending at commit creation; no automatic follow-on. No other problems activated or publication authorized.

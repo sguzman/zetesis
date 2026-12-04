@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: proving (Campaign C C08; Campaigns A and B concluded).
+- Status: concluded (Campaigns A, B and C complete; original question remains open).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: C08 final synthesis and conclusion; see campaign-c/HANDOFF.md.
+- Next action: none; await explicit owner authorization for any new campaign. See campaign-c/REPORT.md and HANDOFF.md.
 - Research budget: proposed bounded CPU-only defaults in campaign-c/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -76,3 +76,6 @@ C05 complete: carry recurrence, weighted telescope, terminal zero, bound and uni
 C06 complete: bounded synthetic arithmetic pilot correct on 78/78 cases; no demonstrated cost advantage relative to elementary trial division. C07 ready.
 
 C07 complete: exact arithmetic identities and conditional divisor-sum information audited; no efficient extraction established. C08 synthesis next.
+
+## Campaign C conclusion
+[Final synthesis](campaign-c/REPORT.md), [evidence index](campaign-c/EVIDENCE.tsv), [fixture evidence](campaign-c/FIXTURE-EVIDENCE.tsv). Eight packages complete, 28 audited Lean declarations, restricted observation and affine obstructions, exact carry algebra, bounded arithmetic pilot and symbolic oracle-cost audit. No efficient general kernel established, no universal impossibility. All five lifecycle milestones complete. Stop; no active research or automatic Campaign D.

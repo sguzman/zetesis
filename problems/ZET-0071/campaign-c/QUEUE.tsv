@@ -6,4 +6,4 @@ C04	complete	C03	Affine and sign-threshold expressivity certificates	Rational ob
 C05	complete	C02/C04	Carry-convolution theorem and restricted positive cases	Proofs, Lean checks or explicit unresolved statements
 C06	complete	C05	Soundness-gated arithmetic constraint pilot	Exact results and cost ledger or justified skip
 C07	complete	C06	Arithmetic-convolution and zeta oracle/cost audit	Identity derivations and noncircularity audit
-C08	ready	C07	Synthesis and conclusion	Final report, evidence ledger, reproducibility, stop
+C08	complete	C07	Synthesis and conclusion	Final report, evidence ledger, reproducibility, stop
