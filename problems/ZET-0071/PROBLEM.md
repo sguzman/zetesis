@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: formalizing (Campaign C; Campaigns A and B concluded).
+- Status: proving (Campaign C C02; Campaigns A and B concluded).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: C01 after explicit Medium continuation; see campaign-c/HANDOFF.md.
+- Next action: C02 finite-group obstruction and Lean verification; see campaign-c/HANDOFF.md.
 - Research budget: proposed bounded CPU-only defaults in campaign-c/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -62,3 +62,5 @@ See [final report](campaign-b/REPORT.md) and [claim ledger](campaign-b/CLAIMS.ts
 
 ## Campaign C — existence, expressivity and impossibility
 Owner explicitly authorized High mapping on 2026-12-04, then Medium iteration. Investigate rigorously what observation-only kernels cannot recover, which restricted kernels can exist, and carry-aware/arithmetic representations. See [campaign](campaign-c/CAMPAIGN.md), [model](campaign-c/MODEL.md), [queue](campaign-c/QUEUE.tsv), [claim ledger](campaign-c/CLAIMS.tsv), [handoff](campaign-c/HANDOFF.md). Agent-proposed bounds, no proof or computation yet. A/B remain closed; their negative evidence is not a universal impossibility result.
+
+C01 formalization complete; frozen specification and expected fixtures, no verified theorem yet.

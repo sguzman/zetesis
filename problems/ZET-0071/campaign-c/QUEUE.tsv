@@ -1,6 +1,6 @@
 id	state	depends_on	bounded_work	exit_evidence
-C01	ready	architecture	Freeze definitions, literature orientation, exact fixtures	MODEL freeze, source notes, test expectations and toolchain plan
-C02	queued	C01	Finite-group ambiguity and statistical independence	Proof derivations, checked Lean artifacts or bounded failure report
+C01	complete	architecture	Freeze definitions, literature orientation, exact fixtures	MODEL freeze, source notes, test expectations and toolchain plan
+C02	ready	C01	Finite-group ambiguity and statistical independence	Proof derivations, checked Lean artifacts or bounded failure report
 C03	queued	C02	Observation-fiber theory and exhaustive tiny semiprime masks	Collision witnesses, exact Bayes bounds, counts and tests
 C04	queued	C03	Affine and sign-threshold expressivity certificates	Rational obstruction/positive examples or bounded unsuccessful search
 C05	queued	C02/C04	Carry-convolution theorem and restricted positive cases	Proofs, Lean checks or explicit unresolved statements

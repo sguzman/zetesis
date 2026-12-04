@@ -233,3 +233,5 @@ All six packages complete, five milestones complete; [final report](problems/ZET
 
 ## 2026-12-04 — ZET-0071 Campaign C architecture
 Owner authorized High mapping for theorem-first existence/expressivity/impossibility research. Eight bounded packages under problems/ZET-0071/campaign-c/, covering group/local-fiber obstructions, finite prime-domain and affine certificates, carry-convolution algebra, soundness-gated tiny pilot, Dirichlet/zeta cost audit and conclusion. Proposed parameters, no proofs checked or experiments executed. A/B preserved. Registry 80 entries: 78 paused, one concluded, one formalizing. C01 ready upon explicit Medium continuation accepting defaults. No new campaign otherwise, no publication or other problem changes. CI pending for this architecture commit.
+
+2026-12-04 — ZET-0071 C01 complete; frozen mathematical specification, fifteen fixture expectations and bounded literature orientation. Lifecycle 2/5; C02 ready, proving. No checked proof or computational result. Other investigations unchanged.

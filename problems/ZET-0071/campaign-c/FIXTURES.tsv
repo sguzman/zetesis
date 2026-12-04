@@ -1,0 +1,16 @@
+id	package	input	expected	evidence
+F01	C02	units mod 8; product residue 3	pairs (1,3),(3,1),(5,7),(7,5)	manual expectation
+F02	C02	units mod 8; x=3; complement set {1,5}	first residues {3,7}	manual expectation
+F03	C02	units mod 8; x=3; known complement 5	first residue 7	manual expectation
+F04	C02	A uniform on {1,3,5,7}; B independent uniform	16 pairs; four per product; each A equally frequent per product	manual expectation
+F05	C03	p,q=(47,53),(43,59); observe N mod 4	2491 mod 4=3;2537 mod 4=1; no collision	manual expectation
+F06	C03	p,q=(47,53),(47,59); observe N mod 4	2491 mod 4=3;2773 mod 4=1; same target does not imply observation equality	manual expectation
+F07	C03	p,q=(43,59),(47,61); observe N mod 4	2537 mod 4=1;2867 mod 4=3; no collision	manual expectation
+F08	C03	p,q=(43,59),(53,61); observe N mod 4	2537 mod 4=1;3233 mod 4=1; distinct smaller factors conflict	manual expectation
+F09	C03	one fiber with signed targets +1,+1,-1,-1	majority accuracy 1/2; mean 0; signed MSE 1	manual expectation
+F10	C03	one fiber with signed targets +1,+1,+1,-1	majority accuracy 3/4; mean 1/2; signed MSE 3/4	manual expectation
+F11	C04	XOR points (0,0),(1,1) negative; (0,1),(1,0) positive	midpoint equality prohibits affine threshold	manual expectation
+F12	C05	base 10; 13*17	221; raw coefficients 21,10,1; carries 0,2,1,0,0; digits 1,2,2,0	manual expectation
+F13	C05	base 2; 3*3	9; raw coefficients 1,2,1,0; carries 0,0,1,1,0; digits 1,0,0,1	manual expectation
+F14	C05	base 10; 99*99	9801; raw coefficients 81,162,81,0; carries 0,8,17,9,0; bound 18	manual expectation
+F15	C07	N=35; sigma=48	S=12; discriminant 4; factors 5,7	manual expectation
