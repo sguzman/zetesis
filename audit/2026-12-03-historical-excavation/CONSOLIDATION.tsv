@@ -1,0 +1,49 @@
+finding	disposition	provisional_destination	basis
+H01	attach	0071	log-prime coordinates
+H02	attach	0071/0003	arithmetic convolution
+H03	attach	0071	factor-derived label; leakage caution
+H04	shortlist	C01	rational coefficient arithmetic
+H05	defer	0021	identity-matrix examples insufficient for distinct recurrence
+H06	attach	0070	original combinator definitions
+H07	crosswalk	MATH-RESEARCH-CROSSWALK.tsv	expanded topics
+H08	shortlist	C01/0002	coefficient arrays
+H09	attach	0002/0016/0027	expression graphs
+H10	attach	0002/0005	complex and matrix embeddings
+H11	shortlist	C01/0018	formal sine composition
+H12	attach	0071	modular probes
+H13	shortlist	C03	rational generating-function signatures
+H14	attach	0071	Dirichlet transforms
+H15	attach	0002/0005/0018	geometric iteration
+H16	baseline	0013	elementary exponential identity
+H17	shortlist	C02	multiplicative differentiation
+H18	attach	0071	prime-log inverse attempt
+H19	attach	0003/0071	convolution and distance
+H20	attach	0071	spectral feature analogy
+H21	attach	0013/0018	transform scratch
+H22	attach	0004	horizontal-coordinate curvature clarification
+H23	attach	0003/0018	tangent correlation
+H24	attach	0018	curvature equation subquestion
+H25	attach	0004/0018/C01	variational and series examples
+H26	attach	0002/0005	quadratic normal form
+H27	shortlist	C04	complex potential fields
+H28	shortlist	C02/0013	log derivative and harmonic identities
+H29	attach	0018/C04	complex branch structure
+H30	attach	0002/0005	iteration experiments
+H31	attach	0071	digit-window baselines
+H32	defer	-	historical hindsight oracle, no new formal question
+H33	attach	0030/0033/0053	typed wrappers
+H34	attach	0045	inflation and comparable value
+H35	attach	0002/0005/0018	complex iteration
+H36	attach	0018/0019	coordinate geometry
+H37	attach	C04/0071	domain coloring and features
+H38	attach	0004/0018	arc lengths
+H39	defer	0045	empirical aggregation, no validated result
+H40	attach	0002/0016/0020	symbolic iteration
+H41	attach	0016/0071	sequence grammar
+H42	attach	0016/0071	length-aware grammar
+H43	attach	0015/0071	arithmetic indicators
+H44	attach	0003/0002	Gaussian probes
+H45	attach	0020/0036	axiomatic reasoning
+H46	attach	0004	variational exercises
+H47	shortlist	C05	threshold impulse dynamics
+H48	attach	0017/0011/0003	mixture semantics
