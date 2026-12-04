@@ -141,10 +141,10 @@ articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iterat
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/articles.yaml	c9ea917e3372f73e9dcd6e846032499adb64d28f	2570	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/build/aggression-as-iteration-rate/aggression-as-iteration-rate.pdf	d95c46ff7e542510834766983088481fcb9b987b	66942	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/build/default/default.pdf	e78f466b530b99537fe314b3b33d92670cd658b7	66945	derived-or-binary	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/output/aggression-as-iteration-rate.md	d49eed6e8706f4d0afdc8ce29072077080f624f5	30382	queued	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/src/_postamble.tex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/output/aggression-as-iteration-rate.md	d49eed6e8706f4d0afdc8ce29072077080f624f5	30382	derived-or-binary	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/src/_postamble.tex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/src/_preamble.tex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	duplicate	data/done/aggression-as-iteration-rate/src/_postamble.tex
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/src/index.tex	6ba97ae349ad3f2036b307e8ee1b03a21d9d3f38	30879	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/aggression-as-iteration-rate/src/index.tex	6ba97ae349ad3f2036b307e8ee1b03a21d9d3f38	30879	screened-content	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/death-by-manager/Tectonic.toml	c5466576ea5ee06443ce0318b05b9f30095ef699	149	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/death-by-manager/articles.yaml	5eba44a6d4a182d308af0ea225800734a35587fd	2113	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/death-by-manager/build/death-by-manager/death-by-manager.pdf	7792147db091ecbdb0e69d28bc02173fa6ab53ad	67582	derived-or-binary	
@@ -155,10 +155,10 @@ articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/death-by-manager/src
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/Tectonic.toml	f6273780c1f0ccc62efacd2d254e3922ce8fc73c	132	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/articles.yaml	f522cfe95534d33f99b4d6bb74b5926e7a56f098	2091	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/build/default/default.pdf	35d47fc15b0c19f9481cd04e3a270efb4f409444	99600	derived-or-binary	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/output/iterated-function-algebra.md	6cbbd4c6d4839f36cd814b393337c0d2ab2b05b1	42511	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/output/iterated-function-algebra.md	6cbbd4c6d4839f36cd814b393337c0d2ab2b05b1	42511	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/src/_postamble.tex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	duplicate	data/done/aggression-as-iteration-rate/src/_postamble.tex
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/src/_preamble.tex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	duplicate	data/done/aggression-as-iteration-rate/src/_postamble.tex
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/src/index.tex	1de2a9ec8f4c146302c978d1be7bbc6cdeb81175	45283	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/iterated-function-algebra/src/index.tex	1de2a9ec8f4c146302c978d1be7bbc6cdeb81175	45283	screened-content	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/template.yaml	4473145be7bf696bf887f006688f19d232867c9c	862	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/articles.yaml	2fcb651d0b5caa7fc1eace2c24908ecf31ef74ec	2525	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.biblatex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	duplicate	data/done/aggression-as-iteration-rate/src/_postamble.tex
@@ -170,16 +170,16 @@ articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/out
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.gfm	2258a9ba6eacf917f19e9b80d1c8b98dd012c0a2	15203	duplicate	data/done/truth-as-process/output/truth-as-process.commonmark
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.html	feb9d8d59b21ad9daf75b1c62c35394bc7ee2433	15902	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.latex	7e40c6019a819ebb9ec912a609744cb401e999a9	16369	derived-or-binary	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.markdown	d74938a29a9bc4c9609d0ed06c360dcdc777fe2e	15197	queued	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.md	e4950b990fb401d9bb8d002e8e403df0ada274a7	16698	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.markdown	d74938a29a9bc4c9609d0ed06c360dcdc777fe2e	15197	derived-or-binary	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.md	e4950b990fb401d9bb8d002e8e403df0ada274a7	16698	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.mediawiki	31f56622a1126524dc203c8825aa964b4daebbc6	15225	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.odt	ed045792f3b7d9de0026f17316fae65d682b0a90	16208	derived-or-binary	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.org	4ac37c2fe89238ae09a0fc4735dea3b83cac86ea	16041	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.org	4ac37c2fe89238ae09a0fc4735dea3b83cac86ea	16041	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.pdf	871e8f002ead481d2f82f7b57cfdc8a5d71249e5	158153	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.plain	b316bf5268065299af1b522230b4061c118e917e	15173	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.rtf	a9a4d7a9515b7247ffb75208f17fbf327ca48169	17286	derived-or-binary	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.tex	d641024a8d14a16fc2731c6d0565afd2fe5ad78a	16324	queued	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/truth-as-process.org	33ef49b7320461e9e591d03f9c67b177d94344b4	15741	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/output/truth-as-process.tex	d641024a8d14a16fc2731c6d0565afd2fe5ad78a	16324	derived-or-binary	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/truth-as-process/truth-as-process.org	33ef49b7320461e9e591d03f9c67b177d94344b4	15741	screened-content	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/what-is-an-inclusive-institution/articles.yaml	4918ee9c4e6da712fe9bf50abaf2884de33774c1	2547	metadata	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.biblatex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	duplicate	data/done/aggression-as-iteration-rate/src/_postamble.tex
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/done/what-is-an-inclusive-institution/output/what-is-an-inclusive-institution.md.bibtex	e69de29bb2d1d6434b8b29ae775ad8c2e48c5391	0	duplicate	data/done/aggression-as-iteration-rate/src/_postamble.tex
@@ -208,7 +208,7 @@ articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/anti-society-and-i
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/evolution-and-you/dealing_with_ambiguity.tex	2c8987d621fd09063b948fda5a975424644577dc	8511	nonmath-or-low-priority	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/evolution-and-you/misery_of_students.tex	ed4e7a16e5c953246a92c92e2fc1b915a0753e31	2086	nonmath-or-low-priority	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/left-is-relative/truth-as-process.pdf	944cf27c209acfe4d92a3629621c0e22f0574923	158259	derived-or-binary	
-articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/left-is-relative/truth-as-process.tex	380bf54da48717f081961ae285735de5d0d7aa14	16345	queued	
+articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/left-is-relative/truth-as-process.tex	380bf54da48717f081961ae285735de5d0d7aa14	16345	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/material-theory/misery_of_students.pdf	53a6b3e115b683b10e7f94170a22b30e59d66d73	122472	derived-or-binary	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/material-theory/misery_of_students.tex	d91dbc32b7cfc221861acfc42533439a62dd0294	2116	nonmath-or-low-priority	
 articles	c264c26cdfbeb55fbaa230ab47a3875710cee183	data/drafts/misery-of-students/misery_of_students.pdf	0f4ef6941cb216758cd88f5a631faa29b6426cde	104150	derived-or-binary	
