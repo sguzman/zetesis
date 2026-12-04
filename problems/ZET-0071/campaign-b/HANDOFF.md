@@ -25,3 +25,6 @@ Verified owner run, 14 tests, 18 fits, fixed Gray 2D .01 vs binary nonlocal .01.
 
 ## B04 QA gate
 Prediction-only evaluator and hash-gated wrapper implemented; no fitting or results. From b01 run cargo test --locked && bash run-b04.sh. Return full summary and hashes; raw predictions remain local. Check 18 input/model hashes, 15360 predictions, both paired gates, shuffle behavior and coefficients. B04 remains ready until evidence accepted. B05 not started.
+
+## B04 closure
+Owner verified all tests and hashes, both primary gates failed. Read B04-VALIDATION.md and B04-PAIRED.tsv. B05 ready: new seed ...12 with all A and B primary products excluded, verify archived hashes, audit cross-realization overlaps; refit fixed B03 configs (no validation selection) and conditional shuffle, evaluate using existing evaluator. Preserve primary results. No third seed or tuning. B06 report then stop.
