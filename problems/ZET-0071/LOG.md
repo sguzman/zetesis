@@ -80,3 +80,5 @@ Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 /
 2026-12-04 — C04 Lean and Rust hosted CI passed: three checked affine theorems, 288 cells, 45974 comparisons, 101 collision +23 rectangle witnesses independently validated, 68 no rectangle, 96 constant. No full-width rectangle found; not separability proof. Compact results and hashes archived, artifact ZIP not independently rehashed. C04 complete; C05 ready.
 
 2026-12-04 — C05 carry-convolution candidate proofs and derivation authored, 8 general Lean statements and 3 fixtures, pinned hosted workflow updated. Product expansion and prefix congruence remain informal. No proof verification yet; C06 gate closed.
+
+2026-12-04 — C05 successful Lean run 47408325632, all 11 new declarations audited, no sorryAx, Lake build passed, zero repairs. Carry core checked, product/prefix bridge informal. C05 complete; previously scoped C06 gate satisfied, ready.

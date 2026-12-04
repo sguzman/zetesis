@@ -1,0 +1,8 @@
+# C05 verification — 2026-12-04
+Source 104997d88db601c0993fe7c2b1f1c29047f4d21a. Hosted [Lean run 47408325632](https://github.com/sguzman/zetesis/actions/runs/47408325632), job 145304755328, succeeded at all steps. Pinned toolchain/manifest cache guard succeeded. Direct Carry.lean check and Lake root-library build succeeded; Carry.lean was checked directly rather than a separate library build. All eleven new audited declarations:
+- carry_step, carry_digit_lt, carry_uniqueness: propext.
+- carry_telescope, canonical_telescope, carry_terminal_zero, carry_bound, zero_terminal_value: propext, Classical.choice, Quot.sound.
+- fixture12, fixture13, fixture14: propext.
+No sorryAx or unexpected axioms; zero repair batches. Prior proof modules were also directly checked by the successful workflow.
+The formal statements concern an arbitrary natural coefficient stream with the specified coefficient/value bounds, and canonical or proposed carry recurrences. The digit-product double-sum expansion, bound on convolution coefficients, uniqueness of base expansion, full equivalence and low-prefix congruence bridge are human-readable derivations in C05-DERIVATION.md, not independently Lean-checked. The three concrete coefficient examples passed; no general factor recovery performance established. The soundness gate for the previously approved tiny C06 educational pilot is satisfied by checked carry core plus elementary explicit prefix-congruence derivation. This does not authorize general factoring research or expanded domains. C06 remains limited to the frozen model and independent exact answer audit. No C06 implementation or execution yet.
+C05 complete.

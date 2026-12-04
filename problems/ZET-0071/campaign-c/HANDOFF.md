@@ -30,3 +30,6 @@ Lean run 47398814219 and Rust run 47398813860 passed; 3 checked affine declarati
 
 ## C05 implementation checkpoint
 Carry.lean and C05-DERIVATION.md authored: generic carry arithmetic, telescope, terminal zero, carry bound/uniqueness, zero-terminal implication, F12–F14. Dedicated check added to existing pinned Lean workflow. Formal convolution expansion, base expansion uniqueness, and prefix congruence are human-readable bridges only. Inspect actual CI output, repair within two-batch budget, record exact verified scope. C06 remains gated; no experiment begun.
+
+## C05 complete
+All 11 Carry.lean declarations checked in run 47408325632, job 145304755328, no sorryAx, no repairs. C05-VALIDATION.md records scope; convolution expansion and prefix-congruence bridge informal. Gate satisfied for only the preapproved bounded educational C06 pilot; retain exact baseline, width and budget controls, and independently validate all outputs. No C06 work begun. Hosted CI default.
