@@ -1,0 +1,13 @@
+id	kind	statement	state	evidence_target
+C-C001	definition	Observation-only decoder and explicit factor domain/target/cost	proposed	C01
+C-C002	proof-candidate	Every product fiber in finite group projects bijectively onto first coordinate	unverified	C02
+C-C003	proof-candidate	Independent uniform complement implies product independent of first coordinate and its targets	unverified	C02
+C-C004	proof-candidate	Exact target decoder exists iff target constant on observation fibers	unverified	C03
+C-C005	question	Restricted prime-domain masks yield exact conflicts or nontrivial statistical information	untested	C03
+C-C006	proof-candidate	Opposite-label midpoint equality obstructs affine sign threshold	unverified	C04
+C-C007	question	Full encoded-bit affine architecture has finite-domain nonseparability witnesses	untested	C04
+C-C008	proof-candidate	Digit convolution with bounded carries equivalent to product equality	unverified	C05
+C-C009	proof-candidate	Restricted known complement residue set yields exact compatible first-coordinate set	unverified	C02/C05
+C-C010	question	Carry/prefix constraint pilot soundly reduces candidate pairs and has measurable cost	untested	C06
+C-C011	informal-argument	Exact divisor-sum oracle for distinct semiprime yields quadratic recovery; efficiency not implied	unverified	C07
+C-C012	open-question	Efficient general factoring kernel exists under growing input widths	open-out-of-scope	C08
