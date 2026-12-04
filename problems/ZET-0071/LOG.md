@@ -61,3 +61,5 @@
 2026-12-04 — Owner approved Campaign C on High after discussion of limits of naive factoring kernels, carry-aware arithmetic, zeta/Dirichlet structure and theorem-first alternatives. Architecture, model hierarchy, eight-package queue, candidate claim ledger, initial literature leads and Medium handoff saved. Defaults chosen by agent; no proof, implementation, experiment or new result. A/B unchanged; lifecycle reset to intake for C. Medium explicit continuation accepts proposed bounds and starts C01. No other work activated.
 
 2026-12-04 — Medium continuation accepted Campaign C bounds. C01 frozen observation specification, exact fixture expectations, budget preflight and initial literature orientation. No execution or checked proof. C02 ready.
+
+2026-12-04 — C02 candidate group-fiber bijection, unique complement, compatibility, known complement, collision and no-decoder statements plus four residue fixtures authored in Lean; independent uniform-complement probability derivation documented separately. Pinned ZET-0014 toolchain and dependencies reused, new hosted workflow. No actual proof check yet; C02 remains ready.

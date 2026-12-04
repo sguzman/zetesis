@@ -3,3 +3,6 @@ High architecture authorized by owner and completed; no proofs checked, no code 
 
 ## C01 complete
 Read frozen MODEL.md and FIXTURES.tsv. C02 ready: prove finite-group fiber bijection and counting/independence; inspect ZET-0014 Lean pin and CI before creating isolated proof project. No empirical work or checked proof yet. Exact fixture expectations must be exercised, not assumed verified. C02 may separate checked combinatorial statements from informal probability derivation. Two substantive repair batches maximum. No owner action until actual QA needed.
+
+## C02 proof candidate checkpoint
+Read C02-DERIVATION.md and lean/FactoringKernels.lean. Seven general algebra declarations and four finite residue fixture theorems authored; probability argument informal. Existing ZET-0014 verified pins reused, dedicated workflow dispatched by commit. Next inspect exact CI run and axiom logs, repair if needed (maximum two batches), then close C02. No checked claims yet, no human local execution needed if CI succeeds.
