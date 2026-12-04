@@ -4,8 +4,8 @@ C-C002	proof-candidate	Every product fiber in finite group projects bijectively 
 C-C003	proof-candidate	Independent uniform complement implies product independent of first coordinate and its targets	informal-derivation	C02-DERIVATION.md; F04 checked
 C-C004	proof-candidate	Exact target decoder exists iff target constant on observation fibers	lean-checked	C03-LEAN-VALIDATION.md
 C-C005	question	Restricted prime-domain masks yield exact conflicts or nontrivial statistical information	finite-exhaustive-evidence	C03-VALIDATION.md; C03-RESULTS.tsv
-C-C006	proof-candidate	Opposite-label midpoint equality obstructs affine sign threshold	unverified	C04
-C-C007	question	Full encoded-bit affine architecture has finite-domain nonseparability witnesses	untested	C04
+C-C006	proof-candidate	Opposite-label midpoint equality obstructs affine sign threshold	lean-checked	C04-VALIDATION.md
+C-C007	question	Full encoded-bit affine architecture has finite-domain nonseparability witnesses	no-four-point-witness-in-bounded-full-width-search	C04-VALIDATION.md; local 23 certificates
 C-C008	proof-candidate	Digit convolution with bounded carries equivalent to product equality	unverified	C05
 C-C009	proof-candidate	Restricted known complement residue set yields exact compatible first-coordinate set	lean-checked-compatibility-cardinality-informal	C02-VALIDATION.md; C02-DERIVATION.md
 C-C010	question	Carry/prefix constraint pilot soundly reduces candidate pairs and has measurable cost	untested	C06

@@ -24,3 +24,6 @@ Hosted Rust run 47393207831 passed, 5 tests, 1880 products, 153120 observations,
 
 ## C04 implementation checkpoint
 C04-PROTOCOL.md, lean/Affine.lean and c04 Rust exact certificate search implemented. Dedicated hosted Lean and Rust workflows triggered by source commit; inspect both runs and their logs before accepting results. No owner execution. C04 remains ready; no C05 until disposition. Full-width and local masks at b=6 only; no rectangle does not establish separability.
+
+## C04 complete
+Lean run 47398814219 and Rust run 47398813860 passed; 3 checked affine declarations, 124 validated finite certificates including 23 local rectangles without direct collision, no full-width rectangle found. C04-VALIDATION.md, compact results, hashes and artifact metadata archived. C05 ready: prove exact carry-convolution identities, bounded carry and converse per frozen MODEL; no new search expansion. C06 gated by C05 soundness. Hosted verification default.

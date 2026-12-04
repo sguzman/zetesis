@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: proving (Campaign C C04; Campaigns A and B concluded).
+- Status: proving (Campaign C C05; Campaigns A and B concluded).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: C04 affine expressivity and exact counterexamples; see campaign-c/HANDOFF.md.
+- Next action: C05 carry-convolution algebra; see campaign-c/HANDOFF.md.
 - Research budget: proposed bounded CPU-only defaults in campaign-c/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -68,3 +68,5 @@ C01 formalization complete; frozen specification and expected fixtures, no verif
 C02 verified seven general algebra declarations and four residue fixtures in Lean; unrestricted group-domain decoder impossibility checked. Restricted prime-domain limits still open.
 
 C03 complete: observation-fiber equivalence checked in Lean; finite mask study and witness audit completed on hosted CI. At 20-bit product width every tested local mask conflicts for exact smaller factor and each interior bit; best finite-domain exact-p bound below 20%. No universal or asymptotic claim.
+
+C04 complete: generic affine midpoint obstruction checked in Lean; 23 local rectangle certificates and 101 collisions validated in bounded 12-bit study. No full-width four-point certificate found, no separability conclusion.

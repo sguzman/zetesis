@@ -1,0 +1,5 @@
+encoding	observation	cells	constant	collision	rectangle	no_rectangle
+binary	full	6	2	0	0	4
+binary	local	138	46	55	11	26
+gray	full	6	2	0	0	4
+gray	local	138	46	46	12	34
