@@ -63,3 +63,6 @@
 2026-12-04 — Medium continuation accepted Campaign C bounds. C01 frozen observation specification, exact fixture expectations, budget preflight and initial literature orientation. No execution or checked proof. C02 ready.
 
 2026-12-04 — C02 candidate group-fiber bijection, unique complement, compatibility, known complement, collision and no-decoder statements plus four residue fixtures authored in Lean; independent uniform-complement probability derivation documented separately. Pinned ZET-0014 toolchain and dependencies reused, new hosted workflow. No actual proof check yet; C02 remains ready.
+
+## C02 repair 1 — 2026-12-04
+Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 / Lake 5.0.0, all 6641 cache files downloaded and manifest guard passed. Direct proof check exited 1 at fiberEquiv line 18: dependent rewrite of x changes ProductFiber x type. fiberEquiv and fiber_card reported sorryAx; unique_complement, compatible_iff, known_complement, product_collision, no_exact_decoder reported only propext; all four finite fixtures reported no axioms. Lake build not reached. Repair replaces dependent rewrite with explicit congrArg of left multiplication and cancellation calculation, preserving theorem statements. First of two repair batches. New CI pending, C02 not closed. Structural and website CI 47390475255 and 47390475453 passed.

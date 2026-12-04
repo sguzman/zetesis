@@ -15,8 +15,10 @@ def fiberEquiv (x : G) : G ≃ ProductFiber x where
     apply Prod.ext
     · rfl
     · change ab.val.1⁻¹ * x = ab.val.2
-      rw [← ab.property]
-      simp [← mul_assoc]
+      calc
+        ab.val.1⁻¹ * x = ab.val.1⁻¹ * (ab.val.1 * ab.val.2) :=
+          congrArg (fun y : G => ab.val.1⁻¹ * y) ab.property.symm
+        _ = ab.val.2 := by simp [← mul_assoc]
 
 theorem fiber_card [Fintype G] (x : G) [Fintype (ProductFiber x)] :
     Fintype.card (ProductFiber x) = Fintype.card G :=

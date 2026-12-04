@@ -6,3 +6,6 @@ Read frozen MODEL.md and FIXTURES.tsv. C02 ready: prove finite-group fiber bijec
 
 ## C02 proof candidate checkpoint
 Read C02-DERIVATION.md and lean/FactoringKernels.lean. Seven general algebra declarations and four finite residue fixture theorems authored; probability argument informal. Existing ZET-0014 verified pins reused, dedicated workflow dispatched by commit. Next inspect exact CI run and axiom logs, repair if needed (maximum two batches), then close C02. No checked claims yet, no human local execution needed if CI succeeds.
+
+## C02 repair 1 — 2026-12-04
+Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 / Lake 5.0.0, all 6641 cache files downloaded and manifest guard passed. Direct proof check exited 1 at fiberEquiv line 18: dependent rewrite of x changes ProductFiber x type. fiberEquiv and fiber_card reported sorryAx; unique_complement, compatible_iff, known_complement, product_collision, no_exact_decoder reported only propext; all four finite fixtures reported no axioms. Lake build not reached. Repair replaces dependent rewrite with explicit congrArg of left multiplication and cancellation calculation, preserving theorem statements. First of two repair batches. New CI pending, C02 not closed. Structural and website CI 47390475255 and 47390475453 passed.
