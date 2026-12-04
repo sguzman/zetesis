@@ -1,0 +1,67 @@
+name: ZET-0071 C06 bounded arithmetic pilot
+on:
+  push:
+    paths:
+      - 'problems/ZET-0071/campaign-c/c06/**'
+      - '.github/workflows/zet0071-c06.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  c06:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: problems/ZET-0071/campaign-c/c06
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.85.1 --profile minimal
+      - name: Execute bounded toy study
+        run: |
+          export RUSTUP_TOOLCHAIN=1.85.1 CARGO_BUILD_JOBS=2
+          bash run.sh
+      - name: Independently audit answers and counters
+        run: |
+          python3 - <<'PY'
+          import csv
+          from collections import defaultdict
+          def read(p):
+              with open(p) as f: return [{k:int(v) for k,v in r.items()} for r in csv.DictReader(f,delimiter='\t')]
+          rows=read('generated/costs.tsv');stages=read('generated/stages.tsv')
+          def prime(n): return n>1 and all(n%d for d in range(2,int(n**.5)+1))
+          by=defaultdict(list)
+          for s in stages: by[s['b'],s['n']].append(s)
+          assert len(rows)==78 and len(by)==78
+          for b in (6,8,10):
+              ps=[p for p in range(1<<(b-1),1<<b) if prime(p)]
+              expected=[(p,q,p*q) for i,p in enumerate(ps) for q in ps[i+1:] if (p*q).bit_length()==2*b][:32]
+              rr=[r for r in rows if r['b']==b]
+              assert [(r['p'],r['q'],r['n']) for r in rr]==expected
+              for r in rr:
+                  n=r['n']; ss=by[b,n]
+                  assert [s['k'] for s in ss]==list(range(1,b+1))
+                  for i,s in enumerate(ss):
+                      k=s['k']; assert s['unrestricted_fiber']==1<<(k-1)
+                      assert s['congruent']==s['unrestricted_fiber']
+                      assert s['retained']==s['congruent']-s['range_reject']
+                      if k<b: assert s['range_reject']==0
+                      if i: assert s['parents']==ss[i-1]['retained'] and s['branches']==4*s['parents']==s['mods']
+                  assert r['branches']==sum(s['branches'] for s in ss)==r['mod_checks']
+                  assert r['range_reject']==sum(s['range_reject'] for s in ss)
+                  assert r['peak_states']==max(s['retained'] for s in ss)
+                  assert r['order_reject']+r['exact_checks']==ss[-1]['retained']
+                  assert r['baseline_mods']==sum(1 for a in range((1<<(b-1))+1,1<<b,2) if a*a<n)
+                  assert r['baseline_exact']==1 and r['prime_tests']==r['baseline_prime']==2
+              print('AUDIT',b,len(rr),*[sum(r[k] for r in rr) for k in ('branches','mod_checks','range_reject','order_reject','exact_checks','baseline_mods','baseline_exact','prime_tests','prime_divs','pilot_ns','baseline_ns')])
+          assert sum(r['branches'] for r in rows)<=5000000
+          print('AUDIT completed',len(rows),len(stages))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zet0071-c06-evidence
+          path: |
+            problems/ZET-0071/campaign-c/c06/generated/*.tsv
+            problems/ZET-0071/campaign-c/c06/c06-summary.tsv
+          if-no-files-found: error
+          retention-days: 90

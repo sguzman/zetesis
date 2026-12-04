@@ -33,3 +33,6 @@ Carry.lean and C05-DERIVATION.md authored: generic carry arithmetic, telescope, 
 
 ## C05 complete
 All 11 Carry.lean declarations checked in run 47408325632, job 145304755328, no sorryAx, no repairs. C05-VALIDATION.md records scope; convolution expansion and prefix-congruence bridge informal. Gate satisfied for only the preapproved bounded educational C06 pilot; retain exact baseline, width and budget controls, and independently validate all outputs. No C06 work begun. Hosted CI default.
+
+## C06 implementation checkpoint
+Bounded toy study c06 source, C06-PROTOCOL.md and dedicated hosted workflow authored. No results yet. Inspect exact run logs, test/audit outcome and artifact metadata before closing; record cost comparison and limitations, then C07. No expansion or local QA.

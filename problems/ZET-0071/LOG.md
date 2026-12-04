@@ -82,3 +82,5 @@ Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 /
 2026-12-04 — C05 carry-convolution candidate proofs and derivation authored, 8 general Lean statements and 3 fixtures, pinned hosted workflow updated. Product expansion and prefix congruence remain informal. No proof verification yet; C06 gate closed.
 
 2026-12-04 — C05 successful Lean run 47408325632, all 11 new declarations audited, no sorryAx, Lake build passed, zero repairs. Carry core checked, product/prefix bridge informal. C05 complete; previously scoped C06 gate satisfied, ready.
+
+2026-12-04 — C06 fixed 78-input toy arithmetic compatibility study implemented with baseline and separate cost/stage ledger, hosted CI and independent audit. No execution verified yet; C06 remains ready.

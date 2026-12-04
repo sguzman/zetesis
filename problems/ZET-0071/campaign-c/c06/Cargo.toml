@@ -1,0 +1,6 @@
+[package]
+name = "zet0071-c06"
+version = "0.1.0"
+edition = "2021"
+[dependencies]
+zet0071-c03 = { path = "../c03" }
