@@ -77,3 +77,7 @@ All 28 provisional exclusions selectively reviewed; ten retained as mixed-screen
 ## E04 batch 1
 
 Seven queued math-portfolio notes screened and reconciled; no queued portfolio sources remain. FINDINGS-12.md records semantic crosswalk and unverified index-only leads. The expanded portfolio math note has 110 headings, compared with the existing 110-entry ledger without asserting exact bijection. E04 remains ready: 19 articles entries and math-research crosswalk pending. No new problems or experiments; structural tests not run.
+
+## E04 batch 2
+
+Eleven articles inventory entries resolved: three manuscript originals, seven alternate/derived manuscript versions, and one empty postamble. H47 in FINDINGS-13.md recovers the normalized impulse model and identifies a possible distinct hybrid-dynamics question for E05 comparison, without registering or activating it. Eight queued articles entries remain; math-research semantic crosswalk pending. No experiments, novelty claim or local structural tests.
