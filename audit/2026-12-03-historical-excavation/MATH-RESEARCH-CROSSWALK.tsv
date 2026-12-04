@@ -86,7 +86,7 @@ source_line	disposition	provisional_crosswalk	original_text
 90	prior-ledger	M085/candidate/ZET-0010	Treating all topological spaces as compact. Non-connected segments are considered addendum aggregate spaces nominally considered together
 91	prior-ledger	M086/candidate/ZET-0010	Mapping neighborhoods onto a chart then onto a topological space then tracking neighborhoods across homeomorphism
 92	prior-ledger	M087/candidate/ZET-0019	Neighborhoods preserved in turbulent flows
-93	prior-ledger-paraphrase-review	compare original M001–M110	Measuring turbulence using measure of eucleadean operations
+93	prior-ledger	M088/candidate/ZET-0019	Measuring turbulence using measure of eucleadean operations
 94	prior-ledger	M089/candidate/ZET-0007	Nesting euclidean plane and operations into domain specific spaces
 95	prior-ledger	M090/candidate/ZET-0011	Linear homotopy as a semigroup of bounded linear operators
 96	prior-ledger	M091/existing/ZET-0001	An infinite set contains itself in the same way a recursive function contains itself
