@@ -1,0 +1,24 @@
+name: ZET-0071 D05 finite geometry
+on:
+  push:
+    paths:
+      - 'problems/ZET-0071/campaign-d/d05/**'
+      - '.github/workflows/zet0071-d05.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.85.1 --profile minimal
+      - run: rustup run 1.85.1 bash problems/ZET-0071/campaign-d/d05/run.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: d05-geometry
+          path: |
+            problems/ZET-0071/campaign-d/d05/generated/*.tsv
+            problems/ZET-0071/campaign-d/d05/d05-summary.tsv
+          if-no-files-found: error

@@ -24,3 +24,6 @@ Initial hosted run 47433392693 failed only quadraticLift_injective, nine other n
 
 ## D04 complete
 Run 47440220347 job 145415708699 succeeded after one repair. Ten new declarations and all eighteen previous rechecked; no sorryAx. D04-VALIDATION.md contains exact audit. General Boolean basis and matrix bridges remain informal. D05 ready: fixed six feature matrices on the existing 14 C03 b=6 product values, rank over F101/F103, independent modular minor verification, explicit combined operation cap 1M, no target labels or fitting. Use Rust std-only and hosted CI, archive results and checksums; preserve frozen model. No new data or factoring search. D06 final synthesis afterward.
+
+## D05 implementation checkpoint
+Fixed rank-only Rust executable and independent Bareiss certificate check, four tests, separate pinned hosted workflow. D05-METHOD.md describes operation accounting. Inspect actual CI, results, certificates, hashes and resource metadata; D05 still ready until evidence disposition. No labels or new population, no inverse search. D06 gated.
