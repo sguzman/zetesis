@@ -8,6 +8,6 @@ C-C006	proof-candidate	Opposite-label midpoint equality obstructs affine sign th
 C-C007	question	Full encoded-bit affine architecture has finite-domain nonseparability witnesses	no-four-point-witness-in-bounded-full-width-search	C04-VALIDATION.md; local 23 certificates
 C-C008	proof-candidate	Digit convolution with bounded carries equivalent to product equality	lean-checked-carry-core-informal-product-bridge	C05-VALIDATION.md; C05-DERIVATION.md
 C-C009	proof-candidate	Restricted known complement residue set yields exact compatible first-coordinate set	lean-checked-compatibility-cardinality-informal	C02-VALIDATION.md; C02-DERIVATION.md
-C-C010	question	Carry/prefix constraint pilot soundly reduces candidate pairs and has measurable cost	untested	C06
+C-C010	question	Carry/prefix constraint pilot soundly reduces candidate pairs and has measurable cost	finite-sound-no-demonstrated-cost-advantage	C06-VALIDATION.md; C06-RESULTS.tsv
 C-C011	informal-argument	Exact divisor-sum oracle for distinct semiprime yields quadratic recovery; efficiency not implied	unverified	C07
 C-C012	open-question	Efficient general factoring kernel exists under growing input widths	open-out-of-scope	C08

@@ -1,0 +1,4 @@
+b	inputs	branches	mod_checks	range_reject	order_reject	exact_checks	baseline_mods	baseline_exact	prime_tests	prime_divs	pilot_ns	baseline_ns
+6	14	1736	1736	312	71	65	135	14	28	157	19776	1460
+8	32	16256	16256	2970	572	554	960	32	64	788	108759	4618
+10	32	65408	65408	12060	2169	2155	3545	32	64	1654	281365	9374

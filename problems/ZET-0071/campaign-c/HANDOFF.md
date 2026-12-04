@@ -36,3 +36,6 @@ All 11 Carry.lean declarations checked in run 47408325632, job 145304755328, no 
 
 ## C06 implementation checkpoint
 Bounded toy study c06 source, C06-PROTOCOL.md and dedicated hosted workflow authored. No results yet. Inspect exact run logs, test/audit outcome and artifact metadata before closing; record cost comparison and limitations, then C07. No expansion or local QA.
+
+## C06 complete
+Hosted run 47411929150 succeeded, 78/78 exact answers, 83400 transitions, two tests, independent audit of selection/counters and 660 stage rows passed. Compact audit results and raw file hashes archived; artifact metadata checked, ZIP not independently rehashed. No demonstrated cost advantage over trial division. C07 ready: symbolic Dirichlet convolution/zeta/divisor-sum identity and oracle-cost audit per MODEL, no numerical search or new experiments. Then C08 synthesis and stop.

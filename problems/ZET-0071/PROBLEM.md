@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: proving (Campaign C C06; Campaigns A and B concluded).
+- Status: proving (Campaign C C07; Campaigns A and B concluded).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: C06 bounded educational arithmetic pilot; see campaign-c/HANDOFF.md.
+- Next action: C07 symbolic arithmetic convolution and oracle-cost audit; see campaign-c/HANDOFF.md.
 - Research budget: proposed bounded CPU-only defaults in campaign-c/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -72,3 +72,5 @@ C03 complete: observation-fiber equivalence checked in Lean; finite mask study a
 C04 complete: generic affine midpoint obstruction checked in Lean; 23 local rectangle certificates and 101 collisions validated in bounded 12-bit study. No full-width four-point certificate found, no separability conclusion.
 
 C05 complete: carry recurrence, weighted telescope, terminal zero, bound and uniqueness checked in Lean; product and prefix bridges documented as informal. C06 bounded gate satisfied.
+
+C06 complete: bounded synthetic arithmetic pilot correct on 78/78 cases; no demonstrated cost advantage relative to elementary trial division. C07 ready.
