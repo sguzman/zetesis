@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: formalizing (Campaign D architecture authorized; Campaigns A/B/C complete).
+- Status: proving (Campaign D D02; Campaigns A/B/C complete).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: D01 after Medium continuation; see campaign-d/HANDOFF.md.
+- Next action: D02 information and precision; see campaign-d/HANDOFF.md.
 - Research budget: proposed bounded CPU-only defaults in campaign-d/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -82,3 +82,5 @@ C07 complete: exact arithmetic identities and conditional divisor-sum informatio
 
 ## Campaign D — representation-first embeddings
 Owner approved the proposed six-package direction in High on 2026-12-04. See [campaign](campaign-d/CAMPAIGN.md), [model](campaign-d/MODEL.md), [queue](campaign-d/QUEUE.tsv), [claim ledger](campaign-d/CLAIMS.tsv), [handoff](campaign-d/HANDOFF.md). Architecture and bounded source orientation only; no new proof or experiment yet. A/B/C preserved. D01 ready on Medium continuation accepting agent-proposed scope. Original question remains open.
+
+D01 complete: six-family taxonomy, frozen model, thirteen manual fixture expectations and deterministic rank-study conventions. No new checked theorem or executed experiment yet.

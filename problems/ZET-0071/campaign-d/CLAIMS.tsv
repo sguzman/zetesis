@@ -1,5 +1,5 @@
 id	kind	statement	state	evidence_target
-D-C001	definition	N-only representation with explicit coordinate cost and forward law	proposed	MODEL.md; D01
+D-C001	definition	N-only representation with explicit coordinate cost and forward law	defined	MODEL.md; D01-VALIDATION.md
 D-C002	proof-candidate	Finite coordinate alphabet capacity bounds injectivity	unverified	D02
 D-C003	proof-candidate	Deterministic lift cannot distinguish equal observations	unverified	D02
 D-C004	informal-argument	Adjacent log spacing lies between 1/(n+1) and 1/n for n>=1	unverified	D02

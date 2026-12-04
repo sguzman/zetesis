@@ -1,0 +1,7 @@
+id	representation	domain	forward_law	injectivity	encoding_cost_or_dependency	admissibility
+R1	binary or Gray digits	positive n<2^w	normalized positional multiplication	injective fixed width	w bits; shifts/XOR; reshape permutation	N-only
+R2	fixed residues	positive integers	coordinatewise addition and multiplication modulo each m	injective on consecutive interval length <=M if pairwise coprime	one remainder per modulus; fixed-width sum ceil(log2 m)	N-only
+R3	log or phase	positive integers	log additive; phase multiplicative	log injective in exact reals; phase not assumed injective on integer domain	precision and evaluation cost require explicit model	N-only symbolic
+R4	full prime valuations	positive integers	coordinatewise addition	injective finite support by unique factorization	constructing full support and exponents entails factor information	reference only
+R5	squarefree polynomial lift	fixed Boolean observation	feature products; not asserted multiplication homomorphism	injective on observed vector if linear coordinates retained	degree 2: w(w-1)/2 pair products; 1+w+w(w-1)/2 features	N-only
+R6	known-operand outer product	pairs of positional vectors	bilinear outer product then antidiagonal sums and carries	not claimed injective on operand pairs	mn coordinate products for materialized tensor; depends on given operands	forward reference only; not N-only inverse
