@@ -89,3 +89,7 @@ All eight remaining articles entries resolved. H48 and source dispositions in FI
 ## E05 candidate comparison
 
 CONSOLIDATION.tsv verified at 48 findings. CANDIDATE-COMPARISON.md records expanded-list decisions and two additional provisional candidates C06–C07; total shortlist seven. Remaining E05 work: finalize and register justified distinct parked entries, preserve provenance, and verify registry consistency. No campaigns activated or structural tests run.
+
+## E05 registration — complete
+
+Seven historical candidates registered as ZET-0072–0078, intake only, paused. See REGISTRATION.tsv. No active investigations or website publication. Registry now 78 entries; E06 ready for final audit and ZET-0071 handoff. Structural CI pending verification.

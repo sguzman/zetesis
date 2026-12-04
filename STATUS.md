@@ -197,3 +197,7 @@ Owner requested non-Collatz audit of historical repositories before kernel resea
 2026-12-03 — Historical excavation E02 batch 6: fourteen further sources screened, historical sliding-window digit and text statistics recovered. H31–H35 in audit/2026-12-03-historical-excavation/FINDINGS-07.md. E02 complete, E03 ready; no kernel experiments or new IDs.
 
 2026-12-03 — Historical excavation E03 batch 1: all seven remaining queued MathematicaMathFun sources retrieved and selected input cells screened. H36–H39 in audit/2026-12-03-historical-excavation/FINDINGS-08.md. E03 still ready for ambiguous exclusion review; no kernel experiments or new IDs.
+
+## 2026-12-03 — Historical excavation E05 complete
+
+E03/E04 source screening and crosswalk complete: 259 inventory entries classified, 194 expanded research-list entries indexed, 48 findings consolidated. E05 registers ZET-0072–0078 as seven distinct parked historical candidates; 78 registry entries (77 paused, one concluded), no research activated. See audit/2026-12-03-historical-excavation/REGISTRATION.tsv and candidate ledger. E06 ready for final audit and ZET-0071 provenance handoff. No website changes, experimental execution or mathematical verification; structural CI pending verification.
