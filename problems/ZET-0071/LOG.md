@@ -86,3 +86,5 @@ Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 /
 2026-12-04 — C06 fixed 78-input toy arithmetic compatibility study implemented with baseline and separate cost/stage ledger, hosted CI and independent audit. No execution verified yet; C06 remains ready.
 
 2026-12-04 — C06 hosted run 47411929150 passed: 78/78 exact matches, 83400 transitions, 660 stage rows independently audited, two tests. Cost comparison unfavorable to arithmetic pilot. Compact results and hashes archived; no independent ZIP rehash. C06 complete; C07 ready.
+
+2026-12-04 — C07 symbolic Dirichlet convolution, Mangoldt/zeta and divisor-sum oracle audit completed; Tao and NIST sources inspected, F15 hand-checked. No efficient extraction demonstrated; no Lean or numerical experiments. C08 ready.

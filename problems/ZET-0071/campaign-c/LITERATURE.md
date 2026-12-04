@@ -6,3 +6,6 @@ Architecture-only orientation. Search phrases: "integer factoring multiplication
 
 ## C01 verification
 Reopened arXiv:2406.20071 abstract and Tao's 2014 notes introductory sections on 2026-12-04. Ajani/Bright explicitly address partial-factor-bit problems, not the general N-only kernel claim; retain as scope contrast only. Tao defines arithmetic functions, multiplicativity for coprime arguments, divisor functions and Dirichlet series; relevant to C07, not an algorithmic guarantee. No full-text SAT review, no novelty conclusion; the six-source allowance is a ceiling, not obligation. No additional sources needed for this initial freeze of elementary group and observation definitions. C07 will verify exact identities when used.
+
+## C07 source verification
+Actually inspected Tao notes equations (20), (29), (30) and convolution discussion, and NIST DLMF sections 27.4 and 25.2 on 2026-12-04. C07-ORACLE-AUDIT.md records hypotheses and independent symbolic derivations. No numerical search or novelty claim.

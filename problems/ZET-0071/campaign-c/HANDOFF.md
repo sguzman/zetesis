@@ -39,3 +39,6 @@ Bounded toy study c06 source, C06-PROTOCOL.md and dedicated hosted workflow auth
 
 ## C06 complete
 Hosted run 47411929150 succeeded, 78/78 exact answers, 83400 transitions, two tests, independent audit of selection/counters and 660 stage rows passed. Compact audit results and raw file hashes archived; artifact metadata checked, ZIP not independently rehashed. No demonstrated cost advantage over trial division. C07 ready: symbolic Dirichlet convolution/zeta/divisor-sum identity and oracle-cost audit per MODEL, no numerical search or new experiments. Then C08 synthesis and stop.
+
+## C07 complete
+Symbolic oracle-cost audit archived, sources inspected, F15 hand-checked. No Lean or numerical work for C07, as scoped. C08 ready: final synthesis/evidence ledger, scope/limits, reproducibility, stop. Prefer High for final synthesis; no automatic campaign D. Verify registry/progress and source evidence; preserve all earlier campaign reports. No human action.
