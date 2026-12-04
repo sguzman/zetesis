@@ -45,3 +45,5 @@
 2026-12-04 — B02 owner run a72cd0c passed 12 tests, six hashes and 17280 fits. Archived summary, hashes and limitations; true held losses worse than intercept all layouts. B03 ready; shared centered ridge model and exact serialization implemented, uncompiled. No B03 fit or selection yet.
 
 2026-12-04 — B03 validation-only trainer, conditional shuffle, strict tie order, leakage guard, exact model freeze and bounded wrapper implemented. 18 scheduled fits, no test reads. Source uncompiled; owner QA required. B03 remains ready.
+
+2026-12-04 — B03 owner run 3bc50fb verified 14 tests, four data hashes, 18 fits and ten frozen models. Gray 2D .01 selected, validation relative gain .0362% vs binary nonlocal .01; no independent evidence. Archived results and hashes. B04 ready, no holdout opened.

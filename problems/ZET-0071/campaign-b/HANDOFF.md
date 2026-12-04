@@ -19,3 +19,6 @@ B02 verified 12 tests, 17280 fits, six hashes. Read B02-VALIDATION.md and B02-RE
 
 ## B03 QA gate
 Validation-only trainer and freeze wrapper implemented. From b01 run cargo test --locked && bash run-b03.sh. Return full output and hashes. Verify 18 fits, freeze metadata, selected kernel/control and checksums before B04. No holdout reads or execution by agent. Fit/inference timings each include their preprocessing; separate component timing omitted. B03 remains ready until evidence accepted.
+
+## B03 closure
+Verified owner run, 14 tests, 18 fits, fixed Gray 2D .01 vs binary nonlocal .01. Read B03-VALIDATION.md, B03-RESULTS.tsv and B03-HASHES.sha256. B04 ready: implement prediction-only evaluator, paired p/q cluster bootstrap, per-bit and active-interior metrics, coefficient reports and checksum-gated wrapper. Do not fit or select on heldout. Verify exact model/selection hashes and all B01 hashes. Separate matched 24/28 and unseen32. No new data or replication until B04 accepted.
