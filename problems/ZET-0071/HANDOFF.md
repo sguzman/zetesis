@@ -39,3 +39,6 @@ Run cargo test --locked then bash evaluate-primary.sh from a01. Checksums gate a
 
 ## A04 closure / A05 handoff
 A04 complete; read A04-VALIDATION.md, A04-RESULTS.tsv, A04-CLUSTERS.tsv. Both prediction gates failed. Next A05 only: bounded exact-search comparison and independent seed replication with frozen B0 .01/B1+ALL .1/B2 .1 configurations, no selection or retuning. Preserve negative results. Full primary report remains on owner machine; hash in A04-VALIDATION.md. No additional campaign authorized.
+
+## A05 implementation checkpoint
+Owner inverse-kernel proposal in INVERSE-KERNEL-DISCOVERY.md, parked until Campaign A closes and new scope authorized. A05-PROTOCOL.md, a01/src/bin/replicate_frozen.rs implement fixed refits; compile unverified. Next add exact cost runner and batch wrapper with checksums, cross-realization overlap audit, timing and single replication holdout; local QA afterward. No new model selection.

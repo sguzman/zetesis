@@ -1,0 +1,16 @@
+# Future investigation — inverse kernel discovery
+Owner proposal, 2026-12-03 local, preserved verbatim:
+
+> i want to be able to find a kernel right? well what if we start with a sizeable integer and have its factors pre computed. then we fine a kernel that maximiez signal from convolution. and also you can try in different dimensions if you want, 1d, 2d, 3d, etc. whatever. and even pre process the integer to produce something more palatable if it helps. just offering other sites for inquiry
+
+## Interpretation and candidate design (agent proposal, not authorized execution)
+Unlike Campaign A fixed digit filters, optimize a kernel against known ground truth on a synthetic N=pq. Separate single-instance inverse discovery (existence/expressivity only) from shared supervised discovery and transfer (factor-disjoint unseen N). A factor-conditioned fitted kernel may simply encode p or q; a large response alone is not evidence of a useful signal. The inference pipeline may receive only N and frozen parameters, not its factors. For any per-N adaptive kernel, count the entire kernel-generation cost and exclude factor oracles. Use synthetic inputs only; specific size and compute budgets need approval in the next campaign.
+
+Proposed hierarchy:
+1. Construct controlled positive examples with known factors and controls with unrelated/mismatched targets. Define a factor-related target (e.g. factor size class or coarse factor-derived descriptor), normalize outputs and kernel norms, fix width/parameter budget and quantify fitting vs null. Single-instance fit is an expressivity diagnostic, not a factoring result.
+2. Compare reversible 1D, 2D, 3D layouts under matched parameter, receptive-field and compute budgets. Reshaping changes inductive bias, not information content. Include fixed, shuffled and random-filter controls, and keep preprocessing available from N only. 
+3. Optimize a shared kernel across a labeled synthetic training set, with explicit regularization and factor-disjoint validation and fresh test. Compare to a capacity-matched nonconvolutional baseline and frozen fixed kernels. Record validation selection before fresh heldout. Do not use Campaign A holdout for tuning.
+4. Consider mathematically motivated N-only encodings (carry-aware features, multiresolution, arithmetic representations) separately from pure reshaping; do not derive input from the known factors. Report preprocessing costs, and distinguish representational changes from learned filter gains.
+5. A factor-conditioned single-instance kernel is not deployable on unknown factors. A reusable kernel must generalize to fresh products and demonstrate useful predictive or search-cost performance under its own preregistered gate. Report negative outcomes as well.
+
+This links B (preprocessing), C (dimensional representations) and D (learned/adaptive kernels). Proposed priority is an inverse-discovery feasibility pilot followed by transfer, not a full factorial sweep. Agent-selected ordering and controls are suggestions. Owner offered directions; finish A05/A06 unchanged before seeking explicit authorization and resource bounds for a follow-on campaign. No new computation or campaign activation here.
