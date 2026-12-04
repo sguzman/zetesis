@@ -33,3 +33,6 @@ Run cargo test --locked; then cargo run --release --locked --bin validate_kernel
 
 ## A03 closure / A04 handoff
 A03 complete. Read A03-VALIDATION.md, A03-RESULTS.tsv, A03-FROZEN.sha256. Fixed primary B0 .01, B1+ALL .1, B2 .1 and shuffled control; verify exact frozen hashes and dataset hashes from A01 before any evaluation. Implement prediction-only runner, no Model::fit calls, matched 1024 and unseen 512 separately; paired p-cluster bootstrap 2000 and q sensitivity, confusion/Brier/calibration, descriptive secondary metrics, inspect leakage and collision evidence within predeclared scope. Preserve single-run results; no post-holdout retuning. Frozen models only on owner's machine. Replication deferred A05.
+
+## A04 QA gate
+Run cargo test --locked then bash evaluate-primary.sh from a01. Checksums gate all inputs. Return report and hash; no rerun after successful report creation. Archive evidence and gate status before A05. No feature/model changes or replication in A04.
