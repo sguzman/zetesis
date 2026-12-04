@@ -23,3 +23,5 @@
 2026-12-03 — A03 closed with owner successful run on e93bda0: 11 tests, 21 candidate fits, baseline consistency and freeze. Selected B1+ALL lambda .1, validation loss 1.393364494; worse than B0 by .007232757 nats. Shuffle degraded; no suspicious improvement. Archived A03-RESULTS.tsv, A03-VALIDATION.md and A03-FROZEN.sha256. A04 ready; no test outcomes or replication. No lifecycle verification credit yet.
 
 2026-12-03 — A04 prediction-only holdout runner and checksum-gated wrapper implemented, paired cluster intervals, confusion/calibration and collision diagnostic. No fitting or selection; no holdout accessed by agent. Pending owner compilation and single-run evaluation. A04 remains ready.
+
+2026-12-03 — A04 owner run on 67e1c61 succeeded: 12 tests, 11 hashes, 1536 held-out predictions, factor disjointness. Primary delta negative for matched and unseen, p/q intervals negative; both gates failed. B2 exploratory only. Archived summary and report digest, full report local. A05 ready; no retuning or expansion.

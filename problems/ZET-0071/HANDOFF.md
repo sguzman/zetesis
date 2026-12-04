@@ -36,3 +36,6 @@ A03 complete. Read A03-VALIDATION.md, A03-RESULTS.tsv, A03-FROZEN.sha256. Fixed 
 
 ## A04 QA gate
 Run cargo test --locked then bash evaluate-primary.sh from a01. Checksums gate all inputs. Return report and hash; no rerun after successful report creation. Archive evidence and gate status before A05. No feature/model changes or replication in A04.
+
+## A04 closure / A05 handoff
+A04 complete; read A04-VALIDATION.md, A04-RESULTS.tsv, A04-CLUSTERS.tsv. Both prediction gates failed. Next A05 only: bounded exact-search comparison and independent seed replication with frozen B0 .01/B1+ALL .1/B2 .1 configurations, no selection or retuning. Preserve negative results. Full primary report remains on owner machine; hash in A04-VALIDATION.md. No additional campaign authorized.
