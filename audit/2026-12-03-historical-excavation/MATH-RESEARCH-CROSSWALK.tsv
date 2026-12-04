@@ -1,0 +1,195 @@
+source_line	disposition	provisional_crosswalk	original_text
+5	prior-ledger	M001/candidate/ZET-0003	Convolution with $e^{-x^2}$ as a _cursor_
+6	prior-ledger	M002/candidate/ZET-0003	Convolution $\int{e^{-x^2}f(x)(g(x-t))}dt$ as incremental application of function `f(x)` onto `g(x)` substrate
+7	prior-ledger	M003/candidate/ZET-0008	Cartesian plane as a binary switch board on some field
+8	prior-ledger	M004/defer/-	Unit Circle Projection
+9	prior-ledger	M005/software/-	Developing programming primitives from real analysis operands
+10	exclude-collatz	-	Solving collatz conjecture using operator theory
+11	prior-ledger	M007/existing/ZET-0001	Having a function reference itself
+12	prior-ledger	M008/candidate/ZET-0005	Develop an operator that can `iterate` a number an indefinite number of times
+13	exclude-collatz	-	Integral transform for length of orbits of collatz conjecture
+14	exclude-collatz	-	Modified collatz conjecture that adds `collatz(1) = 0` and `collatz(0) = 0`
+15	prior-ledger	M011/candidate/ZET-0003	Deconstructing a function by dot product of its derivative to other function
+16	prior-ledger	M012/candidate/ZET-0003	Scanning line across a function with dot product
+17	prior-ledger	M013/candidate/ZET-0004	Multiplying by x as inbuing of curvature
+18	prior-ledger	M014/candidate/ZET-0004	All single-term polynomials have complete curvature of 2
+19	prior-ledger	M015/candidate/ZET-0004	Curvature as a measure of information
+20	prior-ledger	M016/candidate/ZET-0004	Curvature as a program to steer function
+21	prior-ledger	M017/candidate/ZET-0010	A torus that culminates at a pinched point at one side
+22	prior-ledger	M018/philosophy/-	Algebra as a crude mechanic process
+24	prior-ledger	M019/existing/ZET-0002	Algebraic expressions as a sequence of associative function compositions
+25	prior-ledger	M020/candidate/ZET-0003	Integral transforms extract and count properties of functions
+26	prior-ledger	M021/candidate/ZET-0005	Fractional application of a function
+27	prior-ledger	M022/candidate/ZET-0010	Treating [0,1] as a torus
+28	prior-ledger	M023/candidate/ZET-0013	Sinify a function
+29	prior-ledger	M024/candidate/ZET-0009	Curve-filling (space filling) curve
+30	prior-ledger	M025/candidate/ZET-0020	An equation as a manipulatible algebraic object
+31	prior-ledger	M026/candidate/ZET-0016	Compressed executable that is semantically equivalent to uncompressed
+32	prior-ledger	M027/candidate/ZET-0016	An expression as a program
+33	prior-ledger	M028/candidate/ZET-0016	Normalizing a program to a mathematical expression
+34	prior-ledger	M029/candidate/ZET-0016	All math fields should have some way of uniquely mappings their idiosyncratic algebraic objects back to integers
+35	prior-ledger	M030/candidate/ZET-0004	Curves are an infinite series of linear terms
+36	prior-ledger	M031/candidate/ZET-0004	The more curvy, the more linear terms is needed to duplicated it
+37	prior-ledger	M032/learning/-	`e` is the function number(?)
+38	prior-ledger	M033/learning/-	`e` is a self-referencial number(?)
+39	prior-ledger	M034/candidate/ZET-0016	Inside a sum is a more expressive language
+40	prior-ledger	M035/candidate/ZET-0009	Function that spits out number of rounds needed for a space curve to hit a random (a,b) in R^2
+41	prior-ledger	M036/candidate/ZET-0016	Nested operations maximize the expressiveness of the syntax
+42	prior-ledger	M037/defer/-	Generalized unit measure - allows you to measure anything measurable relatively
+43	prior-ledger	M038/candidate/ZET-0007	Rigorous formalism for how mapping Reals (and reals subsets) to Reals functions - for example that just take a line and stretch it
+44	prior-ledger	M039/candidate/ZET-0018	f[x]+f'[x] I
+45	prior-ledger	M040/candidate/ZET-0018	f[x]+ ArcCurvature[{x,f[x]},x] I
+46	prior-ledger	M041/candidate/ZET-0020	x ^2 == c; algebraic diff between sqrt and div by x
+47	prior-ledger	M042/known/-	integration as picking random algortihm to add up area
+48	prior-ledger	M043/known/-	all integrations can be set from a to b to 0 to 1
+49	prior-ledger	M044/known/-	there is a direct line ( no need for euler-lagrange optimization) in a set if the geometry of the boundary is a convex hull on the interior set
+50	prior-ledger	M045/candidate/ZET-0010	does homeomorphism always imply homeomorphism between boundaries?
+51	prior-ledger	M046/learning/-	does euler-lagrange equation map to an easier problem and then solve it?
+52	prior-ledger	M047/learning/-	what is the manual analogue of calculus of variation?
+53	prior-ledger	M048/defer/-	Discrete/Continuous invariant calculus
+54	prior-ledger	M049/candidate/ZET-0012	Using the laplacian operator to incrementally/analytically convert any function to another in a continuous manner
+55	prior-ledger	M050/candidate/ZET-0018	using complex numbers to model curvature
+56	prior-ledger	M051/candidate/ZET-0008	Representing $R^2$ as a matrix centered around the origin with infinite rows and columns
+57	prior-ledger	M052/candidate/ZET-0008	Representing a curve on $R^2$ using a field of boolean values
+58	prior-ledger	M053/candidate/ZET-0008	Representing a curve as a $R^2$ matrix of 1s and 0s where the 1s are the position of points of the curve
+59	prior-ledger	M054/candidate/ZET-0008	Multiplying two $R^2$ matrix curves to find intersection points
+60	prior-ledger	M055/candidate/ZET-0008	Extending the dimensions of a row as a operation by adding or substracting new rows or columns with 0s
+61	prior-ledger	M056/candidate/ZET-0013	For every class of functions (harmonics, elliptic, polynomials), there is a function involving the exponent of e that can emulate it to some degree
+62	prior-ledger	M057/candidate/ZET-0014	Nested riemann sum: While taking a riemann sum, use another riemann to calculate the error of the raw sum
+63	prior-ledger	M058/candidate/ZET-0015	Using the Dirac Delta function as a zero-detector. Feed it a formula that = 0. Integrate it dirac delta function; then what results is a step function that takes a step function that takes a step at every 0
+64	prior-ledger	M059/candidate/ZET-0007	Creating a relativized version of $R^2$ where the identity curve , $f(x)=x$, is equivalent to another function like $x^2$ or $sin(x)$
+65	prior-ledger	M060/candidate/ZET-0007	Understanding the derivative of a function in reference to another function
+66	prior-ledger	M061/existing/ZET-0001	Function semantics that comphrensively handles recursive call bombs
+67	prior-ledger	M062/software/-	Extracting range from integral and creating a dedicated "iterator" object (similar to programming)
+68	prior-ledger	M063/known/-	Exp[x]== x^(x/Log[x])
+69	prior-ledger	M064/empirical/-	Measure using number of open problems as relative health of mathematic formalisms
+70	prior-ledger	M065/candidate/ZET-0005	Analytic formalisms for function application to incrementally apply and compose functions
+71	prior-ledger	M066/existing/ZET-0001	Tool must contain a commensurate amount of infinity as the problem
+72	prior-ledger	M067/philosophy/-	Duality between structure and dynamics. Structure can be interpreted as dynamics if you re-interpret one of the dimensions of structure as a time
+73	prior-ledger	M068/candidate/ZET-0018	Destructuring a real curve into holomorphic function. Re[f(x)] is scaling and Im[f(x)] is rotation
+74	prior-ledger	M069/candidate/ZET-0005	Creating a general functional iterator that takes a function and composes itself once. This general functional iterator can be easily composed
+75	prior-ledger	M070/empirical/-	Symbol fatigue and math anxiety
+76	prior-ledger	M071/candidate/ZET-0005	Holomorphic functional calculus for iterated real functions of one variable
+77	prior-ledger	M072/software/-	Formally overloading functions to accept points, lines, surfaces, etc.
+78	prior-ledger	M073/candidate/ZET-0007	Destructuring function application into eucleaean operations
+79	prior-ledger	M074/candidate/ZET-0003	General Integral transform for destructuring constructed algebraic objects
+80	prior-ledger	M075/candidate/ZET-0007	Localizing euclidean operations
+81	prior-ledger	M076/candidate/ZET-0005	Computing analytical and continuous version of function application
+82	prior-ledger	M077/defer/-	Using infinitary methods to surmount cryptographic techniques
+83	prior-ledger	M078/candidate/ZET-0007	Creating an alternative to cartesian coordinate system using dot product and function/vector. Its similar to polar but has two 0s and a 1 and -1
+84	exclude-collatz	-	Outline of a proof for collatz that mentions random iteration across evens eventually resolves to 1
+85	prior-ledger	M080/candidate/ZET-0016	Normal form of an expression as the "compressed" symbolic version of un-normalizable variants
+86	prior-ledger	M081/candidate/ZET-0011	When does linear homotopy allow homeomorphism?
+87	prior-ledger	M082/candidate/ZET-0005	Linear homotopy as a fractional function application
+88	prior-ledger	M083/candidate/ZET-0010	Using ambience space to exogenously study the connectedness and holes of a topological space
+89	prior-ledger	M084/learning/-	Distinguishing between homology and connectedness
+90	prior-ledger	M085/candidate/ZET-0010	Treating all topological spaces as compact. Non-connected segments are considered addendum aggregate spaces nominally considered together
+91	prior-ledger	M086/candidate/ZET-0010	Mapping neighborhoods onto a chart then onto a topological space then tracking neighborhoods across homeomorphism
+92	prior-ledger	M087/candidate/ZET-0019	Neighborhoods preserved in turbulent flows
+93	prior-ledger-paraphrase-review	compare original M001–M110	Measuring turbulence using measure of eucleadean operations
+94	prior-ledger	M089/candidate/ZET-0007	Nesting euclidean plane and operations into domain specific spaces
+95	prior-ledger	M090/candidate/ZET-0011	Linear homotopy as a semigroup of bounded linear operators
+96	prior-ledger	M091/existing/ZET-0001	An infinite set contains itself in the same way a recursive function contains itself
+97	prior-ledger	M092/existing/ZET-0001	Process oriented function semantics to represent recursive functions
+98	prior-ledger	M093/existing/ZET-0001	Process theory and the intractability of its formalisms introduce
+99	prior-ledger	M094/existing/ZET-0001	Dichotomy between intractable but computable formalisms vs non-computable but tractable formalisms
+100	prior-ledger	M095/candidate/ZET-0007	All curves correspond to a straight line in respective space
+101	prior-ledger	M096/defer/-	Using operator theory to study dynamics of genome state and genetic mutation
+102	prior-ledger	M097/defer/-	Using operator theory to study any arbitrary state space and dynamics thereof
+103	prior-ledger	M098/candidate/ZET-0008	Representing a matrix as a infinite matrix with 0s being filled in around the matrix
+104	prior-ledger	M099/candidate/ZET-0008	Zero-matrix (all slots are 0) algebraic closure
+105	prior-ledger	M100/candidate/ZET-0008	Computing intersections by: create a $R^2$ matrix for points for each curve (1 for point, 0 elsewhere), multiply both matrices, somehow zoom in on non-zero points
+106	prior-ledger	M101/candidate/ZET-0017	Addition as disjoint, additive semantics
+107	prior-ledger	M102/software/-	UI 2D user artifacts as wishlist for mathematical tools
+108	prior-ledger	M103/software/-	Scrolling on a subset of R^2
+109	prior-ledger	M104/software/-	Scroll.fx function that can scroll a subset of R^2 like a scrollbar can
+110	existing	ZET-0008	Grid theory (infinite matrix that represents $R^2$ as a boolean field)
+111	exclude-collatz	-	Outline for a solution for collatz involving zeta function. Mapping topology of map of all positive integers to complex plane
+112	exclude-collatz	-	Outline for a solution for collatz involving operators. Double integral of all positive real numbers. Inner integral is an iteration of the collatz map an infinite number of times and yields fix point if completes
+113	existing	ZET-0002	Hyperoperation isomorphisms
+114	existing	ZET-0002	Exp as hyperoperation upgrade
+115	existing	ZET-0002	Log as hyperaoption downgrade
+116	defer	ZET-0028	Evolutionary Mutation Operator (using quantum operators)
+117	related	ZET-0024/0026	Digital Logic vs Analog Logic
+118	related	ZET-0022	Additive Infinity vs Multiplicative Infinity
+119	related	ZET-0017	Addition as isomophic to comma operator
+120	candidate	infinite database query semantics	Infinite cardinality databases and their queries
+121	defer	neural optimization unspecified	AI producing rational, optimized cowpaths for oft treaded neural computations
+122	candidate	ambient complement homology; ZET-0010	Computing homology by computing the homology of the compliment of the topological space in the embedded ambience space
+123	related	ZET-0007/0010	Every curve is a straight line in the right compact manifold
+124	defer	operator identity/inverse metaphor	Isomorphism between 1 in multiplicative operator context and x (variable) in functions
+125	defer	operator identity/inverse metaphor	To get the inverse of an argument, you must step through infinity
+126	existing	ZET-0007	Dot product as a coordinate grid: 1 is aligned with initial vector; 1 is anti parallel; two 0s orthogonal to initial vector
+127	defer	empirical anthropology	Anthropology of mathematicians
+128	candidate	infinitary proof semantics	Infinity-conjoined proofs
+129	candidate	infinitary proof semantics	Proofs with infinite steps
+130	related	ZET-0001/0063	Definitions of function to maximize discretion of mathematician vs definition of function to maximize computability
+131	defer	anti-coercion undefined	The anti-coercive semantic properties of addition
+132	related	ZET-0010	Since topological spaces are rotational and scaling invariant, scaling or rotating the continuous map between topological spaces should preserve topology
+133	known	finite composition continuity	Nth iterate of continuous map is also continuous
+134	defer	spectral intuition; unspecified operator	Eigenvalue as point of maximim symmetry
+135	defer	spectral intuition; unspecified operator	$exp$ function as operator constructor
+136	defer	spectral intuition; unspecified operator	Spectrum of an operator as eigenvalues
+137	existing	ZET-0001	Process oriented semantics for halting problem-like algebra. Completed process semantics for regular algebra
+138	existing	ZET-0070	Alternative S and K combinator functions. $K' x y = y$ and $S' x  y z = (x y) (x z)$: $I = S' K' K'$, $K = S' (S' K') K'$ and $S = S' (S' (S' K' K') (S' K' K'))$
+139	existing	ZET-0070	The dual of a combinator
+140	candidate	general syntactic duality; ZET-0070 narrower	Commutativity implies symmetry
+141	candidate	general syntactic duality; ZET-0070 narrower	The symmetry implies dual
+142	candidate	general syntactic duality; ZET-0070 narrower	Theorems and their dual theorems
+143	existing	ZET-0070	K' = S I I K
+144	candidate	general duality laws; undefined dual	The dual of a symmetrical thing is itself (because of the symmetry)
+145	candidate	general duality laws; undefined dual	Self-dual -> symmetric
+146	candidate	general duality laws; undefined dual	x + dual(x) = the whole
+147	existing	ZET-0002	Exp upgrades hyperoperations: $Exp[Additive Identity] = Multiplicative Identity$
+148	existing	ZET-0002	Log downgrades hyperoperations: $Log[Multiplicative Identity] = Additive Identity$
+149	exclude-collatz	-	Reduction of collatz problem to if $f(n)=3n+1$ ever equals a power of 2
+150	candidate	ranked modular algebra; ZET-0002/0023	Hyper Abstract Algebra: An algebra with a homeomorphic structure to abstract algebras BUT chain length are a product of iteration
+151	candidate	ranked modular algebra; ZET-0002/0023	Hyper Abstract algebra allows for hyper modulo n operation that follows log curve for modulos behavior
+152	candidate	ranked modular algebra; ZET-0002/0023	Hyper Abstract Algebra is to hyper modulos as abstract algebra is to modulos
+153	defer	philosophical framing	Mathematical Existentialism: Mathematicians as machines that convert mathematics to mathematics + existentialism
+154	candidate	syntactic duality; ZET-0027/0070	1+1=2 -> Equal[Plus[1,1],2]. Dual[Equal[Plus[1,1],2]] = Dual[Equal][Dual[Plus][Dual[1],Dual[1],Dual[2]]] = False
+155	candidate	syntactic duality; ZET-0027/0070	Cons[1, Cons[2...]. Dual[Cons][Dual[1],Dual[Cons][Dual[2]...]
+156	candidate	syntactic duality; ZET-0027/0070	Nested expression as a list
+157	candidate	syntactic duality; ZET-0027/0070	Dual[Dual] = Identity
+158	known	Euler product logarithm with convergence caveat	$Log[Π(1-1/p^s)^(-1)]= -Sum[ (Log[1-1/p^s)]$
+159	related	ZET-0010	Points and lines inversed when rotated 90
+160	related	ZET-0010	Theorems in 2D are minutiae in 3D
+161	related	ZET-0010	Taking into account the ambient space in your theorem generalizes the theorem
+162	related	ZET-0010	Ambient space as the context space for the theorem
+163	candidate	syntactic/projective/categorical duality; distinct interpretations	Dual(1 + 1 ==2)==(0!=Dual(2))==False
+164	candidate	syntactic/projective/categorical duality; distinct interpretations	Projective geometry as a rough Category theory approximiation. Lines as bilateral morphisms and poinst as objects
+165	candidate	syntactic/projective/categorical duality; distinct interpretations	Duality of Category theory objects
+166	related	ZET-0003/0007	Dot product as a derivative. Solve for a the point that makes a dot product with the line at a point 0; perpendicular point
+167	candidate	arithmetic duality unspecified	What is the dual of a number?
+168	related	ZET-0024/0026	a ~Union~ b = max(a,b)
+169	defer	ecological state model unspecified	ambient embedding space of a predator in his wnvieonmwnt generates the prey model
+170	related	ZET-0017	addition as ambiguity operator appending objects
+171	known-or-defer	exponential identities / tensor terminology	Exponentiation maps -infinity to the x-axis and captures the essences of growth behavior in a compressed space
+172	known-or-defer	exponential identities / tensor terminology	n dimensional matrices
+173	known-or-defer	exponential identities / tensor terminology	n dimensional matrices as isomorphic to tensors
+174	known-or-defer	exponential identities / tensor terminology	$Exp[Sum[(1/n^s)]] = Π[Exp[1/n^s]]$
+175	related	ZET-0046/0028	Genome as a vector space of genes (scalar used to index alleles)
+176	related	ZET-0046/0028	Binary vector space (where scalar is either 0 or 1)
+177	candidate	index-induced metric needs definition	index-based metric space
+178	related	ZET-0016/0027	representing algebraic structure with a single number treated as an index
+179	related	ZET-0055	category theory as the natural calculus of syntax-free syntactic analysis
+180	related	ZET-0056	Analytic chemistry: a marriage of chemical dynamics to the real continuum
+181	candidate	ranked modular/operation algebra; ZET-0002	Hyperoperation arithmatic
+182	candidate	ranked modular/operation algebra; ZET-0002	Exp[H]@Exp[H]@Reflect@Log[H]@[H[2][a,H[3][b,c] == Exp[H]@Exp[H]@Reflect@H[1][a,H[2][b,c]] == Exp[H]@Exp[H]@H[-1][a, H[-2][b,c]] == H[1][a,H[0][b,c]]
+183	related	ZET-0046/0028	Combinatorial genetics
+184	related	ZET-0046/0028	Combinatorial genetic generational projection
+185	related	ZET-0033/0063	Writing in a strongly normalizing language with an unstable formalism
+186	candidate	temporal algebra; ZET-0001/0063	Temporal algebra
+187	candidate	temporal algebra; ZET-0001/0063	Algebra of unbounded temporality
+188	candidate	temporal algebra; ZET-0001/0063	Procedural algebra: identity as unbounded temporal constituent
+189	defer	physical interpretation unspecified	Material reality as a 4D manifold that binds all materia etcera
+190	known	doubling count strategy	Counting a stack of papers by using principle of equinumery by starting with one paper: Get as many papers into hand as you currently have keeps doubling
+191	candidate	learned mathematical representations; ZET-0047/0027	Using neural networks to deconstruct known math objects
+192	candidate	learned mathematical representations; ZET-0047/0027	Defining extrastructural properties (topology, geometry, etc.) on top of encoder data
+193	related	ZET-0008/0027	Propisitional encoding of structure using 1/0 as presence/absence
+194	defer	technology maturity empirical	Technoloy (including math) maturity theory: from end-consumer ergonomics to construction ergonomics
+195	candidate	fixed-point segmented iteration; ZET-0005	Real function iteration as fix-point segmented regions of diffeomorphisms
+196	candidate	multiplicative function semantics; ZET-0002	multiplicative function semantics with y = 1 as the base (instead of x-axis)
+197	defer	norm intuition unspecified	Norm as top-meta attribute
+198	defer	emotion calculus unspecified	Emo theory: formalism, algebra and calculus for emotions
+199	defer	emotion calculus unspecified	Differential emo theory: infinitisimal emo theory
