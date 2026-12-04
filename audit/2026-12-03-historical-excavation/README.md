@@ -85,3 +85,7 @@ Eleven articles inventory entries resolved: three manuscript originals, seven al
 ## E04 batch 3 — complete
 
 All eight remaining articles entries resolved. H48 and source dispositions in FINDINGS-14.md; MATH-RESEARCH-CROSSWALK.tsv indexes all 194 bullet entries with source lines and provisional semantic dispositions. All 259 source inventory entries classified, zero queued. E04 complete; E05 ready for exact problem-definition comparisons and shortlist consolidation. No new registrations or experiments; structural tests not run.
+
+## E05 candidate comparison
+
+CONSOLIDATION.tsv verified at 48 findings. CANDIDATE-COMPARISON.md records expanded-list decisions and two additional provisional candidates C06–C07; total shortlist seven. Remaining E05 work: finalize and register justified distinct parked entries, preserve provenance, and verify registry consistency. No campaigns activated or structural tests run.
