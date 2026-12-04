@@ -16,3 +16,6 @@ Runner and fixtures implemented. From b01 run cargo test --locked && bash run-b0
 
 ## B02 closure / B03 checkpoint
 B02 verified 12 tests, 17280 fits, six hashes. Read B02-VALIDATION.md and B02-RESULTS.tsv. B03 shared model source implemented (train-only per-size/anchor centering, pooled fallback, exact serialization). Not compiled. Next validation-only 12 kernels + four nonlocal fits + prior + conditional shuffle, freeze selected and per-layout models, record timings and hashes, then batch QA. No holdout reads or B02-driven selection.
+
+## B03 QA gate
+Validation-only trainer and freeze wrapper implemented. From b01 run cargo test --locked && bash run-b03.sh. Return full output and hashes. Verify 18 fits, freeze metadata, selected kernel/control and checksums before B04. No holdout reads or execution by agent. Fit/inference timings each include their preprocessing; separate component timing omitted. B03 remains ready until evidence accepted.
