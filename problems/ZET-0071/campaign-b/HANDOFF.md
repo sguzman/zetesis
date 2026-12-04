@@ -10,3 +10,6 @@ Run cargo test --locked && bash generate-primary.sh from b01. Source, solver, ma
 
 ## B01 closure
 Read B01-VALIDATION.md and B01-PRIMARY.sha256. B02 ready: training-only diagnostic, 64 cases x 9 true/decoy targets x 6 E/G layouts x 5 fits. Implement full and held-position MSE and intercept controls, coefficient artifacts, paired differences and alignment summaries, then batch owner run. Verify hashes before use, no validation/test fitting. No literature novelty claim.
+
+## B02 QA gate
+Runner and fixtures implemented. From b01 run cargo test --locked && bash run-b02.sh. Return summary and final hashes; coefficients remain local. Source uncompiled by agent; verify numerical and runtime outcomes before B03. No model selection or test access by inverse executable.

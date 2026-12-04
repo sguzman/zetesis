@@ -39,3 +39,5 @@
 2026-12-04 — B01 ridge solver/fixtures, matched-decoy selector, data reader and overlap audit implemented; batch QA ready. No fresh data or inverse results yet. Related-work orientation limited to standard methods; no novelty claim.
 
 2026-12-04 — B01 owner run at d14b2c7 passed nine tests, 19 prior hashes, fresh dataset generation and overlap/decoy audit. Archived six hashes and overlap matrix. Formalization complete, B02 ready. No inverse fits or holdout metrics.
+
+2026-12-04 — B02 training-only inverse diagnostic implemented (six layouts, 64 cases, true+eight decoys, full and four held-position fits), coefficient artifact, paired summaries, alignment and numerical fixtures. Hash-gated bounded wrapper ready. No execution or results yet; B02 ready pending local QA.
