@@ -8,3 +8,5 @@ cd -- "$(dirname -- "$0")"
 )
 cargo run --release --locked --bin generate -- primary generated/primary ../../a01/generated/primary ../../a01/generated/replication
 sha256sum generated/primary/*.tsv
+
+cargo run --release --locked --bin audit -- generated/primary ../../a01/generated/primary ../../a01/generated/replication

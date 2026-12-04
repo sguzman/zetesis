@@ -35,3 +35,5 @@
 2026-12-03 — Owner switched High and continued to prepare Campaign B inverse discovery. B architecture/model/queue/claims/handoff under campaign-b/. Signed smaller-factor bit target; single-product ridge fitting with matched decoys, held-position control, shared 1D/2D/3D eight-tap kernels, raw/Gray encodings, equal-capacity nonlocal control, two fresh synthetic realizations and fixed transfer gate. Proposed agent defaults, no computation, proof, or new data. A remains closed. Root progress reflects new campaign. Next Medium continuation accepts proposed bounds and starts B01.
 
 2026-12-03 — Medium continuation accepted Campaign B bounds. B01 fresh-data generator and exact exclusion wrapper plus fixed encodings/geometries and fixtures implemented in campaign-b/b01. No compilation, data generation or fitting yet. B01 remains ready; next solver/null/overlap fixtures and bounded literature orientation.
+
+2026-12-04 — B01 ridge solver/fixtures, matched-decoy selector, data reader and overlap audit implemented; batch QA ready. No fresh data or inverse results yet. Related-work orientation limited to standard methods; no novelty claim.

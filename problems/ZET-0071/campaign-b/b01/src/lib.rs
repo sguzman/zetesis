@@ -43,3 +43,6 @@ pub fn design(n:u32,e:Encoding,g:Geometry)->[[f64;8];16]{
         assert_eq!(&encode(5,Encoding::Gray)[..4],&[1.,1.,1.,-1.]);
     }
 }
+
+pub mod ridge;
+pub mod data;

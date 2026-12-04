@@ -4,3 +4,6 @@ Next B01 only: implement fresh-data generator reuse and exact exclusion checks w
 
 ## B01 checkpoint
 Medium accepted. Generator and encoding source under b01/, B01-CHECKPOINT.md. Next implement solver, deterministic matched decoy selection and overlap audit, then batch local QA. No new data generated; no B02 fits. Do not modify A artifacts.
+
+## B01 QA gate
+Run cargo test --locked && bash generate-primary.sh from b01. Source, solver, matching and overlap checks implemented. Return transcript, hashes and audit. No B02 fits until B01 verification. Literature orientation limited; no novelty claim.
