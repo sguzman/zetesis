@@ -21,3 +21,6 @@ Baseline features and conventional search in a01/src/baseline.rs. Read A02-BASEL
 ## A02 QA gate
 
 Classifier and validation runner implemented. Owner should pull, run cargo test --locked and cargo run --release --locked --bin validate_baselines -- generated/primary from a01. Existing primary data remains untouched. Archive output and verify before A03. No replication or holdout access.
+
+## A02 closure
+A02 complete, owner local verification in A02-VALIDATION.md and A02-RESULTS.tsv. A03 next: implement fixed K1/K2/K3 and combined candidates using existing classifier and same three lambdas; validation-only selection, shuffle control, model freeze before A04. Do not alter gates or inspect holdout. B0 lambda 0.01 is selected arithmetic baseline. No replication until A05.
