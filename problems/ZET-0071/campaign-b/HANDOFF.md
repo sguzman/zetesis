@@ -22,3 +22,6 @@ Validation-only trainer and freeze wrapper implemented. From b01 run cargo test 
 
 ## B03 closure
 Verified owner run, 14 tests, 18 fits, fixed Gray 2D .01 vs binary nonlocal .01. Read B03-VALIDATION.md, B03-RESULTS.tsv and B03-HASHES.sha256. B04 ready: implement prediction-only evaluator, paired p/q cluster bootstrap, per-bit and active-interior metrics, coefficient reports and checksum-gated wrapper. Do not fit or select on heldout. Verify exact model/selection hashes and all B01 hashes. Separate matched 24/28 and unseen32. No new data or replication until B04 accepted.
+
+## B04 QA gate
+Prediction-only evaluator and hash-gated wrapper implemented; no fitting or results. From b01 run cargo test --locked && bash run-b04.sh. Return full summary and hashes; raw predictions remain local. Check 18 input/model hashes, 15360 predictions, both paired gates, shuffle behavior and coefficients. B04 remains ready until evidence accepted. B05 not started.

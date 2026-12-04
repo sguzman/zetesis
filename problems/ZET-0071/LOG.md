@@ -47,3 +47,5 @@
 2026-12-04 — B03 validation-only trainer, conditional shuffle, strict tie order, leakage guard, exact model freeze and bounded wrapper implemented. 18 scheduled fits, no test reads. Source uncompiled; owner QA required. B03 remains ready.
 
 2026-12-04 — B03 owner run 3bc50fb verified 14 tests, four data hashes, 18 fits and ten frozen models. Gray 2D .01 selected, validation relative gain .0362% vs binary nonlocal .01; no independent evidence. Archived results and hashes. B04 ready, no holdout opened.
+
+2026-12-04 — B04 frozen evaluator implemented: split leakage audit, per-bit/sign/interior MSE, paired clustered intervals, fixed gates, coefficient summaries and raw prediction artifact. Hash-gated bounded wrapper ready. Source not compiled by agent; no holdout metrics yet. Owner QA required.
