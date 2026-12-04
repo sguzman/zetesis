@@ -1,0 +1,7 @@
+map	rows	cols	bits	distinct	upper	rank101	rank103	field_ops	audit_integer_ops	bit_extracts	gray_xors	pair_products	remainders	onehot_comparisons
+binary	14	13	12	14	11	11	11	2328	3080	168	0	0	0	0
+gray	14	13	12	14	12	12	12	2708	4048	168	14	0	0	0
+binary-q2	14	79	78	14	14	14	14	19868	6552	168	0	924	0	0
+gray-q2	14	79	78	14	14	14	14	22282	6552	168	14	924	0	0
+residue	14	6	16	14	6	6	6	950	440	0	0	0	70	0
+onehot	14	40	39	14	14	14	14	6934	6552	0	0	0	70	546

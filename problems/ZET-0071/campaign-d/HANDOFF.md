@@ -27,3 +27,6 @@ Run 47440220347 job 145415708699 succeeded after one repair. Ten new declaration
 
 ## D05 implementation checkpoint
 Fixed rank-only Rust executable and independent Bareiss certificate check, four tests, separate pinned hosted workflow. D05-METHOD.md describes operation accounting. Inspect actual CI, results, certificates, hashes and resource metadata; D05 still ready until evidence disposition. No labels or new population, no inverse search. D06 gated.
+
+## D05 complete
+Hosted run 47445297386 job 145433094903 passed four tests and all twelve minor checks; separate closure audit confirmed twelve minors. Exact ranks 11,12,14,14,6,14, all analytic upper bounds reached. Compact results/certificates/hashes archived. D06 ready: final synthesis, evidence ledger and closure only; no automatic E. Prefer High for final synthesis. No factor recovery or training. Artifact ZIP not independently rehashed.

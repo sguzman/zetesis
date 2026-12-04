@@ -110,3 +110,5 @@ Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 /
 2026-12-04 — D04 repair CI passed ten new declarations and eighteen prior; no unexpected axioms, one repair. General polynomial basis and matrix implications informal. D04 complete, D05 ready; no numerical experiment yet.
 
 2026-12-04 — D05 frozen finite geometry implementation and hosted CI committed. Independent integer determinant audit of selected minors. No results yet.
+
+2026-12-04 — D05 hosted execution passed four tests, twelve exact minor checks and separate closure audit; all six rank bounds attained. Archived compact evidence, artifact metadata and limitations. D06 ready.

@@ -10,5 +10,5 @@ D-C008	proof-candidate	Quadratic squarefree lift represents XOR and does not add
 D-C009	proof-candidate	Full Boolean multilinear basis represents all functions with exponential dimension	lean-checked-indicator-interpolation; Boolean-expansion-and-basis-informal	D04-VALIDATION.md; D04-DERIVATION.md
 D-C010	proof-candidate	Known-operand outer product antidiagonal sums produce raw convolution	lean-checked-definitional-identity	D04-VALIDATION.md
 D-C011	proof-candidate	Nonzero modular minor certifies rational rank lower bound; full row rank implies finite label interpolation	lean-checked-scalar-core-and-fixtures; general-matrix-argument-informal	D04-VALIDATION.md; D04-DERIVATION.md
-D-C012	question	Six fixed representations differ in finite rank and coordinate cost	untested	D05
+D-C012	question	Six fixed representations differ in finite rank and coordinate cost	finite-exact-rank-evidence	D05-VALIDATION.md; D05-RESULTS.tsv; D05-CERTIFICATES.tsv
 D-C013	open-question	Efficient general factoring representation/kernel exists	open-out-of-scope	D06
