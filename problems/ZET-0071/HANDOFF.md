@@ -13,3 +13,7 @@ Medium gate satisfied by owner. Generator source and fixtures in a01/, preflight
 ## A01 closure / A02 handoff
 
 A01 complete; see A01-VALIDATION.md. Owner validation accepted, exact checkout SHA/toolchain unreported. Next A02 implement and verify B0/B1/B2 features, classifier validation-only fitting, conventional search baseline. Never open test labels for predictive evaluation until A04. Keep generated data and target caches. A02 may be split into implementation and owner execution if local Rust unavailable.
+
+## A02 implementation checkpoint
+
+Baseline features and conventional search in a01/src/baseline.rs. Read A02-BASELINES.md. Next implement shared classifier/validation runner; tests and actual validation metrics pending. Batch owner verification once runner ready. A02 not complete.
