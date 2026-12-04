@@ -41,3 +41,5 @@
 2026-12-04 — B01 owner run at d14b2c7 passed nine tests, 19 prior hashes, fresh dataset generation and overlap/decoy audit. Archived six hashes and overlap matrix. Formalization complete, B02 ready. No inverse fits or holdout metrics.
 
 2026-12-04 — B02 training-only inverse diagnostic implemented (six layouts, 64 cases, true+eight decoys, full and four held-position fits), coefficient artifact, paired summaries, alignment and numerical fixtures. Hash-gated bounded wrapper ready. No execution or results yet; B02 ready pending local QA.
+
+2026-12-04 — B02 owner run a72cd0c passed 12 tests, six hashes and 17280 fits. Archived summary, hashes and limitations; true held losses worse than intercept all layouts. B03 ready; shared centered ridge model and exact serialization implemented, uncompiled. No B03 fit or selection yet.

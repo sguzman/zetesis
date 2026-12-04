@@ -46,3 +46,5 @@ pub fn design(n:u32,e:Encoding,g:Geometry)->[[f64;8];16]{
 
 pub mod ridge;
 pub mod data;
+
+pub mod shared;

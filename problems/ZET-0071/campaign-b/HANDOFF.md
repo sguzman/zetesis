@@ -13,3 +13,6 @@ Read B01-VALIDATION.md and B01-PRIMARY.sha256. B02 ready: training-only diagnost
 
 ## B02 QA gate
 Runner and fixtures implemented. From b01 run cargo test --locked && bash run-b02.sh. Return summary and final hashes; coefficients remain local. Source uncompiled by agent; verify numerical and runtime outcomes before B03. No model selection or test access by inverse executable.
+
+## B02 closure / B03 checkpoint
+B02 verified 12 tests, 17280 fits, six hashes. Read B02-VALIDATION.md and B02-RESULTS.tsv. B03 shared model source implemented (train-only per-size/anchor centering, pooled fallback, exact serialization). Not compiled. Next validation-only 12 kernels + four nonlocal fits + prior + conditional shuffle, freeze selected and per-layout models, record timings and hashes, then batch QA. No holdout reads or B02-driven selection.
