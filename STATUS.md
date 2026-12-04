@@ -201,3 +201,7 @@ Owner requested non-Collatz audit of historical repositories before kernel resea
 ## 2026-12-03 — Historical excavation E05 complete
 
 E03/E04 source screening and crosswalk complete: 259 inventory entries classified, 194 expanded research-list entries indexed, 48 findings consolidated. E05 registers ZET-0072–0078 as seven distinct parked historical candidates; 78 registry entries (77 paused, one concluded), no research activated. See audit/2026-12-03-historical-excavation/REGISTRATION.tsv and candidate ledger. E06 ready for final audit and ZET-0071 provenance handoff. No website changes, experimental execution or mathematical verification; structural CI pending verification.
+
+## 2026-12-03 — Historical excavation concluded (E06)
+
+All six stages complete. Final audit and kernel provenance handoff committed. 259 source entries classified, 194 expanded ideas indexed, 48 findings consolidated, seven new parked problems registered. Registry: 78 total, 77 paused, one concluded. Registration structural CI and website workflow passed; final closure CI pending verification at write time. No local structural check or mathematical experiment executed. No active research. Next: await explicit named resumption of ZET-0071 or other owner decision. Do not restart historical excavation automatically.

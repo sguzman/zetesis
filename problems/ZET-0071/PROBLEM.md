@@ -34,4 +34,8 @@ A feature map F can aggregate the responses (or use another kernel family). A nu
 - Does any feature or factor-search speedup survive comparison against cheap ordinary arithmetic baselines, taking encoding, kernel selection/training, inference and final verification into account? For n-tailored kernels, count all per-instance work.
 - A negative result (features not predictive beyond baselines, or cost exceeding direct search) is an acceptable outcome.
 
-No empirical result, claimed shortcut, complexity bound, novel factorization method, literature search, code, or formalization is offered at intake. The term factoring kernel is the owner's provisional name, not an established technique asserted here. If resumed, first select a finite synthetic integer distribution, measurable targets and fair computational baselines; then authorize a bounded campaign. 
+No empirical result, claimed shortcut, complexity bound, novel factorization method, literature search, code, or formalization is offered at intake. The term factoring kernel is the owner's provisional name, not an established technique asserted here. If resumed, first select a finite synthetic integer distribution, measurable targets and fair computational baselines; then authorize a bounded campaign.
+
+## Historical provenance recovered during excavation
+
+See [HISTORICAL-ANTECEDENTS.md](HISTORICAL-ANTECEDENTS.md) for the source-linked handoff from the completed historical excavation. The handoff enriches the existing intake only; no experiments or research milestones beyond intake completed. Status remains paused pending explicit resumption.

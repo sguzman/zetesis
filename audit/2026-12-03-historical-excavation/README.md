@@ -93,3 +93,7 @@ CONSOLIDATION.tsv verified at 48 findings. CANDIDATE-COMPARISON.md records expan
 ## E05 registration — complete
 
 Seven historical candidates registered as ZET-0072–0078, intake only, paused. See REGISTRATION.tsv. No active investigations or website publication. Registry now 78 entries; E06 ready for final audit and ZET-0071 handoff. Structural CI pending verification.
+
+## E06 — complete
+
+[Final audit](FINAL-AUDIT.md) verifies all inventory and registry counts at the registration commit. Seven new candidates remain parked. [ZET-0071 provenance handoff](../../problems/ZET-0071/HISTORICAL-ANTECEDENTS.md) complete, no kernel implementation or research authorized. All six stages concluded; stop excavation. Registration CI and website workflow passed; closure CI pending verification at write time.
