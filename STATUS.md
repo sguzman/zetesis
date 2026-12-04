@@ -213,3 +213,7 @@ Owner resumed factoring kernels with High reasoning. Campaign A and model, queue
 ## 2026-12-03 — ZET-0071 A01 complete
 
 Owner supplied successful deterministic generator runs, 2/2 tests and 4608 rows; six identical checksums archived. Formalization 2/5 milestones; A02 ready. No holdout prediction metrics, replication or research results. Exact local commit/toolchain unreported. Other problems unchanged.
+
+## 2026-12-03 — ZET-0079 intake only
+
+Registered real-valued conditional operators as paused at explicit owner request. No research or website publication authorized. ZET-0071 remains active; A05 cost runner and replication pending. No new campaign started.

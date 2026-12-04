@@ -1,0 +1,1 @@
+2026-12-03 — Recorded owner curiosity about formalizing if on the real line, including the (-1)^i reference verbatim. Added minimal background and unresolved interpretations, not a research campaign. Registered paused per explicit owner instruction. No investigation or literature review. Return to ZET-0071 A05 on continuation.
