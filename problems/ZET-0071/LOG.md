@@ -27,3 +27,5 @@
 2026-12-03 — A04 owner run on 67e1c61 succeeded: 12 tests, 11 hashes, 1536 held-out predictions, factor disjointness. Primary delta negative for matched and unseen, p/q intervals negative; both gates failed. B2 exploratory only. Archived summary and report digest, full report local. A05 ready; no retuning or expansion.
 
 2026-12-03 — Owner suggested discovering optimized convolution kernels from precomputed factors, possible 1D/2D/3D layouts and preprocessing. Preserved verbatim in INVERSE-KERNEL-DISCOVERY.md with candidate inverse/transfer experiment and anti-memorization controls; no follow-on campaign activated. A05 replication-only fixed configuration trainer implemented; pending cost runner and local verification, no replication or additional holdout run yet.
+
+2026-12-03 — A05 cost runner implemented, fixed synthetic support and exact fallback, paired timing/checks, factor overlap audit and batch replication wrapper. No new model selection; Pollard rho omitted; timing overhead and partial training accounting documented. Source not compiled by agent. Owner local QA required. A05 remains ready. ZET-0079 parked; inverse discovery remains proposed.

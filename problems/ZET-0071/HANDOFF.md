@@ -42,3 +42,6 @@ A04 complete; read A04-VALIDATION.md, A04-RESULTS.tsv, A04-CLUSTERS.tsv. Both pr
 
 ## A05 implementation checkpoint
 Owner inverse-kernel proposal in INVERSE-KERNEL-DISCOVERY.md, parked until Campaign A closes and new scope authorized. A05-PROTOCOL.md, a01/src/bin/replicate_frozen.rs implement fixed refits; compile unverified. Next add exact cost runner and batch wrapper with checksums, cross-realization overlap audit, timing and single replication holdout; local QA afterward. No new model selection.
+
+## A05 QA gate
+From a01 run cargo test --locked then bash run-a05.sh, return complete output. Wrapper verifies primary hashes, generates only the predeclared replication seed, refits fixed models, evaluates replication once, benchmarks both and prints hashes. No automatic retry after partial output. Archive results, evaluate gates and proceed A06. New inverse campaign requires separate authorization after A closes.
