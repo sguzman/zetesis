@@ -27,3 +27,6 @@ C04-PROTOCOL.md, lean/Affine.lean and c04 Rust exact certificate search implemen
 
 ## C04 complete
 Lean run 47398814219 and Rust run 47398813860 passed; 3 checked affine declarations, 124 validated finite certificates including 23 local rectangles without direct collision, no full-width rectangle found. C04-VALIDATION.md, compact results, hashes and artifact metadata archived. C05 ready: prove exact carry-convolution identities, bounded carry and converse per frozen MODEL; no new search expansion. C06 gated by C05 soundness. Hosted verification default.
+
+## C05 implementation checkpoint
+Carry.lean and C05-DERIVATION.md authored: generic carry arithmetic, telescope, terminal zero, carry bound/uniqueness, zero-terminal implication, F12–F14. Dedicated check added to existing pinned Lean workflow. Formal convolution expansion, base expansion uniqueness, and prefix congruence are human-readable bridges only. Inspect actual CI output, repair within two-batch budget, record exact verified scope. C06 remains gated; no experiment begun.

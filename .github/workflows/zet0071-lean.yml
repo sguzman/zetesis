@@ -35,4 +35,6 @@ jobs:
           if grep -E 'sorryAx|declaration uses .sorry.' /tmp/zet0071-observation-axioms.log; then exit 1; fi
           timeout 90s lake env lean Affine.lean | tee /tmp/zet0071-affine-axioms.log
           if grep -E 'sorryAx|declaration uses .sorry.' /tmp/zet0071-affine-axioms.log; then exit 1; fi
+          timeout 90s lake env lean Carry.lean | tee /tmp/zet0071-carry-axioms.log
+          if grep -E 'sorryAx|declaration uses .sorry.' /tmp/zet0071-carry-axioms.log; then exit 1; fi
           timeout 90s lake build
