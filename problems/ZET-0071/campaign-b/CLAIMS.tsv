@@ -3,7 +3,7 @@ B-C001	definition	Signed fixed-length smaller-factor bits and N-only 8-tap encod
 B-C002	informal-argument	Positive ridge penalty yields unique coefficient solution after intercept elimination	unverified-here	MODEL.md; solver fixtures pending
 B-C003	question	Known-factor inverse fit outperforms matched decoy fit on same integer	mixed-descriptive-no-reliable-advantage	B02-RESULTS.tsv
 B-C004	question	Discovered coefficient structure is reproducible across training examples	weak-descriptive-alignment	B02-RESULTS.tsv
-B-C005	question	Shared kernel improves paired heldout bit MSE beyond strongest frozen control	primary-gate-failed	B04-PAIRED.tsv; replication pending
-B-C006	question	Shared signal transfers to unseen bit length and replicates	primary-unseen-negative	B04-PAIRED.tsv; replication pending
-B-C007	validity	No exact prior-product overlap or factor overlap within splits; no target inputs at inference	partial-owner-verified	B01-VALIDATION.md; inference and replication pending
+B-C005	question	Shared kernel improves paired heldout bit MSE beyond strongest frozen control	both-matched-gates-failed	B04-PAIRED.tsv; B05-PAIRED.tsv
+B-C006	question	Shared signal transfers to unseen bit length and replicates	both-unseen-gates-failed	B04-PAIRED.tsv; B05-PAIRED.tsv
+B-C007	validity	No exact prior-product overlap or factor overlap within splits; no target inputs at inference	owner-verified-bounded	B01/B04/B05-VALIDATION.md; source prediction takes N only
 B-C008	question	Dimension or Gray preprocessing changes diagnostic or transfer behavior under equal tap count	untested	B02/B04/B05

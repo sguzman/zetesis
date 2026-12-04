@@ -31,3 +31,6 @@ Owner verified all tests and hashes, both primary gates failed. Read B04-VALIDAT
 
 ## B05 QA gate
 Replication generator uses existing seed/exclusion support, audit accepts third prior realization, refit_shared verifies frozen B03 manifest and refits ten roles without validation selection. run-b05.sh verifies prior hashes, generates and hashes new dataset, audits 27 overlap pairs, freezes models and runs unchanged evaluator. Run cargo test --locked && bash run-b05.sh from b01; return full summary and hashes. No measured B05 outcomes yet. B06 final report after acceptance; stop.
+
+## B05 closure
+Owner run passed 17 tests and all checksum/overlap/refit/prediction gates (validity, not predictive acceptance). All four transfer acceptance gates failed across both realizations. B05 evidence archived. B06 ready: write final bounded report, reconcile root status/registry/progress and claims, audit reproducibility and structural CI if available; stop. No new campaign or fits.
