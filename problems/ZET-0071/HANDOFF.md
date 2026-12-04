@@ -30,3 +30,6 @@ Fixed kernel bank in a01/src/kernels.rs; A03-KERNELS.md freezes exact candidates
 
 ## A03 QA gate
 Run cargo test --locked; then cargo run --release --locked --bin validate_kernels -- generated/primary generated/frozen-primary; sha256sum generated/frozen-primary/* . Do not overwrite a freeze directory or open holdout files. Archive output, selected family and hashes, assess shuffle diagnostic before A04. No A03 closure until owner run verified.
+
+## A03 closure / A04 handoff
+A03 complete. Read A03-VALIDATION.md, A03-RESULTS.tsv, A03-FROZEN.sha256. Fixed primary B0 .01, B1+ALL .1, B2 .1 and shuffled control; verify exact frozen hashes and dataset hashes from A01 before any evaluation. Implement prediction-only runner, no Model::fit calls, matched 1024 and unseen 512 separately; paired p-cluster bootstrap 2000 and q sensitivity, confusion/Brier/calibration, descriptive secondary metrics, inspect leakage and collision evidence within predeclared scope. Preserve single-run results; no post-holdout retuning. Frozen models only on owner's machine. Replication deferred A05.

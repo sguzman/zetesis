@@ -19,3 +19,5 @@
 2026-12-03 — A03 fixed kernel bank implemented (K1 30, K2 110, K3 12; all 152). Frozen candidate set and ablations documented before evaluation in A03-KERNELS.md. Added deterministic fixtures, no compilation/run yet. A02 closure CI passed (47254134805). Next validation-only runner and model freeze; A03 remains ready. No holdout metrics or replication.
 
 2026-12-03 — A03 validation-only runner and exact model serialization implemented. Fixed 21 fits, shuffled-label control, two baseline refits with numerical consistency gate, new-directory freeze and selection metadata. Source uncompiled; owner QA pending. No holdout predictions or replication.
+
+2026-12-03 — A03 closed with owner successful run on e93bda0: 11 tests, 21 candidate fits, baseline consistency and freeze. Selected B1+ALL lambda .1, validation loss 1.393364494; worse than B0 by .007232757 nats. Shuffle degraded; no suspicious improvement. Archived A03-RESULTS.tsv, A03-VALIDATION.md and A03-FROZEN.sha256. A04 ready; no test outcomes or replication. No lifecycle verification credit yet.
