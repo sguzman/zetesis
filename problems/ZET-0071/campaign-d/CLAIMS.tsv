@@ -3,9 +3,9 @@ D-C001	definition	N-only representation with explicit coordinate cost and forwar
 D-C002	proof-candidate	Finite coordinate alphabet capacity bounds injectivity	lean-checked	D02-VALIDATION.md
 D-C003	proof-candidate	Deterministic lift cannot distinguish equal observations	lean-checked	D02-VALIDATION.md
 D-C004	informal-argument	Adjacent log spacing lies between 1/(n+1) and 1/n for n>=1	informal-derivation	D02-DERIVATION.md; D02-VALIDATION.md
-D-C005	proof-candidate	Fixed CRT residue embedding preserves ring operations and is injective on interval length <=M	unverified	D03
-D-C006	informal-argument	Log and phase characters preserve multiplication through addition or coordinate product	unverified	D03
-D-C007	informal-argument	Full prime valuation monoid is an additive reference requiring factorization to construct	unverified	D03
+D-C005	proof-candidate	Fixed CRT residue embedding preserves ring operations and is injective on interval length <=M	lean-checked-coordinate-laws-and-conditional-injectivity; informal-CRT-bridge	D03-VALIDATION.md; D03-DERIVATION.md
+D-C006	informal-argument	Log and phase characters preserve multiplication through addition or coordinate product	lean-checked	D03-VALIDATION.md
+D-C007	informal-argument	Full prime valuation monoid is an additive reference requiring factorization to construct	informal-derivation	D03-DERIVATION.md; D03-VALIDATION.md
 D-C008	proof-candidate	Quadratic squarefree lift represents XOR and does not add observation information	unverified	D04
 D-C009	proof-candidate	Full Boolean multilinear basis represents all functions with exponential dimension	unverified	D04
 D-C010	proof-candidate	Known-operand outer product antidiagonal sums produce raw convolution	unverified	D04

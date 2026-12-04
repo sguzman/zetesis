@@ -12,3 +12,6 @@ Run 47423694760 job 145358551527 passed all seven declarations, no sorryAx, zero
 
 ## D03 implementation checkpoint
 Structure.lean seven general candidate declarations and four fixtures; dedicated D workflow extended. D03-DERIVATION.md documents CRT completeness and translated interval proof, valuation monoid/reference restriction, phase periodicity and cost. CRT completeness itself and valuation law remain informal; Lean conditional injectivity not a complete CRT formalization. Inspect hosted run/axioms; no D03 results yet. Max two repairs, no numerical experiment.
+
+## D03 complete
+Run 47425939971 job 145366336268 passed all eleven new declarations and rechecked D02, no sorryAx, zero repairs. D03-VALIDATION.md archives actual axiom results. General CRT completeness, translated interval and full valuation monoid remain informal. D04 ready: polynomial lift, XOR, Boolean indicator basis, known-operand tensor and rank-minor interpretation per frozen MODEL, DF08–DF12. Use separate D module and pinned hosted workflow. No factor recovery or training; D05 remains fixed rank-only comparison. No local QA.
