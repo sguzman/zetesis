@@ -1,0 +1,77 @@
+name: ZET-0071 bounded Rust research
+on:
+  push:
+    paths:
+      - 'problems/ZET-0071/campaign-c/c03/**'
+      - '.github/workflows/zet0071-rust.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  c03:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: problems/ZET-0071/campaign-c/c03
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust 1.85.1
+        run: rustup toolchain install 1.85.1 --profile minimal
+      - name: Execute bounded experiment
+        run: |
+          set -euo pipefail
+          export RUSTUP_TOOLCHAIN=1.85.1
+          export CARGO_BUILD_JOBS=2
+          bash run.sh
+      - name: Audit tables and print compact summary
+        run: |
+          python3 - <<'PY'
+          import csv
+          from collections import defaultdict
+          from pathlib import Path
+          rows = list(csv.DictReader(Path('generated/metrics.tsv').open(), delimiter='\t'))
+          ws = list(csv.DictReader(Path('generated/witnesses.tsv').open(), delimiter='\t'))
+          assert rows and ws
+          by = defaultdict(list)
+          for r in rows:
+              by[(r['b'],r['encoding'],r['target'])].append(r)
+              assert 0 <= int(r['correct']) <= int(r['n'])
+              assert 0 <= int(r['conflicts']) <= int(r['fibers']) <= int(r['n'])
+              assert abs(float(r['accuracy']) - int(r['correct'])/int(r['n'])) < 1e-11
+          key = lambda r: (r['b'],r['encoding'],r['mask'],r['target'])
+          assert len({key(r) for r in rows}) == len(rows)
+          assert len({key(w) for w in ws}) == len(ws)
+          assert {key(r) for r in rows if int(r['conflicts'])} == {key(w) for w in ws}
+          def obs(n, e, m):
+              if e == 'gray': n ^= n >> 1
+              return sum(((n>>i)&1)<<j for j,i in enumerate(k for k in range(32) if m>>k&1))
+          def prime(p):
+              return p>1 and all(p%d for d in range(2,int(p**.5)+1))
+          for w in ws:
+              b=int(w['b']);m=int(w['mask'],16);t=w['target']
+              pairs=[tuple(int(w[f'{x}{i}']) for x in ('p','q','n')) for i in (1,2)]
+              for p,q,n in pairs:
+                  assert (1<<(b-1))<=p<q<(1<<b) and prime(p) and prime(q) and p*q==n and n.bit_length()==2*b
+                  assert obs(n,w['encoding'],m)==int(w['observation'])
+              f=lambda p: p if t=='p' else (p>>int(t[3:]))&1
+              assert f(pairs[0][0])!=f(pairs[1][0])
+          print('AUDIT witness rows',len(ws),'metric rows',len(rows))
+          for (b,e,t),rs in sorted(by.items()):
+              prior=next(r for r in rs if 'prior' in r['aliases'].split(','))
+              full=next(r for r in rs if 'full' in r['aliases'].split(','))
+              assert int(full['correct'])==int(full['n']) and int(full['conflicts'])==0
+              local=[r for r in rs if r is not prior and r is not full]
+              best=max(local,key=lambda r:int(r['correct']))
+              worst=min(local,key=lambda r:int(r['correct']))
+              print('AUDIT',b,e,t,'n',prior['n'],'prior',prior['correct'],'best_local',best['correct'],best['mask'],'worst_local',worst['correct'],worst['mask'],'conflicting_masks',sum(int(r['conflicts'])>0 for r in local),'local_masks',len(local))
+          PY
+      - name: Upload exact result tables
+        uses: actions/upload-artifact@v4
+        with:
+          name: zet0071-c03-evidence
+          path: |
+            problems/ZET-0071/campaign-c/c03/generated/*.tsv
+            problems/ZET-0071/campaign-c/c03/c03-summary.tsv
+          if-no-files-found: error
+          retention-days: 90

@@ -15,3 +15,6 @@ Verified successful Lean run 47391147122, seven general declarations and four fi
 
 ## C03 implementation checkpoint
 Observation.lean proof candidates and Rust c03 finite mask enumerator authored, CI dispatched. Owner run c03/run.sh with Nix, return transcript and generated metrics.tsv/witnesses.tsv for audit. No proof or experiment verified yet. C03 ready pending both evidence streams.
+
+## C03 hosted execution checkpoint
+Owner local run passed five tests/build but did not start experiment (missing /usr/bin/time). Owner asks why not use Actions; switch bounded C workloads to hosted CI by default. Wrapper portability fixed, dedicated Rust workflow with result audit/logs/artifacts added. C03 Lean declarations checked and evidence saved. Next inspect Rust workflow exact run, audit counts/witness summary and hashes, persist compact evidence, close C03 only after success. No human rerun required. C04 not started.

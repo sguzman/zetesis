@@ -70,3 +70,5 @@ Initial Lean run 47390475227, job 145242148428, at 09ff1c9: pinned Lean 4.19.0 /
 2026-12-04 — C02 repair succeeded in hosted Lean run 47391147122, all 11 declarations audited, no sorryAx, Lake build passed. Probability derivation remains informal. C02 complete; C03 ready. Structural CI passed; website pending at check.
 
 2026-12-04 — C03 general observation-fiber equivalence/collision proof candidates and bounded Rust mask enumerator implemented, exact counts and witness outputs, tests and wrapper. C02 proof source unchanged. No new checked proof or measured enumeration; owner QA and hosted Lean pending.
+
+2026-12-04 — C03 Lean CI 47392269238 passed, three new audited declarations. Owner local Rust tests/build passed, execution failed before start (missing /usr/bin/time). At owner request move bounded C experiments to hosted GitHub Actions, fix time lookup, add independent output witness audit and artifact retention. Hosted Rust evidence pending.

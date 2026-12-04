@@ -2,7 +2,7 @@ id	kind	statement	state	evidence_target
 C-C001	definition	Observation-only decoder and explicit factor domain/target/cost	defined	MODEL.md; C01-VALIDATION.md
 C-C002	proof-candidate	Every product fiber in finite group projects bijectively onto first coordinate	lean-checked	C02-VALIDATION.md
 C-C003	proof-candidate	Independent uniform complement implies product independent of first coordinate and its targets	informal-derivation	C02-DERIVATION.md; F04 checked
-C-C004	proof-candidate	Exact target decoder exists iff target constant on observation fibers	unverified	C03
+C-C004	proof-candidate	Exact target decoder exists iff target constant on observation fibers	lean-checked	C03-LEAN-VALIDATION.md
 C-C005	question	Restricted prime-domain masks yield exact conflicts or nontrivial statistical information	untested	C03
 C-C006	proof-candidate	Opposite-label midpoint equality obstructs affine sign threshold	unverified	C04
 C-C007	question	Full encoded-bit affine architecture has finite-domain nonseparability witnesses	untested	C04

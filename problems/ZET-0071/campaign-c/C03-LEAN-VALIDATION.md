@@ -1,0 +1,2 @@
+# C03 Lean evidence
+Hosted run 47392269238, job 145248477416, source 958e6b9461c1ae111a6201daa16b87be19ea7334, completed successfully. Direct Observation.lean check reported decoder_iff_fiber_constant axioms propext, Classical.choice, Quot.sound; collision_obstruction and fixture08 no axioms. No sorryAx. Existing group declarations rechecked and Lake build completed successfully. Observation theorem is general over types D/O/T, with Nonempty T for extending decoder beyond observation image. Finite semiprime metric enumeration separate and pending.
