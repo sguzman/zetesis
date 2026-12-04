@@ -73,3 +73,7 @@ Seven remaining queued sources screened, including the 2.96 MB connections.wls e
 ## E03 batches 2–4 — complete
 
 All 28 provisional exclusions selectively reviewed; ten retained as mixed-screened (including independently useful cells), eighteen excluded after screening. See FINDINGS-09.md through FINDINGS-11.md (H40–H46). Reconciled MathematicaMathFun inventory: 89 screened-content, 19 mixed-collatz-screened, 18 excluded-collatz, 5 duplicate, 2 metadata; total 133, no queued or provisional entries. Screening is not exhaustive proof of content absence. E03 complete; E04 ready with 19 queued articles and 7 queued math-portfolio sources, plus crosswalk of math-research and existing problems. No experiments or new registrations. Structural CI/local checks unverified in this batch.
+
+## E04 batch 1
+
+Seven queued math-portfolio notes screened and reconciled; no queued portfolio sources remain. FINDINGS-12.md records semantic crosswalk and unverified index-only leads. The expanded portfolio math note has 110 headings, compared with the existing 110-entry ledger without asserting exact bijection. E04 remains ready: 19 articles entries and math-research crosswalk pending. No new problems or experiments; structural tests not run.
