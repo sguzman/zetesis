@@ -1,0 +1,7 @@
+id	state	depends_on	bounded_work	exit_evidence
+A01	ready	setup	Freeze executable specification, literature orientation, generator and leakage fixtures	Source, config, finite counts/hashes, tests and limitations
+A02	queued	A01	Implement magnitude/arithmetic/raw baselines and conventional search	Verified baseline fixtures, validation metrics and cost accounting
+A03	queued	A02	Implement fixed feature bank, fit bounded models and freeze validation selection	Feature dimensions/tests, config hashes, frozen selection
+A04	queued	A03	Evaluate frozen holdouts and controls once	Matched and unseen-size metrics, paired intervals, validity checks
+A05	queued	A04	Bounded exact-search cost comparison and independent replication	Checked divisors, cost breakdown, replication outcomes
+A06	queued	A05	Conclude with durable report and evidence audit	Result classification, commands, limitations, no automatic expansion

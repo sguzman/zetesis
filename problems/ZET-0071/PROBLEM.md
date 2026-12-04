@@ -1,11 +1,11 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: paused (parked candidate).
+- Status: formalizing (Campaign A setup; execution gate pending).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
-- Owner authorization: lightly write up and preserve the concept while completing ZET-0014; no new research campaign authorized. Public summary under standing all-registered-questions archive instruction.
-- Next action: none until explicitly resumed.
-- Research budget: none authorized.
+- Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
+- Next action: A01 after High-to-Medium handoff; see CAMPAIGN.md and QUEUE.tsv.
+- Research budget: bounded CPU-only defaults in CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
 
@@ -25,7 +25,7 @@ $$y_i=\sum_{j=0}^{w-1} K_j E(n)_{i+j}.$$
 
 A feature map F can aggregate the responses (or use another kernel family). A number-conditioned version K(n) is permitted only when the complete cost of computing or selecting K(n) is included, and it does not receive the unknown factorization as an oracle. The output need not itself be a factor: it could be a candidate divisor score, factor size interval, residue constraint, or a ranking over possible factors. Any claimed exact divisor is checked by arithmetic.
 
-## Candidate research questions (not yet authorized)
+## Original candidate research questions (intake; later branches not authorized)
 
 - Which encodings preserve or expose multiplicative structure? A mere reshaping of digits adds no new information, though it may change the inductive bias.
 - Are 1D convolutions, 2D spatial kernels, multi-scale windows, modular/residue encodings, or arithmetic operators useful feature maps? Can carrying in base-b multiplication frustrate local patterns?
@@ -38,4 +38,8 @@ No empirical result, claimed shortcut, complexity bound, novel factorization met
 
 ## Historical provenance recovered during excavation
 
-See [HISTORICAL-ANTECEDENTS.md](HISTORICAL-ANTECEDENTS.md) for the source-linked handoff from the completed historical excavation. The handoff enriches the existing intake only; no experiments or research milestones beyond intake completed. Status remains paused pending explicit resumption.
+See [HISTORICAL-ANTECEDENTS.md](HISTORICAL-ANTECEDENTS.md) for the source-linked handoff from the completed historical excavation. The handoff enriches the existing intake only; no experiments or research milestones beyond intake completed. This paragraph records the historical handoff, before current resumption.
+
+## Campaign A — activated for bounded formalization
+
+See [CAMPAIGN.md](CAMPAIGN.md), [MODEL.md](MODEL.md), [QUEUE.tsv](QUEUE.tsv), [CLAIMS.tsv](CLAIMS.tsv) and [HANDOFF.md](HANDOFF.md). Initial design restricts synthetic small semiprimes, measures incremental predictive value and total search cost separately, and predeclares validity/stop conditions. No implementation, experiments, or mathematical results yet. Intake remains the only completed lifecycle milestone until A01 verifies the formalization and fixtures.

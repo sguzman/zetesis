@@ -1,0 +1,8 @@
+id	kind	statement	state	evidence
+C001	definition	Target Y=k-bit_length(p) on specified synthetic semiprimes	defined	MODEL.md
+C002	baseline-observation	Injective digit representation preserves N and reshaping alone adds no information	standard-unverified-here	MODEL.md
+C003	question	Fixed kernel bank improves held-out log loss over strongest declared arithmetic baseline	untested	A04
+C004	question	Frozen signal replicates and transfers to unseen bit length	untested	A04/A05
+C005	question	Guided candidate search improves measured total factoring cost on bounded inputs	untested	A05
+C006	validity	No shared factors across dataset splits, no labels or generator metadata in inference	untested	A01/A04
+C007	question	Compressed feature collisions may obstruct deterministic label recovery	untested	A03/A04
