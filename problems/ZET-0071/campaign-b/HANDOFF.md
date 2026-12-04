@@ -1,3 +1,6 @@
 # B handoff
 High architecture complete, owner should switch Medium and explicitly continue to accept proposed bounds and execute B01. Read ../PROBLEM.md, ../LOG.md, ../INVERSE-KERNEL-DISCOVERY.md, ../CAMPAIGN-A-REPORT.md and local CAMPAIGN.md, MODEL.md, QUEUE.tsv, CLAIMS.tsv. Previous A queue/claims/results remain historical closed, do not modify. Current B progress is separate; root lifecycle progress resets investigation/verification/conclusion for the new campaign (prior A 5/5 retained in report).
 Next B01 only: implement fresh-data generator reuse and exact exclusion checks with original A hashes, fixtures and bounded literature orientation. Do not start B02 until B01 evidence accepted. Use CPU-only Rust, existing Nix shell; verify actual runs, batch human QA when necessary. Use fresh dataset seed and no test-based selection. Keep source/parameters/summary hashes in repo; generated data ignored. No external inputs or size increase. On blockers record exact cause, one bounded pre-holdout repair if within budget. Stop after B06, no automatic later campaign.
+
+## B01 checkpoint
+Medium accepted. Generator and encoding source under b01/, B01-CHECKPOINT.md. Next implement solver, deterministic matched decoy selection and overlap audit, then batch local QA. No new data generated; no B02 fits. Do not modify A artifacts.
