@@ -37,3 +37,5 @@
 2026-12-03 — Medium continuation accepted Campaign B bounds. B01 fresh-data generator and exact exclusion wrapper plus fixed encodings/geometries and fixtures implemented in campaign-b/b01. No compilation, data generation or fitting yet. B01 remains ready; next solver/null/overlap fixtures and bounded literature orientation.
 
 2026-12-04 — B01 ridge solver/fixtures, matched-decoy selector, data reader and overlap audit implemented; batch QA ready. No fresh data or inverse results yet. Related-work orientation limited to standard methods; no novelty claim.
+
+2026-12-04 — B01 owner run at d14b2c7 passed nine tests, 19 prior hashes, fresh dataset generation and overlap/decoy audit. Archived six hashes and overlap matrix. Formalization complete, B02 ready. No inverse fits or holdout metrics.

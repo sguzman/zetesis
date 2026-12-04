@@ -5,5 +5,5 @@ B-C003	question	Known-factor inverse fit outperforms matched decoy fit on same i
 B-C004	question	Discovered coefficient structure is reproducible across training examples	untested	B02
 B-C005	question	Shared kernel improves paired heldout bit MSE beyond strongest frozen control	untested	B04
 B-C006	question	Shared signal transfers to unseen bit length and replicates	untested	B04/B05
-B-C007	validity	No exact prior-product overlap or factor overlap within splits; no target inputs at inference	untested	B01/B04/B05
+B-C007	validity	No exact prior-product overlap or factor overlap within splits; no target inputs at inference	partial-owner-verified	B01-VALIDATION.md; inference and replication pending
 B-C008	question	Dimension or Gray preprocessing changes diagnostic or transfer behavior under equal tap count	untested	B02/B04/B05

@@ -7,3 +7,6 @@ Medium accepted. Generator and encoding source under b01/, B01-CHECKPOINT.md. Ne
 
 ## B01 QA gate
 Run cargo test --locked && bash generate-primary.sh from b01. Source, solver, matching and overlap checks implemented. Return transcript, hashes and audit. No B02 fits until B01 verification. Literature orientation limited; no novelty claim.
+
+## B01 closure
+Read B01-VALIDATION.md and B01-PRIMARY.sha256. B02 ready: training-only diagnostic, 64 cases x 9 true/decoy targets x 6 E/G layouts x 5 fits. Implement full and held-position MSE and intercept controls, coefficient artifacts, paired differences and alignment summaries, then batch owner run. Verify hashes before use, no validation/test fitting. No literature novelty claim.

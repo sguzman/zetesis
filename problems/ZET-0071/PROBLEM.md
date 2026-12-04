@@ -1,10 +1,10 @@
 # ZET-0071 — Factoring Kernels and Feature Extraction from Integer Encodings
 
-- Status: formalizing (Campaign B inverse-discovery architecture; Campaign A concluded).
+- Status: exploring (Campaign B B02; Campaign A concluded).
 - Field: Computational number theory / signal processing.
 - Source: owner's new idea in conversation on 2026-12-03.
 - Owner authorization: original intake preserved; explicitly resumed for bounded Campaign A on 2026-12-03 local date after historical excavation. High architecture only until owner switches to Medium and continues. Public summary under standing archive instruction.
-- Next action: switch to Medium and explicitly continue B01 after accepting proposed campaign bounds.
+- Next action: B02 single-instance inverse discovery; see campaign-b/QUEUE.tsv.
 - Research budget: proposed bounded CPU-only defaults in campaign-b/CAMPAIGN.md; no paid/GPU/external-target work.
 
 ## Original intuition (verbatim)
@@ -53,3 +53,6 @@ See CAMPAIGN-A-REPORT.md. Both predictive and cost gates failed in both realizat
 
 ## Campaign B — inverse discovery architecture
 Owner switched to High and continued after Campaign A closure. See [Campaign B](campaign-b/CAMPAIGN.md), [model](campaign-b/MODEL.md), [queue](campaign-b/QUEUE.tsv), [claims](campaign-b/CLAIMS.tsv), [handoff](campaign-b/HANDOFF.md). Architecture only, exact parameters agent proposed; Medium continuation accepts them and begins B01. Prior A result preserved. New lifecycle formalization in progress; no B measurements yet.
+
+## B01 closure
+Owner verified nine tests, 4608 fresh products, zero A product overlap and 64 matched inverse cases. See campaign-b/B01-VALIDATION.md. B02 ready; no inverse fits yet.
