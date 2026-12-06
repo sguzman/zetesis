@@ -5,3 +5,5 @@
 2026-12-06 — Owner resumed for Campaign A mapping. Added raw recalled intuition, simple-function scope including unshifted exp, known baseline orientation, bounded queue, claim ledger and handoff. No research execution, formal verification or publication; intake 1/5. A01 ready on continuation.
 
 2026-12-06 — A01 complete. Model frozen, source audit and 2021–22 provenance archived. General unit/nonresonant dependence known; arithmetic novelty undetermined. A02 ready. No tests or formal proofs executed.
+
+2026-12-06 — A02 complete. Inspected original 2021–22 source cells, derived controls and sine through degree seven, independently cross-checked 39 coefficients in exact rational JS. A03 ready. No novelty or formal proof asserted.

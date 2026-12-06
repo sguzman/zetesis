@@ -7,3 +7,5 @@ B03	baseline derivation	Moving-center analytic jet composition is finite at fixe
 B04	baseline derivation	Unshifted exp linear coefficient is product of positive orbit values	pending independent verification
 Q02	question	Sharper denominator and prime valuation laws for selected families	open
 Q03	question	Compact formulas or computational gains beyond known baselines	open
+B05	informal derivation	Affine monomial and Mobius integer-iterate controls	derived in A02; Lean pending
+B06	informal derivation	Sine coefficients at degrees 3 5 7 are explicit polynomials in n	derived and 39 finite exact comparisons passed; Lean pending

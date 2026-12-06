@@ -3,3 +3,5 @@
 Read root AGENTS.md, STATUS.md, docs/ITERATION.md, then PROBLEM.md and campaign-a/{CAMPAIGN,MODEL,SOURCES,HANDOFF}.md, QUEUE.tsv and CLAIMS.tsv. Owner asked to map campaign and start with simple functions including exp. Architecture complete on 2026-12-06; A01 ready after explicit continuation; Medium recommended, owner controls model. Proposed budgets in CAMPAIGN.md accepted by continuation unless owner changes them. No execution/proof verification yet; intake remains 1/5. No publication; leave ZET-0081 parked. Each batch update queue, claims, log, status and relevant milestone evidence; check CI and stop at A08. No unbounded work or new campaign.
 
 2026-12-06: Owner continued on Medium. A01 complete; frozen model and bounded source/provenance audit archived. A02 ready; read original cells and derive controls and fixtures. No machine proof or computation yet.
+
+2026-12-06: A02 complete; see results/A02.md, TEST-VECTORS.tsv, check-a02.js. A03 ready: Rust exact arithmetic implementation and independent substitution-matrix engine. No local Node or Lean run; JS isolate cross-check passed. Milestone 2/5 unchanged.

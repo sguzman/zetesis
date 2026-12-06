@@ -1,10 +1,10 @@
 # ZET-0072 — Arithmetic of Iterated Taylor Coefficients
 
-- Status: formalizing (Campaign A architecture; A02 ready).
+- Status: formalizing (Campaign A architecture; A03 ready).
 - Field: Number theory · Formal power series.
 - Owner authorization: historical intake 2026-12-03; owner resumed and authorized campaign mapping 2026-12-06.
 - Source: H04, H08, H11, H25; [excavation ledger](../../audit/2026-12-03-historical-excavation/CONSOLIDATION.tsv), [candidate comparison](../../audit/2026-12-03-historical-excavation/CANDIDATE-COMPARISON.md).
-- Next action: A02 on continuation; see [Campaign A](campaign-a/CAMPAIGN.md).
+- Next action: A03 on continuation; see [Campaign A](campaign-a/CAMPAIGN.md).
 - Research budget: proposed bounded CPU-only defaults in Campaign A; no experiments executed yet.
 
 ## Original motivation and provenance
@@ -41,4 +41,6 @@ Intake complete (1/5 milestones); all subsequent milestones parked. No implement
 
 Owner requested simple functions including exp and asked about known and feasible closed forms for every coefficient. Expand the question to exact coefficient dynamics and closed-form complexity while preserving denominator/valuation work. Fixed-point series and nonzero-constant analytic functions are distinct regimes. Earlier sections describe historical intake, not current authorization. [Campaign A](campaign-a/CAMPAIGN.md), [initial literature](campaign-a/SOURCES.md). No novelty claimed; architecture only, intake 1/5.
 
-A01 complete: formalization milestone met by frozen model and bounded source audit. A02 ready; no proof or experiment completed.
+A01 complete: formalization milestone met by frozen model and bounded source audit. A03 ready; no proof or experiment completed.
+
+A02: elementary controls, sine formulas and exact fixtures archived; see campaign-a/results/A02.md. A03 ready.
