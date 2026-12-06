@@ -8,7 +8,7 @@ Last updated: 2026-12-06.
 - All original 80 problem directories contained required files at the 2026-12-06 audit; ZET-0081 adds the same three required files in this intake.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0081 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0072 Campaign A04; A03 exact engine verified. ZET-0081 remains parked; no new website publication approved.
+- Next authorized action: ZET-0072 Campaign A05; A04 core Lean proofs verified. ZET-0081 remains parked; no new website publication approved.
 
 ## Historical record
 
@@ -286,3 +286,5 @@ Owner authorized mapping exact integer-iterate coefficients, starting with simpl
 2026-12-06 — A04 candidate proof package staged: support cutoff, binomial matrix and degree-two recurrence in Lean; general coefficient degree bound and sharpness, nonunit regimes documented informally. A03 closure CI passed; A04 hosted verification pending, no new checked theorem claimed. Queue remains A04 ready.
 
 2026-12-06 — A04 repair 1/2: hosted run 47693916443 failed only at binomial_matrix because Commute.add_pow indexes the first summand by m, not n-m. Six other declarations elaborated with standard axioms (propext, Classical.choice, Quot.sound); failed file is not a successful full build. Swap additive operands and simplify powers of one, preserving theorem statement. Structural and Pages checks passed. Recheck all seven declarations; queue stays A04 ready.
+
+2026-12-06 — ZET-0072 A04 complete: hosted Lean run 47694396912 and Lake build passed; seven audited declarations, standard axioms only, one repair. Full substitution bridge and sharpness remain informal. A05 ready, lifecycle 2/5 unchanged. Closure CI unverified.
