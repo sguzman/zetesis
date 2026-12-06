@@ -1,0 +1,3 @@
+# Handoff
+
+Read root AGENTS.md, STATUS.md, docs/ITERATION.md, then PROBLEM.md and campaign-a/{CAMPAIGN,MODEL,SOURCES,HANDOFF}.md, QUEUE.tsv and CLAIMS.tsv. Owner asked to map campaign and start with simple functions including exp. Architecture complete on 2026-12-06; A01 ready after explicit continuation; Medium recommended, owner controls model. Proposed budgets in CAMPAIGN.md accepted by continuation unless owner changes them. No execution/proof verification yet; intake remains 1/5. No publication; leave ZET-0081 parked. Each batch update queue, claims, log, status and relevant milestone evidence; check CI and stop at A08. No unbounded work or new campaign.

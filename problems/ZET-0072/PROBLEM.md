@@ -1,11 +1,11 @@
 # ZET-0072 — Arithmetic of Iterated Taylor Coefficients
 
-- Status: paused (parked candidate).
+- Status: formalizing (Campaign A architecture; A01 ready on continuation).
 - Field: Number theory · Formal power series.
-- Owner authorization: historical excavation and curated intake only, 2026-12-03 local date; no research execution authorized.
+- Owner authorization: historical intake 2026-12-03; owner resumed and authorized campaign mapping 2026-12-06.
 - Source: H04, H08, H11, H25; [excavation ledger](../../audit/2026-12-03-historical-excavation/CONSOLIDATION.tsv), [candidate comparison](../../audit/2026-12-03-historical-excavation/CANDIDATE-COMPARISON.md).
-- Next action: none until explicitly resumed.
-- Research budget: none authorized.
+- Next action: A01 after explicit continuation; see [Campaign A](campaign-a/CAMPAIGN.md).
+- Research budget: proposed bounded CPU-only defaults in Campaign A; no experiments executed yet.
 
 ## Original motivation and provenance
 
@@ -34,3 +34,9 @@ If resumed, choose a small degree and iterate bound, derive denominator bounds a
 ## Disposition
 
 Intake complete (1/5 milestones); all subsequent milestones parked. No implementation or external publication authorized. No obligation to resume.
+
+## 2026-12-06 — Owner's recalled intuition and expanded scope
+
+> i was doing somethign where i would decompose real functions like exp into itss taylor sums i think. and then i would study the coefficients of the terms. then i was trying to generalize composing or iterationg the function a set number of times and then see what that meant for rthe coefficient. i suspected that it was mostly a scalar value byu which they icnreased but i never proved it. althought im doubtful now that that would work
+
+Owner requested simple functions including exp and asked about known and feasible closed forms for every coefficient. Expand the question to exact coefficient dynamics and closed-form complexity while preserving denominator/valuation work. Fixed-point series and nonzero-constant analytic functions are distinct regimes. Earlier sections describe historical intake, not current authorization. [Campaign A](campaign-a/CAMPAIGN.md), [initial literature](campaign-a/SOURCES.md). No novelty claimed; architecture only, intake 1/5.

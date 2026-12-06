@@ -1,0 +1,9 @@
+id	kind	statement	status
+Q01	question	Compact exact expressions in n and k for selected function families	open
+B01	known baseline	Fixed-point substitution matrices encode integer iterates	pending independent verification
+B02	known baseline	Unit multiplier gives polynomial coefficient dependence on n	pending independent verification
+H01	candidate bound	First nonlinear degree r implies degree bound floor((k-1)/(r-1))	pending proof
+B03	baseline derivation	Moving-center analytic jet composition is finite at fixed degree	pending independent verification
+B04	baseline derivation	Unshifted exp linear coefficient is product of positive orbit values	pending independent verification
+Q02	question	Sharper denominator and prime valuation laws for selected families	open
+Q03	question	Compact formulas or computational gains beyond known baselines	open
