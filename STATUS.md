@@ -1,6 +1,18 @@
 # Project state
 
-Last updated: 2026-12-04.
+Last updated: 2026-12-06.
+
+## Current snapshot
+
+- Registry: 80 problems, 78 paused, 2 concluded, 0 active. ZET-0014 and ZET-0071 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- All 80 problem directories contain PROBLEM.md, LOG.md and PROGRESS.tsv, verified against the remote tree on 2026-12-06.
+- Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0080 have no PUBLIC.md. Do not publish them without recorded owner approval.
+- Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
+- Next authorized research action: none. Await explicit owner selection or authorization of a bounded campaign. No new topic or publication is authorized by this maintenance audit.
+
+## Historical record
+
+The sections below preserve dated campaign and bootstrap snapshots. Their counts, pending checks and next-action fields describe the state at the time of writing; use the current snapshot and canonical registry for present state.
 
 ## Scope
 
