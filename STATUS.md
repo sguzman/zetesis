@@ -292,3 +292,5 @@ Owner authorized mapping exact integer-iterate coefficients, starting with simpl
 2026-12-06 — A05 formulas and Newton-basis Rust tests staged; six families, signed inverse relation for expm1/log1p, tangent through degree seven. Hosted CI pending; no new verified result claimed. A05 remains ready.
 
 2026-12-06 — ZET-0072 A05 complete: hosted run 47696707555 passed 7 tests, 1326 additional scalar comparisons, 26 inverse-vector comparisons, 39 tangent checks. Owner confirmed direction. A06 ready; lifecycle 2/5 unchanged. Closure CI unverified.
+
+2026-12-06 — A06 moving-center symbolic formulas staged, exp low-degree orbit expressions, cos derivative cycle and translation control. Exact rational specialization and bounded actual-orbit approximate tests added to pinned Rust crate. Hosted verification pending; A06 remains ready.

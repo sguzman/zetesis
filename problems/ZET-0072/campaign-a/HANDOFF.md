@@ -19,3 +19,5 @@ Read root AGENTS.md, STATUS.md, docs/ITERATION.md, then PROBLEM.md and campaign-
 2026-12-06 — A05 formulas and Newton-basis Rust tests staged; six families, signed inverse relation for expm1/log1p, tangent through degree seven. Hosted CI pending; no new verified result claimed. A05 remains ready.
 
 2026-12-06: A05 complete; hosted 7/7 tests passed, new 1326 coefficient comparisons, 26 inverse-vector checks and 39 tangent fixtures. Owner confirmed result direction. A06 ready: moving-center exp/cos symbolic jets and bounded independent verification; do not evaluate large towers. See CAMPAIGN.md budget. Lifecycle 2/5 unchanged; closure CI pending.
+
+2026-12-06 — A06 moving-center symbolic formulas staged, exp low-degree orbit expressions, cos derivative cycle and translation control. Exact rational specialization and bounded actual-orbit approximate tests added to pinned Rust crate. Hosted verification pending; A06 remains ready.

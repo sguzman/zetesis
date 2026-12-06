@@ -76,3 +76,104 @@ fn a05_tan_low(){
     let b=newton(&family("tan",7));
     for n in 0..=12{let v=eval_newton(&b,n);assert_eq!(v[3],q(n,3));assert_eq!(v[5],q(5*n*n-n,30));assert_eq!(v[7],q(n*(175*n*n-84*n+11),1890));}
 }
+
+
+// A06: moving-center Taylor jets, with exact rational specializations
+// of symbolic orbit derivative parameters. These are not actual exp/cos values.
+#[cfg(test)]
+mod a06 {
+    use super::*;
+    fn binom(n:usize,k:usize)->BigInt {
+        if k>n{return BigInt::zero()}
+        (0..k).fold(BigInt::one(),|v,j|v*BigInt::from(n-j)/BigInt::from(j+1))
+    }
+    // Independent derivative Bell recurrence, using exponential normalization.
+    fn bell_update(outer:&Poly,inner:&Poly)->Poly {
+        let d=inner.len()-1;
+        let mut b=vec![zero(d);d+1];b[0][0]=Q::one();
+        for k in 1..=d {
+            for m in 1..=k {
+                let mut total=Q::zero();
+                for j in 1..=k-m+1 {
+                    total+=Q::from_integer(binom(k-1,j-1))*&inner[j]*&b[k-j][m-1];
+                }
+                b[k][m]=total;
+            }
+        }
+        let mut out=zero(d);
+        for k in 1..=d {for m in 1..=k {out[k]+=&outer[m]*&b[k][m];}}
+        out
+    }
+    fn derivatives_to_ordinary(v:&Poly)->Poly {
+        v.iter().enumerate().map(|(k,x)|x/Q::from_integer(fact(k))).collect()
+    }
+    #[test]
+    fn moving_center_specializations(){
+        let d=8;let mut count=0;
+        for sample in 0..3 {
+            for mode in ["exp","cos","translation"] {
+                let mut g=id(d);let mut derivatives=id(d);
+                let mut p=Q::one();let mut sum=Q::zero();let mut sumsq=Q::zero();let mut pairs=Q::zero();
+                for n in 0..=5 {
+                    let ordinary=derivatives_to_ordinary(&derivatives);
+                    assert_eq!(ordinary,g);count+=d+1;
+                    if mode=="exp" {
+                        assert_eq!(g[1],p);
+                        assert_eq!(g[2],&p*&sum/q(2,1));
+                        assert_eq!(g[3],&p*(&sumsq+q(3,1)*&pairs)/q(6,1));
+                    }
+                    if mode=="translation"{assert_eq!(g,id(d));}
+                    if n==5{break}
+                    let c=q((sample+n+2) as i64,(n+1) as i64);
+                    let s=q((sample as i64)-(n as i64),3);
+                    let mut outer=zero(d);
+                    for m in 1..=d{
+                        outer[m]=match mode{
+                            "exp"=>c.clone(),
+                            "cos"=>match m%4{0=>c.clone(),1=>-s.clone(),2=>-c.clone(),_=>s.clone()},
+                            _=>if m==1{Q::one()}else{Q::zero()}
+                        };
+                    }
+                    // p, sum, sumsq and pairs refer to P_n and P_0..P_(n-1).
+                    if mode=="exp"{
+                        pairs+=&sum*&p;sumsq+=&p*&p;sum+=&p;p*=&c;
+                    }
+                    g=compose(&derivatives_to_ordinary(&outer),&g);
+                    derivatives=bell_update(&outer,&derivatives);
+                }
+            }
+        }
+        assert_eq!(count,486);
+    }
+    // Actual orbit values in safe floating-point domains; compare independent
+    // first/second/third derivative recurrence against Taylor composition.
+    #[test]
+    fn actual_small_orbits(){
+        for mode in ["exp","cos","translation"]{
+            let mut c=0f64;let mut g=[0f64,1.,0.,0.];
+            let (mut u,mut v,mut w)=(1f64,0f64,0f64);
+            let limit=if mode=="exp"{3}else{5};
+            for _ in 0..limit{
+                let (next,a,b,h)=match mode{
+                    "exp"=>{let e=c.exp();(e,e,e,e)},
+                    "cos"=>(c.cos(),-c.sin(),-c.cos(),c.sin()),
+                    _=>(c+1.,1.,0.,0.)
+                };
+                let mut out=[0f64;4];
+                let mut power=[1f64,0.,0.,0.];
+                for coef in [0.,a,b/2.,h/6.]{
+                    for k in 0..4{out[k]+=coef*power[k];}
+                    let mut t=[0f64;4];
+                    for i in 0..4{for j in 0..4-i{t[i+j]+=power[i]*g[j];}}
+                    power=t;
+                }
+                (u,v,w)=(a*u,b*u*u+a*v,h*u*u*u+3.*b*u*v+a*w);
+                for (x,y) in [(out[1],u),(out[2],v/2.),(out[3],w/6.)]{
+                    assert!(x.is_finite()&&y.is_finite());
+                    assert!((x-y).abs()<=1e-12*(1.+x.abs().max(y.abs())));
+                }
+                g=out;c=next;
+            }
+        }
+    }
+}
