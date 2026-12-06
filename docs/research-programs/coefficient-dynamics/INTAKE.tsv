@@ -1,0 +1,37 @@
+selection_id	selected_title	selected_description	primary_problem	disposition
+1	Fractional function iteration	Extend coefficient formulas to half an iteration, irrational iteration counts and continuous iteration.	ZET-0005	existing entry extension; parked
+2	Inverse function coefficients	Find structural relationships between the coefficients of a function and its inverse.	ZET-0072	existing entry extension; parked
+3	Multivariate function iteration	Generalize our substitution matrices to functions of multiple variables.	ZET-0072	existing entry extension; parked
+4	Asymptotic coefficient growth	Investigate what happens as both coefficient index and iteration count approach infinity.	ZET-0072	existing entry extension; parked
+5	Singularity evolution	Determine how singularities and convergence radii evolve under repeated composition.	ZET-0082	new parked entry
+6	Function iteration classification	Classify functions according to whether their coefficient dynamics are polynomial, exponential, periodic or more complicated.	ZET-0072	existing entry extension; parked
+7	Collatz coefficient dynamics	Represent Collatz using suitable analytic, discrete or 2-adic bases and study its iterates through coefficients.	ZET-0006	existing entry extension; parked
+8	Prime factorization dynamics	Encode integer transformations in coefficient spaces and investigate whether factorization becomes easier.	ZET-0071	existing entry extension; parked
+9	Arithmetic function iteration	Investigate repeated application of Euler's totient, divisor sums and other arithmetic functions.	ZET-0083	new parked entry
+10	Modular coefficient dynamics	Reduce iterated coefficients modulo primes and investigate periodicity and congruences.	ZET-0072	existing entry extension; parked
+11	Integer sequence transformations	Represent sequences using generating functions and derive formulas for repeated sequence transformations.	ZET-0074	existing entry extension; parked
+12	Diophantine equation transformations	Study whether coefficient representations simplify families of integer equations.	ZET-0084	new parked entry
+13	Coefficient signatures of chaos	Investigate whether coefficients of logistic-map iterates reveal chaotic behavior.	ZET-0085	new parked entry
+14	Attractor reconstruction	Attempt to recover attractors from the coefficient dynamics of a nonlinear system.	ZET-0085	new parked entry
+15	Periodic orbit detection	Find periodic points and cycles using substitution matrices or coefficient identities.	ZET-0085	new parked entry
+16	Bifurcation prediction	Study whether coefficient changes reveal upcoming transitions between stable and unstable behavior.	ZET-0085	new parked entry
+17	Nonlinear differential equations	Transform differential equations into coefficient systems and investigate exact or approximate solutions.	ZET-0086	new parked entry
+18	Fractal generation	Study iterated fractal-generating functions through polynomial, complex or geometric coefficients.	ZET-0085	new parked entry
+19	Cellular automata coefficients	Represent cellular automata as Boolean polynomials and investigate long-term evolution.	ZET-0087	new parked entry
+20	Graph transformation dynamics	Encode graphs algebraically and study repeated graph transformations.	ZET-0089	new parked entry
+21	Recursive program analysis	Represent recursive computations as coefficient transformations to investigate their complexity.	ZET-0088	new parked entry
+22	Combinator iteration	Study repeated applications of combinators through tree, word or generating-function representations.	ZET-0088	new parked entry
+23	String rewriting dynamics	Represent rewriting systems through word-count coefficients and investigate their long-term behavior.	ZET-0087	new parked entry
+24	Repeated algorithm acceleration	Identify algorithms whose repeated execution can be replaced by directly evaluating a coefficient representation.	ZET-0090	new parked entry
+25	Branching processes	Calculate population distributions, extinction probabilities and moments through generating-function iteration.	ZET-0091	new parked entry
+26	Nonlinear probability evolution	Represent evolving probability distributions by moments or orthogonal polynomial coefficients.	ZET-0091	new parked entry
+27	Fluid dynamics coefficients	Investigate nonlinear interactions between Fourier or spectral modes in fluid equations.	ZET-0092	new parked entry
+28	Physical simulation acceleration	Replace repeated numerical simulation steps with reusable coefficient-evolution operators.	ZET-0092	new parked entry
+29	Neural network layer composition	Study how polynomial or spectral representations evolve through repeated neural network layers.	ZET-0093	new parked entry
+30	Nonlinear optimization dynamics	Represent gradient-descent update maps in coefficient space and investigate convergence and stability.	ZET-0094	new parked entry
+31	Automatic optimal basis discovery	Find the representation that makes a particular mathematical operation simplest or cheapest.	ZET-0025	existing entry extension; parked
+32	Universal operation linearization	Investigate conditions under which nonlinear operations admit useful linear representations.	ZET-0028	existing entry extension; parked
+33	Coefficient-space invariants	Discover quantities preserved by repeated operations even when the original objects change dramatically.	ZET-0095	new parked entry
+34	Coefficient compression	Determine whether entire families of coefficients can be reconstructed from small subsets or compact formulas.	ZET-0096	new parked entry
+35	Automatic closed-form discovery	Build a system that computes exact coefficient data, discovers candidate formulas and attempts to prove them.	ZET-0097	new parked entry
+36	Inverse coefficient engineering	Start with desired coefficient dynamics and construct functions or operations that exhibit them.	ZET-0098	new parked entry

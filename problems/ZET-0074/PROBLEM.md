@@ -34,3 +34,11 @@ If resumed, establish an exact finite-prefix reconstruction baseline for bounded
 ## Disposition
 
 Intake complete (1/5 milestones); all subsequent milestones parked. No implementation or external publication authorized. No obligation to resume.
+
+## Coefficient dynamics program intake — 2026-12-06
+
+Owner approved preserving these selected directions as future tracks of this existing problem, not resuming it or authorizing a campaign. Existing status, milestones and completed evidence remain unchanged.
+
+- 11. Integer sequence transformations — Represent sequences using generating functions and derive formulas for repeated sequence transformations.
+
+Related: [ZET-0083](../ZET-0083/PROBLEM.md), [ZET-0091](../ZET-0091/PROBLEM.md), [ZET-0096](../ZET-0096/PROBLEM.md), [ZET-0097](../ZET-0097/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.

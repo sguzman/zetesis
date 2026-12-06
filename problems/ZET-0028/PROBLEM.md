@@ -32,3 +32,11 @@ Start with deterministic finite states, then countable states and a measurable c
 ## Disposition
 
 Intake complete, 1/5. Formalization, investigation, verification and conclusion not begun. Parked indefinitely. No website publication of this draft without explicit approval.
+
+## Coefficient dynamics program intake — 2026-12-06
+
+Owner approved preserving these selected directions as future tracks of this existing problem, not resuming it or authorizing a campaign. Existing status, milestones and completed evidence remain unchanged.
+
+- 32. Universal operation linearization — Investigate conditions under which nonlinear operations admit useful linear representations.
+
+Related: [ZET-0025](../ZET-0025/PROBLEM.md), [ZET-0072](../ZET-0072/PROBLEM.md), [ZET-0090](../ZET-0090/PROBLEM.md), [ZET-0095](../ZET-0095/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.

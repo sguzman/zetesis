@@ -32,3 +32,11 @@ Choose a restricted function class and compare monomials, orthogonal polynomials
 ## Disposition
 
 Intake complete, 1/5. Formalization, investigation, verification and conclusion not begun. Parked indefinitely. No website publication of this draft without explicit approval.
+
+## Coefficient dynamics program intake — 2026-12-06
+
+Owner approved preserving these selected directions as future tracks of this existing problem, not resuming it or authorizing a campaign. Existing status, milestones and completed evidence remain unchanged.
+
+- 31. Automatic optimal basis discovery — Find the representation that makes a particular mathematical operation simplest or cheapest.
+
+Related: [ZET-0028](../ZET-0028/PROBLEM.md), [ZET-0095](../ZET-0095/PROBLEM.md), [ZET-0096](../ZET-0096/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.

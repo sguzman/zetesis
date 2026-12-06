@@ -42,3 +42,11 @@ If resumed, confirm the intended question and scope, audit the literature, and a
 ## Progress and disposition
 
 Historical intake complete (1/5 milestones). Formalization, investigation, verification and conclusion not started. Parked indefinitely; no obligation to resume.
+
+## Coefficient dynamics program intake — 2026-12-06
+
+Owner approved preserving these selected directions as future tracks of this existing problem, not resuming it or authorizing a campaign. Existing status, milestones and completed evidence remain unchanged.
+
+- 1. Fractional function iteration — Extend coefficient formulas to half an iteration, irrational iteration counts and continuous iteration.
+
+Related: [ZET-0072](../ZET-0072/PROBLEM.md), [ZET-0011](../ZET-0011/PROBLEM.md), [ZET-0098](../ZET-0098/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.

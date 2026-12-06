@@ -58,3 +58,15 @@ A07 complete: factorial denominator bound and bounded arithmetic/cost evidence a
 ## Final disposition
 
 Campaign A concluded 2026-12-06, all eight packages complete; five lifecycle milestones met for the bounded campaign. [Final report](campaign-a/REPORT.md) and [claim ledger](campaign-a/CLAIMS.tsv) distinguish checked results, informal derivations and open questions. No new campaign or publication authorized.
+
+## Coefficient dynamics program intake — 2026-12-06
+
+Owner approved preserving these selected directions as future tracks of this existing problem, not resuming it or authorizing a campaign. Existing status, milestones and completed evidence remain unchanged.
+
+- 2. Inverse function coefficients — Find structural relationships between the coefficients of a function and its inverse.
+- 3. Multivariate function iteration — Generalize our substitution matrices to functions of multiple variables.
+- 4. Asymptotic coefficient growth — Investigate what happens as both coefficient index and iteration count approach infinity.
+- 6. Function iteration classification — Classify functions according to whether their coefficient dynamics are polynomial, exponential, periodic or more complicated.
+- 10. Modular coefficient dynamics — Reduce iterated coefficients modulo primes and investigate periodicity and congruences.
+
+Related: [ZET-0002](../ZET-0002/PROBLEM.md), [ZET-0005](../ZET-0005/PROBLEM.md), [ZET-0025](../ZET-0025/PROBLEM.md), [ZET-0028](../ZET-0028/PROBLEM.md), [ZET-0082](../ZET-0082/PROBLEM.md), [ZET-0085](../ZET-0085/PROBLEM.md), [ZET-0097](../ZET-0097/PROBLEM.md), [ZET-0098](../ZET-0098/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.

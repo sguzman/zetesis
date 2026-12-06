@@ -95,3 +95,11 @@ D05 complete: six fixed maps on fourteen products, twelve certified minors, exac
 
 ## Campaign D conclusion
 [Final synthesis](campaign-d/REPORT.md), [evidence index](campaign-d/EVIDENCE.tsv), [fixture audit](campaign-d/FIXTURE-EVIDENCE.tsv). Six packages complete; 28 audited Lean declarations, four Rust tests, twelve certified modular minors, six exact rational ranks. One-hot residues achieve full finite row rank with half the materialized bits of the quadratic maps, not evidence of transferable factor prediction or efficiency. All five lifecycle milestones complete. Original question remains open. Stop; no automatic Campaign E.
+
+## Coefficient dynamics program intake — 2026-12-06
+
+Owner approved preserving these selected directions as future tracks of this existing problem, not resuming it or authorizing a campaign. Existing status, milestones and completed evidence remain unchanged.
+
+- 8. Prime factorization dynamics — Encode integer transformations in coefficient spaces and investigate whether factorization becomes easier.
+
+Related: [ZET-0083](../ZET-0083/PROBLEM.md), [ZET-0096](../ZET-0096/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.

@@ -45,3 +45,11 @@ Historical intake complete (1/5 milestones). Formalization, investigation, verif
 - N010: a kernel or operator representing collatz evolution
 
 This is directly within the existing problem, not a new investigation. For the absorbing Collatz map T, the transition kernel is K(m,A)=1_A(T(m)) on N, or K(m,n)=1 if n=T(m), 0 otherwise, relative to counting measure. Uφ(m)=∑_n K(m,n)φ(n)=φ(T(m)); n-step evolution and stopping-time survival sums are already the proposed subject. See [ZET-0028](../ZET-0028/PROBLEM.md) for the general construction. No Collatz proof or computational advantage follows simply by expressing the iteration as a kernel. Remains parked; milestone unchanged.
+
+## Coefficient dynamics program intake — 2026-12-06
+
+Owner approved preserving these selected directions as future tracks of this existing problem, not resuming it or authorizing a campaign. Existing status, milestones and completed evidence remain unchanged.
+
+- 7. Collatz coefficient dynamics — Represent Collatz using suitable analytic, discrete or 2-adic bases and study its iterates through coefficients.
+
+Related: [ZET-0028](../ZET-0028/PROBLEM.md), [ZET-0072](../ZET-0072/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.
