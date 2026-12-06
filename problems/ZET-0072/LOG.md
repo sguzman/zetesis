@@ -29,3 +29,5 @@
 2026-12-06 — A07 factorial denominator bound and integral Newton basis documented informally; 7488 valuation rows and 30 cost benchmark rows staged in Rust. Targeted source orientation, primary congruence theorem not checked. Hosted verification pending; A07 stays ready.
 
 2026-12-06 — A07 complete. Hosted run 47699374507 passed 10 tests, 7488 valuation rows and 30 benchmark cases. Artifact hashes verified; median n=64 direct/Newton evaluation ratio 388.331 (122.627 including setup). Single-run results. A08 ready.
+
+2026-12-06 — A08 concluded Campaign A. Final report and claims audit archived; all eight packages complete, lifecycle 5/5 for bounded campaign. A07 closure structural/Pages CI passed. Open questions and limits retained. No further research or publication authorized. Final closure CI pending.

@@ -17,3 +17,7 @@ CPU only. Exact rational fixed-point coefficients through degree 16 and n=0..12;
 ## Stop
 
 Complete A01–A08 once each, allowing bounded repair; stop with evidence or limitations. No automatic fractional-iteration, multivariate, or further campaigns. No new results asserted by this architecture.
+
+## Final disposition
+
+A01–A08 concluded 2026-12-06. See [REPORT.md](REPORT.md). No further campaign authorized.

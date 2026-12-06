@@ -1,12 +1,12 @@
 id	kind	statement	status
-Q01	question	Compact exact expressions in n and k for selected function families	open
-B01	known baseline	Fixed-point substitution matrices encode integer iterates	literature baseline; formal check pending
-B02	known baseline	Unit multiplier gives polynomial coefficient dependence on n	literature baseline; formal check pending
+Q01	question	Compact exact expressions in n and k for selected function families	finite Newton and orbit-dependent formulas obtained; elementary all-k question open
+B01	known baseline	Fixed-point substitution matrices encode integer iterates	literature baseline; finite matrix core checked A04, full substitution bridge informal
+B02	known baseline	Unit multiplier gives polynomial coefficient dependence on n	literature baseline; finite matrix core checked A04, full substitution bridge informal
 H01	candidate bound	First nonlinear degree r implies degree bound floor((k-1)/(r-1))	informal derivation with checked support and binomial core; substitution bridge not formalized
-B03	baseline derivation	Moving-center analytic jet composition is finite at fixed degree	pending independent verification
-B04	baseline derivation	Unshifted exp linear coefficient is product of positive orbit values	pending independent verification
-Q02	question	Sharper denominator and prime valuation laws for selected families	open
-Q03	question	Compact formulas or computational gains beyond known baselines	open
+B03	baseline derivation	Moving-center analytic jet composition is finite at fixed degree	informal derivation; bounded rational specialization checks A06 passed
+B04	baseline derivation	Unshifted exp linear coefficient is product of positive orbit values	informal derivation; bounded rational parameter checks A06 passed
+Q02	question	Sharper denominator and prime valuation laws for selected families	factorial upper bound derived and checked finitely; sharp laws open
+Q03	question	Compact formulas or computational gains beyond known baselines	bounded speedup vs direct composition measured; novelty and optimality open
 B05	informal derivation	Affine monomial and Mobius integer-iterate controls	derived in A02; Lean pending
 B06	informal derivation	Sine coefficients at degrees 3 5 7 are explicit polynomials in n	derived and 39 finite exact comparisons passed; Lean pending
 E01	computational evidence	Ten fixed-point families agree by two exact iteration algorithms for n=0..12 and k=0..16	2210/2210 hosted comparisons passed; see results/A03.md
@@ -14,3 +14,4 @@ E02	formal proof	Finite rational coefficient-action support cutoff and matrix bi
 E03	computational evidence	Newton basis matches direct iteration for six tangent-to-identity families; expm1/log1p signed inverse relation; tangent low-degree formulas	1326 scalar comparisons 26 vector equalities and 39 tangent checks passed hosted run 47696707555; see results/A05.md
 E04	computational evidence	Moving-center ordinary jets and Bell derivative recurrence agree on rational parameter specializations; low-order exp formulas and safe actual orbit approximations checked	486 exact comparisons 54 exp formula checks and 39 approximate checks passed hosted run 47697655991; see results/A06.md
 E05	computational evidence	Factorial denominator bound and three-method benchmark agreement	7488 valuation rows zero violations; 30 benchmark cases passed; see results/A07.md
+B07	informal derivation	Integer exponential coefficients are closed under integer iteration; reduced denominators divide k!	A07 informal proof and finite evidence; no Lean proof or novelty claim

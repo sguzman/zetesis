@@ -4,11 +4,11 @@ Last updated: 2026-12-06.
 
 ## Current snapshot
 
-- Registry: 81 problems, 78 paused, 2 concluded, 1 formalizing (ZET-0072). ZET-0014 and ZET-0071 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- Registry: 81 problems, 78 paused, 3 concluded, 0 active. ZET-0014, ZET-0071 and ZET-0072 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
 - All original 80 problem directories contained required files at the 2026-12-06 audit; ZET-0081 adds the same three required files in this intake.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0081 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0072 Campaign A08; A07 arithmetic and cost survey complete. ZET-0081 remains parked; no new website publication approved.
+- Next authorized action: none; ZET-0072 Campaign A concluded. Await explicit owner authorization. ZET-0081 remains parked; no new website publication approved.
 
 ## Historical record
 
@@ -300,3 +300,5 @@ Owner authorized mapping exact integer-iterate coefficients, starting with simpl
 2026-12-06 — A07 factorial denominator bound and integral Newton basis documented informally; 7488 valuation rows and 30 cost benchmark rows staged in Rust. Targeted source orientation, primary congruence theorem not checked. Hosted verification pending; A07 stays ready.
 
 2026-12-06 — ZET-0072 A07 complete: 10 tests, 7488 valuation rows, 30 benchmark cases, hashes verified and summary archived. A08 ready; closure CI unverified.
+
+2026-12-06 — ZET-0072 A08 concluded: all eight packages complete; final report and claims audit archived, lifecycle 5/5 for bounded campaign. Prior structural and Pages CI passed. Final closure CI pending. Registry 81: 78 paused, 3 concluded, zero active. No publication or next campaign authorized.

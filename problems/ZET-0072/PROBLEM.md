@@ -1,11 +1,11 @@
 # ZET-0072 — Arithmetic of Iterated Taylor Coefficients
 
-- Status: formalizing (Campaign A architecture; A08 ready).
+- Status: concluded (Campaign A complete; original broader questions remain open).
 - Field: Number theory · Formal power series.
 - Owner authorization: historical intake 2026-12-03; owner resumed and authorized campaign mapping 2026-12-06.
 - Source: H04, H08, H11, H25; [excavation ledger](../../audit/2026-12-03-historical-excavation/CONSOLIDATION.tsv), [candidate comparison](../../audit/2026-12-03-historical-excavation/CANDIDATE-COMPARISON.md).
-- Next action: A08 on continuation; see [Campaign A](campaign-a/CAMPAIGN.md).
-- Research budget: proposed bounded CPU-only defaults in Campaign A; no experiments executed yet.
+- Next action: none; await explicit owner authorization. [Final report](campaign-a/REPORT.md).
+- Research budget: bounded CPU-only Campaign A completed; no further budget authorized.
 
 ## Original motivation and provenance
 
@@ -25,7 +25,7 @@ Agent-proposed reconstruction, not a claim that the owner specified these exact 
 
 Truncation modulo x^{d+1} is compatible with composition for zero-constant-term series. Factorial denominators of sine alone do not establish sharp bounds for iterates. Cosine compositions need separate treatment because their constant terms are nonzero. This asks about arithmetic of coefficients, not fractional iteration or operation-rank transfer (ZET-0002/0005).
 
-No novelty claim, literature audit, executed experiment, independently verified theorem or checked formal proof is asserted. Historical scratch cells are not verified results.
+At historical intake, no novelty claim, literature audit, experiment or checked proof was asserted. Historical scratch cells are not verified results.
 
 ## Possible first bounded task (not authorized)
 
@@ -33,24 +33,28 @@ If resumed, choose a small degree and iterate bound, derive denominator bounds a
 
 ## Disposition
 
-Intake complete (1/5 milestones); all subsequent milestones parked. No implementation or external publication authorized. No obligation to resume.
+Historical intake disposition: intake complete (1/5 milestones), subsequent milestones then parked. External publication remains unauthorized. No obligation to resume.
 
 ## 2026-12-06 — Owner's recalled intuition and expanded scope
 
 > i was doing somethign where i would decompose real functions like exp into itss taylor sums i think. and then i would study the coefficients of the terms. then i was trying to generalize composing or iterationg the function a set number of times and then see what that meant for rthe coefficient. i suspected that it was mostly a scalar value byu which they icnreased but i never proved it. althought im doubtful now that that would work
 
-Owner requested simple functions including exp and asked about known and feasible closed forms for every coefficient. Expand the question to exact coefficient dynamics and closed-form complexity while preserving denominator/valuation work. Fixed-point series and nonzero-constant analytic functions are distinct regimes. Earlier sections describe historical intake, not current authorization. [Campaign A](campaign-a/CAMPAIGN.md), [initial literature](campaign-a/SOURCES.md). No novelty claimed; architecture only, intake 1/5.
+Owner requested simple functions including exp and asked about known and feasible closed forms for every coefficient. Expand the question to exact coefficient dynamics and closed-form complexity while preserving denominator/valuation work. Fixed-point series and nonzero-constant analytic functions are distinct regimes. Earlier sections describe historical intake, not current authorization. [Campaign A](campaign-a/CAMPAIGN.md), [initial literature](campaign-a/SOURCES.md). No novelty claimed at architecture stage.
 
-A01 complete: formalization milestone met by frozen model and bounded source audit. A08 ready; no proof or experiment completed.
+A01 complete: formalization milestone met by frozen model and bounded source audit. At A01 exit no proof or experiment completed.
 
-A02: elementary controls, sine formulas and exact fixtures archived; see campaign-a/results/A02.md. A08 ready.
+A02: elementary controls, sine formulas and exact fixtures archived; see campaign-a/results/A02.md.
 
 A03 complete: exact coefficient engine and verified finite evidence, see campaign-a/results/A03.md.
 
-A04 complete: seven audited Lean declarations, with scope limits recorded in campaign-a/results/A04.md. A08 ready.
+A04 complete: seven audited Lean declarations, with scope limits recorded in campaign-a/results/A04.md.
 
-A05 complete: family coefficient formulas and bounded exact comparisons verified; see campaign-a/results/A05.md. A08 ready.
+A05 complete: family coefficient formulas and bounded exact comparisons verified; see campaign-a/results/A05.md.
 
-A06 complete: moving-center coefficient derivations and bounded verification archived in campaign-a/results/A06.md. A08 ready.
+A06 complete: moving-center coefficient derivations and bounded verification archived in campaign-a/results/A06.md.
 
-A07 complete: factorial denominator bound and bounded arithmetic/cost evidence archived; see campaign-a/results/A07.md. A08 ready.
+A07 complete: factorial denominator bound and bounded arithmetic/cost evidence archived; see campaign-a/results/A07.md.
+
+## Final disposition
+
+Campaign A concluded 2026-12-06, all eight packages complete; five lifecycle milestones met for the bounded campaign. [Final report](campaign-a/REPORT.md) and [claim ledger](campaign-a/CLAIMS.tsv) distinguish checked results, informal derivations and open questions. No new campaign or publication authorized.
