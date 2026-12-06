@@ -7,3 +7,5 @@ Read root AGENTS.md, STATUS.md, docs/ITERATION.md, then PROBLEM.md and campaign-
 2026-12-06: A02 complete; see results/A02.md, TEST-VECTORS.tsv, check-a02.js. A03 ready: Rust exact arithmetic implementation and independent substitution-matrix engine. No local Node or Lean run; JS isolate cross-check passed. Milestone 2/5 unchanged.
 
 2026-12-06 — ZET-0072 A03 implementation staged: exact rational Horner composition and matrix powering, ten families, fixture tests and hosted workflow. No local Rust available; hosted tests and generated Cargo.lock pending. A03 remains ready until results verified; do not advance A04.
+
+2026-12-06: A03 complete; hosted checks passed, artifact hash verified, lockfile archived. A04 ready: bounded Lean proof of unit multiplier degree bound and nonunit resonance. Lifecycle 2/5 unchanged.

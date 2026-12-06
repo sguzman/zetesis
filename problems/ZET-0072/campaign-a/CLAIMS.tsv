@@ -9,3 +9,4 @@ Q02	question	Sharper denominator and prime valuation laws for selected families	
 Q03	question	Compact formulas or computational gains beyond known baselines	open
 B05	informal derivation	Affine monomial and Mobius integer-iterate controls	derived in A02; Lean pending
 B06	informal derivation	Sine coefficients at degrees 3 5 7 are explicit polynomials in n	derived and 39 finite exact comparisons passed; Lean pending
+E01	computational evidence	Ten fixed-point families agree by two exact iteration algorithms for n=0..12 and k=0..16	2210/2210 hosted comparisons passed; see results/A03.md
