@@ -4,11 +4,11 @@ Last updated: 2026-12-06.
 
 ## Current snapshot
 
-- Registry: 80 problems, 78 paused, 2 concluded, 0 active. ZET-0014 and ZET-0071 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
-- All 80 problem directories contain PROBLEM.md, LOG.md and PROGRESS.tsv, verified against the remote tree on 2026-12-06.
-- Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0080 have no PUBLIC.md. Do not publish them without recorded owner approval.
+- Registry: 81 problems, 79 paused, 2 concluded, 0 active. ZET-0014 and ZET-0071 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- All original 80 problem directories contained required files at the 2026-12-06 audit; ZET-0081 adds the same three required files in this intake.
+- Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0081 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized research action: none. Await explicit owner selection or authorization of a bounded campaign. No new topic or publication is authorized by this maintenance audit.
+- Next research interest: owner selected ZET-0072 (iterated Taylor coefficients) to work on after the ZET-0081 intake. Next step is scope and campaign setup; no research execution started. ZET-0081 remains parked; no new website publication approved.
 
 ## Historical record
 
@@ -266,3 +266,7 @@ Owner approved representation-first six-package campaign in High. Scope and hand
 
 ## 2026-12-04 — ZET-0071 Campaign D concluded
 All six packages complete, five lifecycle milestones complete. [Final synthesis](problems/ZET-0071/campaign-d/REPORT.md), evidence and fixture ledgers. 28 audited Lean declarations, 4 Rust tests, 12 independently checked minor certificates, exact finite ranks 11,12,14,14,6,14. One-hot residue geometry is a conditional mathematical research lead only; no transferable prediction, factoring speedup or universal impossibility established. Registry 80: 78 paused, 2 concluded, zero active. D05 archival CI passed; final closure structural/site CI pending at creation. A/B/C preserved, PUBLIC.md untouched, no automatic E or external publication. No human action required.
+
+## 2026-12-06 — ZET-0081 intake
+
+Registered Graph Structures on Real Spaces and Functions, preserved raw curiosity and distinct candidate models. Registry 81: 79 paused, 2 concluded, 0 active. ZET-0072 remains the next research interest; its scalar-growth conjecture is to be explicitly captured in campaign setup. No experiments, proofs, local checks, or website publication. Intake CI not yet verified.
