@@ -296,3 +296,5 @@ Owner authorized mapping exact integer-iterate coefficients, starting with simpl
 2026-12-06 — A06 moving-center symbolic formulas staged, exp low-degree orbit expressions, cos derivative cycle and translation control. Exact rational specialization and bounded actual-orbit approximate tests added to pinned Rust crate. Hosted verification pending; A06 remains ready.
 
 2026-12-06 — ZET-0072 A06 complete: hosted run 47697655991 passed 9 tests, 486 exact parameter comparisons, 54 exp formula checks, 39 approximate checks. A07 ready; lifecycle 2/5 unchanged. Closure CI unverified.
+
+2026-12-06 — A07 factorial denominator bound and integral Newton basis documented informally; 7488 valuation rows and 30 cost benchmark rows staged in Rust. Targeted source orientation, primary congruence theorem not checked. Hosted verification pending; A07 stays ready.

@@ -23,7 +23,7 @@ fn family(name:&str,d:usize)->Poly{let mut f=zero(d);match name{
 "tan"=>{for k in 1..=d{let mut s=if k==1{Q::one()}else{Q::zero()};for i in 1..k-1{s+=&f[i]*&f[k-1-i];}f[k]=s/q(k as i64,1);}},
 _=>panic!("unknown family")};f}
 fn check()->usize{let d=16;let mut count=0;println!("family\tn\tk\tnumerator\tdenominator");for name in FAMILIES{let f=family(name,d);let m=matrix(&f);let mut g=id(d);for n in 0..=12{let r=mpow(m.clone(),n);for k in 0..=d{assert_eq!(g[k],r[k][1],"{name} n={n} k={k}");println!("{name}\t{n}\t{k}\t{}\t{}",g[k].numer(),g[k].denom());count+=1;}if n<12{g=compose(&f,&g);}}}count}
-fn main(){assert_eq!(check(),2210);}
+fn main(){match std::env::args().nth(1).as_deref(){Some("arithmetic")=>arithmetic(),Some("cost")=>cost(),None=>assert_eq!(check(),2210),_=>panic!("unknown mode")}}
 #[cfg(test)]mod tests{use super::*;
 #[test]fn sine_fixtures(){let f=family("sin",7);let m=matrix(&f);let mut g=id(7);let fixtures=include_str!("../../TEST-VECTORS.tsv");let mut n=0;let mut count=0;for l in fixtures.lines().skip(1){let s:Vec<_>=l.split('\t').collect();assert_eq!(s[0],"sin");let target:usize=s[1].parse().unwrap();while n<target{g=compose(&f,&g);n+=1;}let k:usize=s[2].parse().unwrap();let (a,b)=s[3].split_once('/').unwrap();let want=Q::new(a.parse().unwrap(),b.parse().unwrap());assert_eq!(g[k],want);assert_eq!(mpow(m.clone(),n)[k][1],want);count+=1;}assert_eq!(count,39);}
 #[test]fn controls(){for n in 0usize..=12{let m=mpow(matrix(&family("mobius",16)),n);for k in 1..=16{assert_eq!(m[k][1],Q::from_integer(BigInt::from(n).pow((k-1) as u32)));}let m=mpow(matrix(&family("square",16)),n);for k in 0..=16{assert_eq!(m[k][1],q(if k==1usize<<n{1}else{0},1));}}}
@@ -177,3 +177,48 @@ mod a06 {
         }
     }
 }
+
+
+fn valuation(mut x:BigInt,p:u32)->usize{
+    assert!(!x.is_zero());let p=BigInt::from(p);let mut v=0;
+    while (&x % &p).is_zero(){x/=&p;v+=1;}v
+}
+fn arithmetic(){
+    let d=16;
+    println!("family\tn\tk\tprime\tdenominator_valuation\tfactorial_valuation\tslack");
+    for name in ["sin","tan","expm1","log1p","quadratic","mobius"]{
+        let f=family(name,d);let b=newton(&f);let mut g=id(d);
+        for n in 0..=12{
+            assert_eq!(g,eval_newton(&b,n));
+            for k in 1..=d{
+                let fac=fact(k);assert!((&fac%g[k].denom()).is_zero());
+                for prime in [2,3,5,7,11,13]{
+                    let v=valuation(g[k].denom().clone(),prime);
+                    let cap=valuation(fac.clone(),prime);
+                    assert!(v<=cap);
+                    println!("{name}\t{n}\t{k}\t{prime}\t{v}\t{cap}\t{}",cap-v);
+                }
+            }
+            if n<12{g=compose(&f,&g);}
+        }
+    }
+}
+fn cost(){
+    use std::time::Instant;
+    println!("family\tn\td\tcomposition_ns\tmatrix_ns\tnewton_setup_ns\tnewton_eval_ns\tmax_rational_bits");
+    for name in ["sin","tan","expm1","log1p","quadratic","mobius"]{
+        let d=16;let f=family(name,d);
+        let t=Instant::now();let b=newton(&f);let setup=t.elapsed().as_nanos();
+        let m=matrix(&f);
+        for n in [1,4,12,32,64]{
+            let t=Instant::now();let mut g=id(d);for _ in 0..n{g=compose(&f,&g);}let c=t.elapsed().as_nanos();
+            let t=Instant::now();let r=mpow(m.clone(),n);let mt=t.elapsed().as_nanos();
+            let t=Instant::now();let v=eval_newton(&b,n as i64);let nt=t.elapsed().as_nanos();
+            assert_eq!(g,v);for k in 0..=d{assert_eq!(g[k],r[k][1]);}
+            let bits=g.iter().map(|x|x.numer().bits()+x.denom().bits()).max().unwrap();
+            assert!(bits<8*1024*1024);
+            println!("{name}\t{n}\t{d}\t{c}\t{mt}\t{setup}\t{nt}\t{bits}");
+        }
+    }
+}
+#[test]fn a07_arithmetic(){arithmetic();}

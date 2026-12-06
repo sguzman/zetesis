@@ -25,3 +25,5 @@
 2026-12-06 — A06 moving-center symbolic formulas staged, exp low-degree orbit expressions, cos derivative cycle and translation control. Exact rational specialization and bounded actual-orbit approximate tests added to pinned Rust crate. Hosted verification pending; A06 remains ready.
 
 2026-12-06 — A06 complete. Hosted run 47697655991 passed 9 Rust tests, including moving-center Bell recurrence and bounded approximate actual orbits. Exact tests are rational parameter specializations, not transcendental evaluations. A07 ready.
+
+2026-12-06 — A07 factorial denominator bound and integral Newton basis documented informally; 7488 valuation rows and 30 cost benchmark rows staged in Rust. Targeted source orientation, primary congruence theorem not checked. Hosted verification pending; A07 stays ready.
