@@ -278,3 +278,5 @@ Owner authorized mapping exact integer-iterate coefficients, starting with simpl
 2026-12-06 — ZET-0072 A01 complete: frozen model, literature comparison and historical commit provenance; formalization 2/5, A02 ready. No machine proof or experiment; CI unverified.
 
 2026-12-06 — ZET-0072 A02 complete: historical input cells inspected; elementary controls and sine through degree 7 derived, 39/39 exact comparisons passed in JS isolate, fixture and reproduction source archived. A03 ready, lifecycle 2/5. New CI unverified.
+
+2026-12-06 — ZET-0072 A03 implementation staged: exact rational Horner composition and matrix powering, ten families, fixture tests and hosted workflow. No local Rust available; hosted tests and generated Cargo.lock pending. A03 remains ready until results verified; do not advance A04.

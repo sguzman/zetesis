@@ -5,3 +5,5 @@ Read root AGENTS.md, STATUS.md, docs/ITERATION.md, then PROBLEM.md and campaign-
 2026-12-06: Owner continued on Medium. A01 complete; frozen model and bounded source/provenance audit archived. A02 ready; read original cells and derive controls and fixtures. No machine proof or computation yet.
 
 2026-12-06: A02 complete; see results/A02.md, TEST-VECTORS.tsv, check-a02.js. A03 ready: Rust exact arithmetic implementation and independent substitution-matrix engine. No local Node or Lean run; JS isolate cross-check passed. Milestone 2/5 unchanged.
+
+2026-12-06 — ZET-0072 A03 implementation staged: exact rational Horner composition and matrix powering, ten families, fixture tests and hosted workflow. No local Rust available; hosted tests and generated Cargo.lock pending. A03 remains ready until results verified; do not advance A04.

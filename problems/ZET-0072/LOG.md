@@ -7,3 +7,5 @@
 2026-12-06 — A01 complete. Model frozen, source audit and 2021–22 provenance archived. General unit/nonresonant dependence known; arithmetic novelty undetermined. A02 ready. No tests or formal proofs executed.
 
 2026-12-06 — A02 complete. Inspected original 2021–22 source cells, derived controls and sine through degree seven, independently cross-checked 39 coefficients in exact rational JS. A03 ready. No novelty or formal proof asserted.
+
+2026-12-06 — ZET-0072 A03 implementation staged: exact rational Horner composition and matrix powering, ten families, fixture tests and hosted workflow. No local Rust available; hosted tests and generated Cargo.lock pending. A03 remains ready until results verified; do not advance A04.

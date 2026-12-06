@@ -1,0 +1,22 @@
+name: ZET-0072 A03 coefficients
+on:
+  push:
+    paths:
+      - 'problems/ZET-0072/campaign-a/a03/**'
+      - '.github/workflows/zet0072-a03.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  coefficients:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.85.1 --profile minimal
+      - run: rustup run 1.85.1 bash problems/ZET-0072/campaign-a/a03/run.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zet0072-a03
+          path: problems/ZET-0072/campaign-a/a03/generated/
+          if-no-files-found: error
