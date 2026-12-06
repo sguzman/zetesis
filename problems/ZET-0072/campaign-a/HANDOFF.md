@@ -25,3 +25,5 @@ Read root AGENTS.md, STATUS.md, docs/ITERATION.md, then PROBLEM.md and campaign-
 2026-12-06: A06 complete; hosted 9/9 tests passed, 486 exact parameter-specialization comparisons, 54 exp formula checks, 39 approximate actual orbit checks. A07 ready: denominator/prime valuations and expression/cost comparison within campaign budget, targeted literature audit including flagged prior congruence result. Do not claim novelty without evidence. Lifecycle 2/5 unchanged; closure CI pending.
 
 2026-12-06 — A07 factorial denominator bound and integral Newton basis documented informally; 7488 valuation rows and 30 cost benchmark rows staged in Rust. Targeted source orientation, primary congruence theorem not checked. Hosted verification pending; A07 stays ready.
+
+2026-12-06: A07 complete. Artifact hashes checked, valuation and cost summaries archived. A08 ready: final claims audit, evidence synthesis and closure; no further campaigns without authorization. Primary congruence theorem not checked. Closure CI pending.

@@ -5,5 +5,5 @@ A03	complete	A02	Exact rational composition and independent substitution-matrix 
 A04	complete	A03	Unit multiplier polynomial degree bound and nonunit resonance cases	Lean checked core or bounded proof failure report
 A05	complete	A04	Family-specific coefficient formulas for sine tan exp-minus-one log and quadratic controls	Comparisons with exact fixtures and known literature
 A06	complete	A05	Unshifted exp cos and translation using moving-center jets	Symbolic identities and bounded independent verification
-A07	ready	A06	Denominator valuations and expression/cost comparison	Bounded tables and precise conjectures or negative results
-A08	pending	A07	Synthesize evidence and stop	Report claims audit and closure
+A07	complete	A06	Denominator valuations and expression/cost comparison	Bounded tables and precise conjectures or negative results
+A08	ready	A07	Synthesize evidence and stop	Report claims audit and closure
