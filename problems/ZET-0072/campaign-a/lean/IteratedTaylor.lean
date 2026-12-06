@@ -45,7 +45,8 @@ theorem cutoff_term (d s k m n : ℕ) (N : ℕ → ℕ → ℚ)
 theorem binomial_matrix (d n : ℕ) (N : Matrix (Fin d) (Fin d) ℚ) :
     (1 + N)^n = ∑ m ∈ Finset.range (n + 1),
       (1 : Matrix (Fin d) (Fin d) ℚ)^(n-m) * N^m * (Nat.choose n m : ℕ) := by
-  exact (Commute.one_left N).add_pow n
+  rw [add_comm (1 : Matrix (Fin d) (Fin d) ℚ) N]
+  simpa only [one_pow, one_mul, mul_one] using (Commute.one_right N).add_pow n
 
 -- Unit and resonant cases in the degree-two recurrence.
 def quad (a b : ℚ) : ℕ → ℚ

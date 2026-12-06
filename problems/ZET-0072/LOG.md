@@ -13,3 +13,5 @@
 2026-12-06 — A03 complete: hosted run 47692609739, 4/4 tests, 2210 exact comparisons, 39 sine fixtures. Artifact downloaded and hashes checked; lockfile archived. A04 ready.
 
 2026-12-06 — A04 candidate proof package staged: support cutoff, binomial matrix and degree-two recurrence in Lean; general coefficient degree bound and sharpness, nonunit regimes documented informally. A03 closure CI passed; A04 hosted verification pending, no new checked theorem claimed. Queue remains A04 ready.
+
+2026-12-06 — A04 repair 1/2: hosted run 47693916443 failed only at binomial_matrix because Commute.add_pow indexes the first summand by m, not n-m. Six other declarations elaborated with standard axioms (propext, Classical.choice, Quot.sound); failed file is not a successful full build. Swap additive operands and simplify powers of one, preserving theorem statement. Structural and Pages checks passed. Recheck all seven declarations; queue stays A04 ready.
