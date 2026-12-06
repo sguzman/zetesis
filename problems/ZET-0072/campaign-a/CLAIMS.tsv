@@ -11,3 +11,4 @@ B05	informal derivation	Affine monomial and Mobius integer-iterate controls	deri
 B06	informal derivation	Sine coefficients at degrees 3 5 7 are explicit polynomials in n	derived and 39 finite exact comparisons passed; Lean pending
 E01	computational evidence	Ten fixed-point families agree by two exact iteration algorithms for n=0..12 and k=0..16	2210/2210 hosted comparisons passed; see results/A03.md
 E02	formal proof	Finite rational coefficient-action support cutoff and matrix binomial identity; degree-two recurrence unit nonunit and resonance	7 audited declarations passed hosted run 47694396912; see results/A04.md
+E03	computational evidence	Newton basis matches direct iteration for six tangent-to-identity families; expm1/log1p signed inverse relation; tangent low-degree formulas	1326 scalar comparisons 26 vector equalities and 39 tangent checks passed hosted run 47696707555; see results/A05.md

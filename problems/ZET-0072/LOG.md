@@ -19,3 +19,5 @@
 2026-12-06 — A04 complete. Hosted run 47694396912 passed all seven Lean declarations and Lake build, standard axioms only, one repair. Full substitution bridge and sharpness remain informal. A05 ready.
 
 2026-12-06 — A05 formulas and Newton-basis Rust tests staged; six families, signed inverse relation for expm1/log1p, tangent through degree seven. Hosted CI pending; no new verified result claimed. A05 remains ready.
+
+2026-12-06 — A05 complete. Hosted run 47696707555 passed all seven Rust tests, including Newton-basis six-family comparison, inverse-polynomial relation and tangent formulas. Owner confirmed result direction. A06 ready. No novelty claim.

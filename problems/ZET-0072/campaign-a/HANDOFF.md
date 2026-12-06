@@ -17,3 +17,5 @@ Read root AGENTS.md, STATUS.md, docs/ITERATION.md, then PROBLEM.md and campaign-
 2026-12-06: A04 complete, seven audited Lean declarations passed after one repair. A05 ready: family-specific compact coefficient expressions and comparisons against existing exact fixtures; stay within A05 budget and distinguish known formulas from novelty. Lifecycle 2/5 unchanged. See results/A04.md. No local Lean rerun.
 
 2026-12-06 — A05 formulas and Newton-basis Rust tests staged; six families, signed inverse relation for expm1/log1p, tangent through degree seven. Hosted CI pending; no new verified result claimed. A05 remains ready.
+
+2026-12-06: A05 complete; hosted 7/7 tests passed, new 1326 coefficient comparisons, 26 inverse-vector checks and 39 tangent fixtures. Owner confirmed result direction. A06 ready: moving-center exp/cos symbolic jets and bounded independent verification; do not evaluate large towers. See CAMPAIGN.md budget. Lifecycle 2/5 unchanged; closure CI pending.
