@@ -9,3 +9,5 @@ Read root AGENTS.md, STATUS.md, docs/ITERATION.md, then PROBLEM.md and campaign-
 2026-12-06 — ZET-0072 A03 implementation staged: exact rational Horner composition and matrix powering, ten families, fixture tests and hosted workflow. No local Rust available; hosted tests and generated Cargo.lock pending. A03 remains ready until results verified; do not advance A04.
 
 2026-12-06: A03 complete; hosted checks passed, artifact hash verified, lockfile archived. A04 ready: bounded Lean proof of unit multiplier degree bound and nonunit resonance. Lifecycle 2/5 unchanged.
+
+2026-12-06 — A04 candidate proof package staged: support cutoff, binomial matrix and degree-two recurrence in Lean; general coefficient degree bound and sharpness, nonunit regimes documented informally. A03 closure CI passed; A04 hosted verification pending, no new checked theorem claimed. Queue remains A04 ready.

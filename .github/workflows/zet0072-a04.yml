@@ -1,0 +1,30 @@
+name: ZET-0072 A04 coefficient proofs
+on:
+  push:
+    paths:
+      - 'problems/ZET-0072/campaign-a/lean/**'
+      - '.github/workflows/zet0072-a04.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: problems/ZET-0072/campaign-a/lean
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          curl -fsSL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - run: |
+          lean --version
+          lake exe cache get
+          git diff --exit-code -- lake-manifest.json lean-toolchain
+      - run: |
+          set -euo pipefail
+          timeout 90s lake env lean IteratedTaylor.lean | tee /tmp/a04.log
+          if grep -E 'sorryAx|declaration uses .sorry.' /tmp/a04.log; then exit 1; fi
+          timeout 90s lake build

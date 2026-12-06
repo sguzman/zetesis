@@ -282,3 +282,5 @@ Owner authorized mapping exact integer-iterate coefficients, starting with simpl
 2026-12-06 — ZET-0072 A03 implementation staged: exact rational Horner composition and matrix powering, ten families, fixture tests and hosted workflow. No local Rust available; hosted tests and generated Cargo.lock pending. A03 remains ready until results verified; do not advance A04.
 
 2026-12-06 — ZET-0072 A03 complete: hosted CI 47692609739 passed 4 tests and 2210 comparisons; artifact independently hashed, lockfile archived. A04 ready. Lifecycle 2/5; closure CI unverified.
+
+2026-12-06 — A04 candidate proof package staged: support cutoff, binomial matrix and degree-two recurrence in Lean; general coefficient degree bound and sharpness, nonunit regimes documented informally. A03 closure CI passed; A04 hosted verification pending, no new checked theorem claimed. Queue remains A04 ready.
