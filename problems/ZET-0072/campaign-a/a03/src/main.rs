@@ -30,3 +30,49 @@ fn main(){assert_eq!(check(),2210);}
 #[test]fn tan_coefficients(){let f=family("tan",7);assert_eq!(f[1],q(1,1));assert_eq!(f[3],q(1,3));assert_eq!(f[5],q(2,15));assert_eq!(f[7],q(17,315));}
 #[test]fn all_families(){assert_eq!(check(),2210);}
 }
+
+
+// A05: Newton/binomial basis for tangent-to-identity iterates.
+// Build (M-I)^m e_1 by matrix-vector products, independent of Horner iteration.
+fn newton(f:&Poly)->Vec<Poly>{
+    let d=f.len()-1;let mut m=matrix(f);
+    for k in 0..=d{m[k][k]-=Q::one();}
+    let mut v=id(d);let mut out=vec![v.clone()];
+    for _ in 1..d{
+        let mut w=zero(d);
+        for i in 0..=d{for j in 0..=d{if !m[i][j].is_zero()&&!v[j].is_zero(){w[i]+=&m[i][j]*&v[j];}}}
+        out.push(w.clone());v=w;
+    }out
+}
+fn choose_signed(n:i64,m:usize)->Q{
+    let mut c=Q::one();
+    for j in 0..m{c=c*q(n-j as i64,(j+1) as i64);}c
+}
+fn eval_newton(b:&[Poly],n:i64)->Poly{
+    let d=b[0].len()-1;let mut v=zero(d);
+    for (m,row) in b.iter().enumerate(){let c=choose_signed(n,m);for k in 0..=d{v[k]+=&c*&row[k];}}v
+}
+#[test]
+fn a05_newton_families(){
+    let d=16;let mut count=0;
+    for name in ["sin","tan","expm1","log1p","quadratic","mobius"]{
+        let f=family(name,d);let b=newton(&f);let mut g=id(d);
+        let s=if name=="sin"||name=="tan"{2}else{1};
+        for k in 1..=d{
+            for m in 0..d{if m>(k-1)/s{assert!(b[m][k].is_zero());}}
+            if (k-1)%s==0{assert!(!b[(k-1)/s][k].is_zero());}
+        }
+        for n in 0..=12{let v=eval_newton(&b,n);assert_eq!(v,g,"{name} n={n}");count+=d+1;if n<12{g=compose(&f,&g);}}
+    }
+    assert_eq!(count,1326);
+}
+#[test]
+fn a05_inverse(){
+    let d=16;let e=newton(&family("expm1",d));let l=newton(&family("log1p",d));
+    for n in 0..=12{assert_eq!(eval_newton(&e,-n),eval_newton(&l,n));assert_eq!(eval_newton(&l,-n),eval_newton(&e,n));}
+}
+#[test]
+fn a05_tan_low(){
+    let b=newton(&family("tan",7));
+    for n in 0..=12{let v=eval_newton(&b,n);assert_eq!(v[3],q(n,3));assert_eq!(v[5],q(5*n*n-n,30));assert_eq!(v[7],q(n*(175*n*n-84*n+11),1890));}
+}

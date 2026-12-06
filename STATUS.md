@@ -288,3 +288,5 @@ Owner authorized mapping exact integer-iterate coefficients, starting with simpl
 2026-12-06 — A04 repair 1/2: hosted run 47693916443 failed only at binomial_matrix because Commute.add_pow indexes the first summand by m, not n-m. Six other declarations elaborated with standard axioms (propext, Classical.choice, Quot.sound); failed file is not a successful full build. Swap additive operands and simplify powers of one, preserving theorem statement. Structural and Pages checks passed. Recheck all seven declarations; queue stays A04 ready.
 
 2026-12-06 — ZET-0072 A04 complete: hosted Lean run 47694396912 and Lake build passed; seven audited declarations, standard axioms only, one repair. Full substitution bridge and sharpness remain informal. A05 ready, lifecycle 2/5 unchanged. Closure CI unverified.
+
+2026-12-06 — A05 formulas and Newton-basis Rust tests staged; six families, signed inverse relation for expm1/log1p, tangent through degree seven. Hosted CI pending; no new verified result claimed. A05 remains ready.
