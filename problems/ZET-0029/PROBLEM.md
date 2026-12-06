@@ -33,3 +33,9 @@ First use finite propositional evaluation and a small terminating rewrite langua
 ## Disposition
 
 Intake complete, 1/5. Formalization, investigation, verification and conclusion not begun. Parked indefinitely. No website publication of this draft without explicit approval.
+
+## Conditional and residual research intake — 2026-12-06
+
+Add canonical Boolean polynomial algebra, variable restriction/quantifier elimination, counting and integration/mean identities, proof-system and coefficient sparsity questions. Reduction modulo x_i²-x_i is essential before interpreting a general composed polynomial's continuous integral as a Boolean mean. See [ZET-0079](../ZET-0079/PROBLEM.md), [ZET-0099](../ZET-0099/PROBLEM.md), [ZET-0100](../ZET-0100/PROBLEM.md).
+
+Owner-approved intake only; existing status, progress and campaign authorization unchanged.

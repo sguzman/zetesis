@@ -53,3 +53,9 @@ Owner approved preserving these selected directions as future tracks of this exi
 - 7. Collatz coefficient dynamics — Represent Collatz using suitable analytic, discrete or 2-adic bases and study its iterates through coefficients.
 
 Related: [ZET-0028](../ZET-0028/PROBLEM.md), [ZET-0072](../ZET-0072/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.
+
+## Conditional and residual research intake — 2026-12-06
+
+Add first-hit survival indicators B_t(n)=1_{tau(n)>t}, G_t(z)=Σ B_t(n)z^n, |z|<1; for real 0<r<1, limit G_t(r)=0 iff all positive integers hit 1, by dominated convergence and positive weights. Preserve individual failure coefficients; finite approximations do not resolve the conjecture. General methodology: [ZET-0100](../ZET-0100/PROBLEM.md). Canonical Collatz-specific research: [collatz-research](https://github.com/sguzman/collatz-research), existing C06 survival equivalence and parked C11 transform proposal. No duplicate execution here.
+
+Owner-approved intake only; existing status, progress and campaign authorization unchanged.

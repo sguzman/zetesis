@@ -47,3 +47,7 @@ Common method: encode objects in a suitable representation, derive induced evolu
 - Research tooling: [ZET-0096](../../../problems/ZET-0096/PROBLEM.md), [ZET-0097](../../../problems/ZET-0097/PROBLEM.md).
 
 These are navigation groupings, not dependencies or a campaign queue. Suggested related links record conceptual overlap, not identity of questions. No new external literature audit at intake. Publication requires separate explicit approval.
+
+## Adjacent intake (2026-12-06)
+
+Separate from the original 36-selection ledger: [ZET-0099](../../../problems/ZET-0099/PROBLEM.md) conditional functions and [ZET-0100](../../../problems/ZET-0100/PROBLEM.md) conjecture residuals. Both parked. Collatz-specific applications, proofs and computations are maintained in [collatz-research](https://github.com/sguzman/collatz-research), while Zetesis maintains the general mathematical questions and links.

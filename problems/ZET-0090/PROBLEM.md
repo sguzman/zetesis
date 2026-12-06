@@ -36,3 +36,9 @@ Compare direct iteration, repeated squaring and precomputation on small exact fi
 ## Disposition
 
 Intake complete (1/5); all further milestones parked. No external publication or implementation authorized.
+
+## Conditional and residual research intake — 2026-12-06
+
+Add conditional-mask representations and path-sharing as a candidate fast-forwarding test; distinguish symbolic representation from runtime savings. See [ZET-0099](../ZET-0099/PROBLEM.md).
+
+Owner-approved intake only; existing status, progress and campaign authorization unchanged.

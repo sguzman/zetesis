@@ -70,3 +70,9 @@ Owner approved preserving these selected directions as future tracks of this exi
 - 10. Modular coefficient dynamics — Reduce iterated coefficients modulo primes and investigate periodicity and congruences.
 
 Related: [ZET-0002](../ZET-0002/PROBLEM.md), [ZET-0005](../ZET-0005/PROBLEM.md), [ZET-0025](../ZET-0025/PROBLEM.md), [ZET-0028](../ZET-0028/PROBLEM.md), [ZET-0082](../ZET-0082/PROBLEM.md), [ZET-0085](../ZET-0085/PROBLEM.md), [ZET-0097](../ZET-0097/PROBLEM.md), [ZET-0098](../ZET-0098/PROBLEM.md). [Program index](../../docs/research-programs/coefficient-dynamics/README.md) · [complete selection ledger](../../docs/research-programs/coefficient-dynamics/INTAKE.tsv). No new research or website publication.
+
+## Conditional and residual research intake — 2026-12-06
+
+Cross-reference [ZET-0099](../ZET-0099/PROBLEM.md) for branching coefficient dynamics and [ZET-0100](../ZET-0100/PROBLEM.md) for residual coefficient functions. Campaign A remains concluded.
+
+Owner-approved intake only; existing status, progress and campaign authorization unchanged.
