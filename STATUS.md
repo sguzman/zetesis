@@ -8,7 +8,7 @@ Last updated: 2026-12-06.
 - All original 80 problem directories contained required files at the 2026-12-06 audit; ZET-0081 adds the same three required files in this intake.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0081 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0072 Campaign A01 after explicit continuation; campaign architecture complete, no research execution started. ZET-0081 remains parked; no new website publication approved.
+- Next authorized action: ZET-0072 Campaign A02; A01 model and literature baseline complete. ZET-0081 remains parked; no new website publication approved.
 
 ## Historical record
 
@@ -274,3 +274,5 @@ Registered Graph Structures on Real Spaces and Functions, preserved raw curiosit
 ## 2026-12-06 — ZET-0072 Campaign A architecture
 
 Owner authorized mapping exact integer-iterate coefficients, starting with simple functions including exp. Preserved original intuition, added fixed-point and moving-center regimes, bounded eight-package queue, preliminary literature orientation, claim ledger and handoff. Registry 81: 78 paused, 2 concluded, 1 formalizing. Intake 1/5; no experiments or checked proofs. A01 ready on explicit continuation; Medium recommended. ZET-0081 and other parked entries unchanged. Architecture CI pending verification.
+
+2026-12-06 — ZET-0072 A01 complete: frozen model, literature comparison and historical commit provenance; formalization 2/5, A02 ready. No machine proof or experiment; CI unverified.

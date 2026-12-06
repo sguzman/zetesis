@@ -1,4 +1,4 @@
-# Candidate model (to freeze in A01)
+# Frozen model — A01 (2026-12-06)
 
 Let n,k be nonnegative integers, f^{∘0}=id. a_f(n,k) denotes ordinary Taylor coefficients at zero; k! a_f(n,k) denotes exponential coefficients.
 
@@ -9,3 +9,7 @@ Example control: f=x/(1-x) has f^{∘n}=x/(1-nx), so for k>=1 coefficients n^{k-
 Moving-center analytic case: c_n=f^{∘n}(0), c_0=0, c_{n+1}=f(c_n). Define g_n(x)=f^{∘n}(x)-c_n and h_n(t)=f(c_n+t)-f(c_n). Then g_{n+1}=h_n∘g_n and h_n(0)=0. Degree-d jet update is finite with derivatives at c_n, not with a fixed truncation of f at zero. Exp: c_{n+1}=exp(c_n), h_n(t)=c_{n+1}(exp(t)-1). Thus a(n,1)=product_{j=1}^n c_j. Higher coefficients via Bell polynomials; preserve symbolic orbit values. Cos: use exact derivative cycle at c_n. Distinguish identities conditional on orbit values from compact formulas in n alone.
 
 Closed form hierarchy: C1 recurrence, C2 finite sum/matrix, C3 compact formula in n,k with specified functions, C4 structural arithmetic results. Compare expression size, evaluation cost, output bit-size and dependence on n,k. No assertion of an absolute closed-form boundary.
+
+## Conventions and evaluation criteria
+
+Take d>=1, n>=0, ordinary coefficients a(n,k), 0<=k<=d. Fixed-point calculations in Q[x]/(x^(d+1)) use the positive-degree ideal with basis x,...,x^d. The full substitution operator also fixes 1. Composition is well-defined even when lambda=0, unlike the invertible-series group in Beauduin. For real nonzero lambda, nonresonant means lambda != +/-1; in that case diagonal entries lambda^j are distinct, so diagonalization gives polynomials in lambda^n. For lambda=-1 use repeated eigenvalues and distinguish even/odd n; no fractional extension assumed. Moving-center case requires analyticity in neighborhoods of every orbit point used, and valid composition there. For exp/cos entire functions this holds for finite n. Measure coefficient formula operation count separately from arithmetic bit complexity and output length; a matrix expression counts as C2 even if fast, not automatically C3. For C3 record allowed primitives, summation bounds and whether orbit values or f^{∘n} are used as primitives. Avoid circular formulas. Denominator means positive reduced rational denominator; v_p(0) separately marked +infinity, denominator of zero 1. No assertion of novelty or formal verification.
