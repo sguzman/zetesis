@@ -4,9 +4,9 @@ Last updated: 2026-12-10.
 
 ## Current snapshot
 
-- Registry: 101 problems, 97 paused, 3 concluded, 1 active (ZET-0101 Campaign C). ZET-0014, ZET-0071, ZET-0072 and ZET-0101 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- Registry: 102 problems, 98 paused, 3 concluded, 1 active (ZET-0101 Campaign C). ZET-0014, ZET-0071, ZET-0072 and ZET-0101 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
-- Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0101 have no PUBLIC.md. Do not publish them without recorded owner approval.
+- Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0102 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
 - Next authorized action: ZET-0101 Campaign C C05, independently checkable certificates. C01–C04 complete; bounded carry/lookahead hybrid compiler passed; C03 CI passed; A/B preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
@@ -343,3 +343,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 C03 complete: exact rational logarithmic integrals for matched lacunary equations, certified Beta acceleration, 24+24+16 controls passed. C04 ready. Proofs informal; new CI unverified.
 
 2026-12-10 — ZET-0101 C04 complete: finite bounded carry/lookahead hybrid compiler; 1032 programs, 241488 coefficient and 1872 interval comparisons passed. Nonperiodic shifted-power stress and guard rejection passed. C05 ready; proofs informal; new CI unverified.
+
+2026-12-10 — ZET-0102 parked intake: execution-context recursion and process identity, distinct from historical guarded recursion. Original intuition, competing cycle semantics, counterexamples and preliminary prior-work links archived. Intake 1/5; no campaign, implementation or website publication. Registry now 102 entries; active ZET-0101 campaign unaffected. Structural CI unverified at intake.
