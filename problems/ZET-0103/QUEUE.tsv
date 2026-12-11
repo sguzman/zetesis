@@ -4,5 +4,5 @@ A02	complete	Exact modular guard composition, residue tables, guarded powers and
 A03	complete	Exact half-open event algebra, descent thresholds, extrema/recurrence and guarded repeated interior hits
 A04	complete	Exact endpoint/temporal polynomial witnesses, compact descent and degree/size controls
 A05	complete	Least fixed point, discounted transform and finite arithmetic-ray induction/avoidance certificates
-A06	ready	General synthesis, discriminating controls and Collatz-specific research obligations
-A07	pending	Reproduction, formal/claims/literature audit and closure
+A06	complete	Unified source-linked prototype, bounded candidate search, independent verifier and Collatz transfer/formal plan
+A07	ready	Reproduce six suites, actual selected Lean build/axiom audit, literature/claims synthesis and stop

@@ -18,3 +18,6 @@ Derived fixed-word quadratic SOS chain, four-square domain conversion, inclusive
 
 ## 2026-12-11 — A05 unbounded reachability
 Derived least/greatest fixed points and discounted contraction, finite arithmetic-ray induction and avoidance proof rules. 4330 finite graph/target systems, 17066 state comparisons, five generic infinite-domain certificates, 41 corruptions rejected and censorship controls passed in V8. Gemini corrections recorded. A04 structural and Pages CI passed. A06 ready; new CI unverified. No Collatz experiment or Lean proof.
+
+## 2026-12-11 — A06 integrated trajectory toolkit
+Unified source-linked block/predicate/polynomial/region certificate, bounded candidate generation and independent direct-ray verification. Seven fixtures, 159 source-prefix checks, 71 polynomial checks, 63 corruptions rejected; direct bounded oracle no contradiction. Collatz transfer plan and A07 formal targets archived; no Collatz execution or Lean proof yet. A05 CI passed; A07 ready; A06 CI unverified.
