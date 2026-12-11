@@ -71,3 +71,6 @@ Derived rational affine shift feasibility and exact matched multi-residue moment
 
 ## 2026-12-11 — D04 repeated hybrid excursions
 Derived guarded repeated additive/division macro compiler; high bounded offset or terminal cycle summaries, closed finite low macro region, finite carry/lookahead reduction. 272 programs, 51600 coefficient groups, 400 interval comparisons and huge shifted-power/period-four controls passed in exact V8 BigInt. D03 structural/Pages CI passed. Gemini feedback incorporated with output-growth and support corrections. D05 ready; new CI unverified; no full formal compiler proof.
+
+## 2026-12-11 — D05 source-linked certification
+Independent source paths, cycle summaries, carry tuples, concrete terminal traces, selector equations and canonical zero/witness checks for C04 no-transfer and D04 full guarded grammar. Valid/tamper controls and two huge-program fixtures archived. Three local Lean candidates staged; no full Lean compiler/analysis claim. D04 CI passed. D06 ready, new CI unverified.

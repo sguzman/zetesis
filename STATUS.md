@@ -8,7 +8,7 @@ Last updated: 2026-12-11.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0102 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 Campaign D D05, independent hybrid source certification. D01–D04 complete; repeated additive macro controls passed; D03 CI passed; A–C preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 Campaign D D06, final reproduction and formal audit. D01–D05 complete; source-linked certificate controls passed; three Lean candidates pending; D04 CI passed; A–C preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -359,3 +359,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — D03 complete: exact state-dependent shift solver, branching rational integral 1036/675, complement/equivalence relations, denominator-growth counterexample. D04 ready; proofs informal, new CI unverified.
 
 2026-12-11 — D04 complete: guarded repeated additive/division excursions; 272 programs, 51600 coefficient groups and 400 interval comparisons passed. D05 ready; proofs informal, new CI unverified.
+
+2026-12-11 — D05 complete: independent C04 no-transfer and D04 guarded source-linked certificate checks; selected Lean local lemmas staged pending actual build. D06 ready. Full semantic proof informal; new CI unverified.

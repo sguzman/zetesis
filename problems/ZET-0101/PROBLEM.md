@@ -2,7 +2,7 @@
 
 - Status: exploring (Campaign D active; A–C concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: D05 — independent hybrid source certification and selected Lean verification.
+- Next action: D06 — reproduction, formal audit and final synthesis.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -61,3 +61,5 @@ D02 completed: [certified exponent ladder](campaign-d/D02.md) evaluates dense an
 D03 completed: [state-dependent shift closure and exact integral relations](campaign-d/D03.md), with multi-residue rational examples, complement/equality relations and denominator-growth counterexample. D04 ready; proofs informal.
 
 D04 completed: [repeated additive excursion compiler](campaign-d/D04.md), with decreasing digit macros, exact terminal cycles and finite low boundary; 51600 coefficient groups and huge stress passed. D05 ready; full source certification pending.
+
+D05 completed: [source-linked hybrid certificates](campaign-d/D05.md), independent checks for C04 no-transfer and D04 guarded source-to-automaton/analytic equations, valid/tamper controls and selected Lean candidates staged. D06 ready; formal build pending.

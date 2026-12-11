@@ -101,3 +101,29 @@ end Zetesis.ZeroCertificates
 
 #print axioms Zetesis.ZeroCertificates.walkDigits_invariant
 #print axioms Zetesis.ZeroCertificates.digit_zero_certificate_sound
+
+namespace Zetesis.ZeroCertificates
+
+/-- The exact binary carry decomposition, including negative offsets. -/
+theorem binary_carry_step (y r c d : Int) :
+    (2 * y + r + c + d) / 2 = y + (r + c + d) / 2 := by
+  omega
+
+/-- A symmetric carry interval is invariant; strict interior is not required. -/
+theorem binary_carry_bound (r c d B D : Int)
+    (hr0 : 0 ≤ r) (hr1 : r ≤ 1) (hD : 0 ≤ D) (hBD : D ≤ B)
+    (hc0 : -B ≤ c) (hc1 : c ≤ B) (hd0 : -D ≤ d) (hd1 : d ≤ D) :
+    -B ≤ (r + c + d) / 2 ∧ (r + c + d) / 2 ≤ B := by
+  omega
+
+/-- Prepending the least significant digit applies exactly one transition. -/
+theorem digit_output_recurrence {Q k : Nat} (step : Fin Q → Fin k → Fin Q)
+    (h : Fin Q → Bool) (q : Fin Q) (r : Fin k) (w : List (Fin k)) :
+    h (walkDigits step q (r :: w)) = h (walkDigits step (step q r) w) := by
+  rfl
+
+end Zetesis.ZeroCertificates
+
+#print axioms Zetesis.ZeroCertificates.binary_carry_step
+#print axioms Zetesis.ZeroCertificates.binary_carry_bound
+#print axioms Zetesis.ZeroCertificates.digit_output_recurrence

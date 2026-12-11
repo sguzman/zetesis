@@ -15,3 +15,6 @@ Rejected fixed-coprime-denominator orbit closure: 1/3 -> 1/6 under base 2, r=0, 
 
 ## D04 Gemini feedback (2026-12-11)
 Adopted bounded net offset reduction and repeated additive excursion analysis. Congruence targets may be unreachable; negative drift and nonnegative drift require separate exact summaries. Counting microsteps is a different output model, not automatically regular, and D02 only implements bounded deterministic outputs, not arbitrary unbounded k-regular weights. D03 branching support is odd parts 1,3,5 times powers of two, not the alternative double sum in the latest note. Graph operations versus rational bit cost distinguished. No raw transcript retained.
+
+## D05 feedback (2026-12-11)
+Adopted path/cycle, carry tuple and analytic selector certificates linked to original source; full D04 grammar and C04 no-transfer fragment checked. Use Q*k residue vertices, not merely Q controls. Correct identity floor((k*y+r+c+d)/k)=y+floor((r+c+d)/k); proposed reconstruction equation false. Carry stays in closed interval, not necessarily strict interior. Selected binary Lean carry lemmas and digit-list recurrence staged, no full Lean source/compiler/analytic proof. D02 ladder and D03 exact value certificates not merged here. No raw transcript retained.
