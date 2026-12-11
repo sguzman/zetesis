@@ -2,7 +2,7 @@
 
 - Status: exploring (Campaign C active; A and B concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: C04 — hybrid additive/digit recursive computational models.
+- Next action: C05 — independently checkable certificates and selected formal soundness.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -43,3 +43,5 @@ C01 completed: [normalized kernel family and certified comparison](campaign-c/C0
 C02 completed: [finite linear identity test and Cartier compilation](campaign-c/C02.md), with exact canonical witnesses, exponential-index delay controls and direct coefficient comparisons. C03 ready. Latest Gemini suggestions recorded with corrections.
 
 C03 completed: [functional-equation integration](campaign-c/C03.md), including a matched logarithmic kernel yielding exact rational integrals for nonrational lacunary functions and certified Beta-tail acceleration. C04 ready; proofs informal, finite controls passed.
+
+C04 completed: [bounded carry/lookahead hybrid compiler](campaign-c/C04.md) for decreasing digit offsets and one-way additive transfers; exact controls and nonperiodic mixed example passed. C05 ready. Broader hybrid loops remain unsupported.

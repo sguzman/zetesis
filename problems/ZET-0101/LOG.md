@@ -47,3 +47,6 @@ Derived exact finite reachable-span procedure for canonical positive digit words
 
 ## 2026-12-10 — C03 functional-equation integration
 Derived matched logarithmic moment closure (scalar exact rational integrals, matrix extension informal) and Beta lacunary tail acceleration with exact remainder. 24 matched Beta intervals, 24 log closed-form enclosures, 16 dense/parity/zero controls passed in V8 BigInt. No timing or Lean claim. Latest Gemini feedback summarized with canonical-digit and repeated-closure qualifications. C02 structural and Pages CI passed. C04 ready; new CI unverified.
+
+## 2026-12-10 — C04 hybrid compiler
+Derived finite carry/lookahead invariant and B03 residue transfer for strictly decreasing digit offsets, finite low decisions, one-way additive phase. 1032 programs, 241488 direct coefficient and 1872 interval comparisons passed; shifted-power nonperiodic and 2^200+1 stress; nondecreasing guard rejected. V8 exact BigInt; no timing/Lean compiler claim. C03 CI passed. C05 ready; new CI unverified. Gemini feedback summarized with matched-offset caveat.

@@ -1,0 +1,5 @@
+Q	k	H	D	programs	functions	zeros	coeff	intervals	oracleSteps	states	maxStates	maxCarry	setupSteps	graphEdges	transferEdges
+1	2	1	1	192	192	54	24768	192	348444	2796	31	1	2100	1846	832
+2	2	2	1	480	960	88	123840	960	1294911	27686	55	1	18123	8096	5952
+2	3	2	2	360	720	19	92880	720	624359	27358	60	1	17360	4096	7137
+# stress	{"case":"shifted-powers","states":24,"lookahead":3,"maxCarry":"1","witness":"2","huge":"1606938044258990275541962092341162602522202993782792835301377","checks":1024,"rejectedNondecreasing":true}
