@@ -5,4 +5,4 @@ A03	complete	Infinite parametric family classified; symbolic ranks, abstraction 
 A04	complete	Compositional gates, nested limits, expressivity classification and exact controls in A04.md
 A05	complete	Weighted Abel identity, dual certificate, topology limits and exact controls archived
 A06	complete	Literature and exact integral shortcut archived; Lean candidates staged, verification pending separately
-A07	ready	Synthesis and evidence audit; inspect hosted Lean if available, bounded repair only; no automatic follow-on
+A07	complete	Final report and reproduction audit archived; Lean candidates explicitly unverified; campaign concluded

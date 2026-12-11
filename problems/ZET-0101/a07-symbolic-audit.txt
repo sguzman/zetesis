@@ -1,0 +1,7 @@
+Actual local container command: command -v lean; command -v lake; command -v elan (none found); command -v node (/opt/nvm/versions/node/v22.16.0/bin/node; not used for harness verification); python with the SymPy script in a06-integral-check.txt, plus print of SymPy version.
+Actual stdout from Python (exit 0):
+SymPy 1.14.0
+0 -log(3)/2 + log(2)
+0 -1/2 + atanh(1/2)
+0 -1/2 + log(2)
+All derivative differences zero. This independently reproduces the recorded endpoint expressions, not a machine-checked proof of the general theorem.
