@@ -12,3 +12,6 @@ Adopted explicit inverse norm, exponent-ladder truncation and finite prefix. Com
 
 ## D03 Gemini feedback (2026-12-10)
 Rejected fixed-coprime-denominator orbit closure: 1/3 -> 1/6 under base 2, r=0, infinitely many iterates; periodic sequences need not have rational values. Adopted complement/Hurwitz zeta relations and exact difference identity, but negate an endpoint vector, not all matrices of one representation. D03 derives and tests state-specific matched shifts, rational finite solves, and product-graph relations. Signed differences preserve coefficient equality across all convergent moments, not zero semantics at one integral. Bits/rung ratios reflect selected parameters rather than measured optimum. No raw transcript retained.
+
+## D04 Gemini feedback (2026-12-11)
+Adopted bounded net offset reduction and repeated additive excursion analysis. Congruence targets may be unreachable; negative drift and nonnegative drift require separate exact summaries. Counting microsteps is a different output model, not automatically regular, and D02 only implements bounded deterministic outputs, not arbitrary unbounded k-regular weights. D03 branching support is odd parts 1,3,5 times powers of two, not the alternative double sum in the latest note. Graph operations versus rational bit cost distinguished. No raw transcript retained.

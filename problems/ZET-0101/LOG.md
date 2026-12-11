@@ -68,3 +68,6 @@ Derived and executed exact outward dyadic interval evaluation with explicit Tayl
 
 ## 2026-12-10 — D03 exact integral identities
 Derived rational affine shift feasibility and exact matched multi-residue moment solve; 256 graph classifications, named branching integral 1036/675, polynomial enclosures, product-state relations and periodic regrouping passed after one missing-argument repair before commit. Refuted coprime denominator closure; corrected endpoint sign in difference representations. V8 BigInt rationals, informal proof, no timing/novelty. D02 CI passed. D04 ready; new CI unverified.
+
+## 2026-12-11 — D04 repeated hybrid excursions
+Derived guarded repeated additive/division macro compiler; high bounded offset or terminal cycle summaries, closed finite low macro region, finite carry/lookahead reduction. 272 programs, 51600 coefficient groups, 400 interval comparisons and huge shifted-power/period-four controls passed in exact V8 BigInt. D03 structural/Pages CI passed. Gemini feedback incorporated with output-growth and support corrections. D05 ready; new CI unverified; no full formal compiler proof.

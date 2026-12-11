@@ -1,0 +1,4 @@
+Q	k	H	C	programs	functions	zeros	coeff	intervals	states	maxStates	steps	repeated	digitMacros	periodicMacros	badMacros	prepConcrete	macroSteps	graphEdges	periodEntries
+1	2	1	1	144	144	37	18576	144	5680	63	116340	4804	192	8	88	29237	89379	3276	8
+2	2	1	1	80	160	28	20640	160	8393	111	180644	8774	258	8	54	60079	118781	3204	8
+2	3	2	2	48	96	4	12384	96	27059	446	92516	4715	234	12	42	80709	119594	2941	12
