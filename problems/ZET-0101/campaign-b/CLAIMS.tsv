@@ -2,3 +2,7 @@ id	kind	statement	evidence	verification
 B01-C1	informal argument	Residue-translation maps have effectively ultimately periodic nontermination coefficients with N=H+kC+1 and p=lcm(k,negative cycle magnitudes)	B01.md	Derived; not formally checked
 B01-C2	informal argument	Cycle drift acceleration and finite low graph construct exact residual rational function from transition rules	B01.md; compiler.js	Derived; exact controls passed; not Lean checked
 B01-E1	computational evidence	5580 maps, 85104 direct-oracle comparisons, 279512 direct transitions, large BigInt jump control passed	results.tsv; compiler.js	Executed V8; Node rerun not performed
+B02-C1	informal argument	Local residue thresholds and cycle periods suffice for disjoint rational residual components without global LCM expansion	B02.md section 1	Derived; finite oracle controls passed; not Lean checked
+B02-C2	informal argument	Roots-of-unity exact symbolic integral for each ray, and dyadic enclosure of width <2^-b	B02.md section 2	Derived; symbolic formula not executed; enclosure implementation tested; not Lean checked
+B02-E1	computational evidence	5580 systems, 85104 coefficient comparisons and 11160 small integral comparisons passed; stress intervals up to 512 bits	compact.js; small-results.tsv; stress-results.tsv	Exact V8 execution; Node CLI not run
+B02-E2	computational evidence	Coprime4 measured 70 compact vs 4840 global queries; coprime6 186 compact vs calculated 9700488 global expansion requirement	stress-results.tsv	Global k=6 not executed; counts, not measured time

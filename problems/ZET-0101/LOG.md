@@ -23,3 +23,6 @@ Seven packages complete; all four archived V8 harnesses reproduced byte-identica
 
 ## 2026-12-10 — Campaign B activation and B01
 Owner continued after recommended constructive follow-on. B01 derives eventual periodicity and a rational compiler for residue-translation maps with finite low exceptions. 5580 maps, 85104 oracle comparisons, 279512 direct transitions and 10^30 large-jump controls passed in V8; proof informal. B02 ready. A06 Lean run still queued; A campaign archived unchanged. No PUBLIC.md changes. Active lifecycle reset to formalization complete for B (2/5), with historical A 4/5 retained in report.
+
+## 2026-12-10 — B02 compact analytic representation and integration
+Derived residue-local period/threshold compiler and exact roots-of-unity integral formula (symbolic formula not executed), implemented exact dyadic enclosures. 5580 maps, 85104 coefficient and 11160 small interval comparisons passed; nine stress precision rows at 32/128/512 bits. Global k=4 measured 4840 vs 70 queries; global k=6 expansion 9700488 calculated, not run, compact 186 measured. Direct low-precision baseline sometimes cheaper. V8 exact checks, no Node CLI or wall-clock measurement, proofs informal. Archived source/TSVs. B03 ready; B01 CI queued at inspection. No publication.

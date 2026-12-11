@@ -8,7 +8,7 @@ Last updated: 2026-12-10.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0101 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 Campaign B B02, compact residual representation and integral evaluation. B01 constructive compiler controls passed; A Lean candidates unverified. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 Campaign B B03, finite-control extension. B01–B02 complete; compact exact rational output and certified 512-bit intervals; A Lean candidates unverified. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -325,3 +325,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 Campaign A concluded: seven packages complete; final report and evidence audit archived. Four harnesses reproduced byte-identical output, three symbolic checks reproduced in SymPy 1.14.0. Close Perisic Abel-Collatz antecedent recorded. Lean candidates remain unchecked; run 48691394155 queued at inspection. Lifecycle 4/5 (verification 0, conclusion 1); no mathematical novelty or general solution claimed. Registry 101: 97 paused, 4 concluded, 0 active. Closure CI unverified. No automatic follow-on or publication.
 
 2026-12-10 — ZET-0101 Campaign B activated and B01 complete: constructive residue-drift rational residual compiler, 5580 maps and 85104 oracle comparisons passed; large jump controls passed. Informal proof, B02 ready. Registry 97 paused, 3 concluded, 1 active; no publication changes. A Lean run queued; new CI unverified.
+
+2026-12-10 — ZET-0101 B02 complete: local thresholds/periods, exact symbolic integral formula and implemented certified intervals. 85104 coefficient comparisons, 11160 small integral comparisons passed, stress up to 512 bits. Global k=6 not expanded; measured compact 186 queries vs calculated global 9700488. No timing claim. B03 ready; new CI pending.

@@ -1,0 +1,4 @@
+k	maps	checks	intervals	compactQueries	globalQueries	compactTransitions	globalTransitions	compactEdges	globalEdges	directTransitions	compactResidue	globalResidue	compactTerms	globalTerms	compactScans	globalScans	weights
+1	180	1224	360	576	792	432	756	600	744	21100	360	180	476	668	4095	4095	3903
+2	900	10080	1800	3744	6480	3960	8640	3120	4374	89494	5040	2520	3224	5751	21622	21622	19937
+3	4500	73800	9000	24912	46584	38568	90588	16548	21156	390360	57240	28620	22154	43058	115877	115877	102704
