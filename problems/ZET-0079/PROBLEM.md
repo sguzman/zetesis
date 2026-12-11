@@ -29,3 +29,6 @@ Intake complete (1/5). No formalization campaign, literature search, proof, comp
 Add exact conditional masks and branch composition: S(b,u,v)=bu+(1-b)v for Boolean b, and distinguish selector construction from exact real predicate representation. Arbitrary threshold indicators are not continuous polynomials. See [ZET-0099](../ZET-0099/PROBLEM.md) and [ZET-0029](../ZET-0029/PROBLEM.md).
 
 Owner-approved intake only; existing status, progress and campaign authorization unchanged.
+
+## Central synthesis — 2026-12-10
+The owner activated [ZET-0101](../ZET-0101/PROBLEM.md) for finite representations of unbounded logical computation and exact integral zero detection. This entry remains parked; no separate campaign or progress change.

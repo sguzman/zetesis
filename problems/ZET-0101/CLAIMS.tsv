@@ -1,0 +1,5 @@
+id	kind	statement	evidence	verification
+A01-C1	informal argument	Uniform decidable predicates admit computable analytic residuals with zero iff every instance succeeds	A01.md section 1	Derived; not formally checked
+A01-C2	informal argument	Totality admits a finite fixed-point/limit representation and upper semicomputable nonnegative residual integral	A01.md section 2	Derived; not formally checked
+A01-C3	negative result	No uniform effective construction of computable real integral with zero iff arbitrary program is total (nor opposite polarity)	A01.md section 3	Derived using standard totality hierarchy; not formally checked
+A01-Q1	open question	Which structured infinite computations admit sound tractable exact-zero certificates	CAMPAIGN.md	Unresolved

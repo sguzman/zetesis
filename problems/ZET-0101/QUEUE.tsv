@@ -1,0 +1,8 @@
+id	state	next_or_exit
+A01	complete	Informal constructions and boundary recorded in A01.md
+A02	ready	Derive and test finite-state zero certificates with positive and negative controls
+A03	pending	Structured infinite-state certificates
+A04	pending	Quantifier and compositional encoding
+A05	pending	Analytic identity and operator alternatives
+A06	pending	Literature comparison and selected formal checks
+A07	pending	Synthesis and stop

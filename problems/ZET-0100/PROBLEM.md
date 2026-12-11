@@ -34,3 +34,6 @@ No new external literature audit, checked proof, experiment, novelty or conjectu
 ## Disposition
 
 Intake complete (1/5); subsequent milestones parked. No PUBLIC.md or external publication authorized.
+
+## Central synthesis — 2026-12-10
+The owner activated [ZET-0101](../ZET-0101/PROBLEM.md) for finite representations of unbounded logical computation and exact integral zero detection. This entry remains parked; no separate campaign or progress change.

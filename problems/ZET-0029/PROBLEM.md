@@ -39,3 +39,6 @@ Intake complete, 1/5. Formalization, investigation, verification and conclusion 
 Add canonical Boolean polynomial algebra, variable restriction/quantifier elimination, counting and integration/mean identities, proof-system and coefficient sparsity questions. Reduction modulo x_i²-x_i is essential before interpreting a general composed polynomial's continuous integral as a Boolean mean. See [ZET-0079](../ZET-0079/PROBLEM.md), [ZET-0099](../ZET-0099/PROBLEM.md), [ZET-0100](../ZET-0100/PROBLEM.md).
 
 Owner-approved intake only; existing status, progress and campaign authorization unchanged.
+
+## Central synthesis — 2026-12-10
+The owner activated [ZET-0101](../ZET-0101/PROBLEM.md) for finite representations of unbounded logical computation and exact integral zero detection. This entry remains parked; no separate campaign or progress change.

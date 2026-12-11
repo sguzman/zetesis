@@ -1,14 +1,14 @@
 # Project state
 
-Last updated: 2026-12-06.
+Last updated: 2026-12-10.
 
 ## Current snapshot
 
-- Registry: 100 problems, 97 paused, 3 concluded, 0 active. ZET-0014, ZET-0071 and ZET-0072 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- Registry: 101 problems, 97 paused, 3 concluded, 1 active (ZET-0101). ZET-0014, ZET-0071 and ZET-0072 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0100 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: none in Zetesis; conditional/residual intake registered, both parked. Collatz-specific work belongs in collatz-research; no general campaign or new website publication approved.
+- Next authorized action: ZET-0101 A02, finite-state exact-zero certificates. A01 informal baseline complete; other questions remain parked. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -308,3 +308,6 @@ Owner authorized mapping exact integer-iterate coefficients, starting with simpl
 Owner approved the proposed consolidation of all 36 selections, 11 into seven existing entries and 25 into 17 new parked entries. See [program index](docs/research-programs/coefficient-dynamics/README.md) and [intake ledger](docs/research-programs/coefficient-dynamics/INTAKE.tsv). No campaigns activated, no PUBLIC.md created or modified. Registry 98: 95 paused, 3 concluded, zero active. New entries intake 1/5; existing milestones unchanged. Structural CI pending.
 
 2026-12-06 — Added ZET-0099 and ZET-0100, extended five existing entries and program index. Registry 100: 97 paused, 3 concluded; no active campaigns. General methodology in Zetesis; Collatz-specific research in dedicated collatz-research. Structural CI pending; no PUBLIC.md touched.
+
+## 2026-12-10 — ZET-0101 activation
+Central investigation activated at owner request. A01 informal analytic construction and effective-real obstruction recorded; lifecycle 2/5, A02 ready. No checked proofs or experiments, no publication. Registry 101: 97 paused, 3 concluded, 1 active. Structural CI pending.

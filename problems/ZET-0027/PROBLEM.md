@@ -32,3 +32,6 @@ Compare two explicit encodings by size, compositionality and decoding cost; prov
 ## Disposition
 
 Intake complete, 1/5. Formalization, investigation, verification and conclusion not begun. Parked indefinitely. No website publication of this draft without explicit approval.
+
+## Central synthesis — 2026-12-10
+The owner activated [ZET-0101](../ZET-0101/PROBLEM.md) for finite representations of unbounded logical computation and exact integral zero detection. This entry remains parked; no separate campaign or progress change.

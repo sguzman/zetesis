@@ -1,0 +1,21 @@
+# ZET-0101 — Analytic Encoding of Unbounded Logical Computation
+
+- Status: exploring.
+- Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
+- Next action: A02 — investigate symbolic zero certificates on finite-state and structured infinite-state controls.
+- Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
+
+## Owner's motivation (verbatim excerpt)
+> its encoding multiple logical computation particuarly may be infinite into a finite thing that can be computed/integrated for a finiante asnwer. speciialy im giddy when its as simpole as is it 0 or not. thats even more important than getting an exact integral computation.
+
+## Primary objective
+Find a finite effective description of an analytic or otherwise integrable object f_P associated to a logical statement or computation P, together with a useful exact zero/nonzero certificate for its integral. Prefer nonnegative residuals and zero iff P is true; track opposite polarity explicitly. Exact value, numerical approximation and closed-form antiderivative are NOT required. A finite specification by a limit or fixed point is a legitimate representation, but not evidence of effective evaluation. Seek restricted classes, structural invariants, proof certificates and transferable methods; never equate a reformulation with a solution.
+
+## Scope
+Finite Boolean composition, countable quantification, recursion, unbounded execution, nested quantifiers, and exact-zero certificates. Distinguish finite syntax, effective construction, effective approximation, decision and proof search. Arbitrary non-effectively specified infinite strings are not assumed finitely representable. Collatz is a motivating example only; Collatz-specific research remains in collatz-research (C06/C11).
+
+## Related
+[ZET-0027](../ZET-0027/PROBLEM.md), [ZET-0029](../ZET-0029/PROBLEM.md), [ZET-0079](../ZET-0079/PROBLEM.md), [ZET-0100](../ZET-0100/PROBLEM.md), [ZET-0099](../ZET-0099/PROBLEM.md). Their parked states remain unchanged. This is the central active synthesis, not a separate duplicate campaign for each predecessor.
+
+## Evidence and roadmap
+[Campaign](CAMPAIGN.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [first mathematical analysis](A01.md), [handoff](HANDOFF.md). A01 establishes a baseline and a precise uniform obstruction, with informal mathematical arguments only. No checked Lean result, novelty or Collatz solution claimed. No PUBLIC.md or external publication authorized.
