@@ -8,3 +8,6 @@ Derived determinant, rank/linear-system and rational resolvent criteria; all 847
 
 ## 2026-12-10 — A03 infinite-state certificates
 Uniform classification for a>=1,d>=0; well-founded ranks and closed sets; finite ray verifier and sound finite abstraction with countdown counterexample; quantitative convergence modulus. 72 parameter pairs, 2790 certificate groups, 18432 orbits and 367136 transitions passed in V8 isolate; source and TSV archived. Informal proofs, no Lean or independent Node rerun. A02 CI still queued when inspected (48688118605, 48688118289); A03 CI unverified. A04 ready; no other problems activated or publication changes.
+
+## 2026-12-10 — A04 compositional quantifier encodings
+Finite and countable gate semantics; discontinuity of NOT and infinite OR, exact Pi1/Pi2 uniform real expressivity classifications, finite nested limit representation and invalid diagonal truncation examples. 66066 matrices plus 162 scalar gate tests, 264426 exact check groups passed in V8 isolate. Source and output archived; informal proofs, no independent Node or Lean run. A02 and A03 structural CI queued at inspection; A04 CI unverified. A05 ready; no publication changes or other problem activation.

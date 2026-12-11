@@ -14,3 +14,9 @@ A03-C4	informal argument	Piecewise affine rank descent on finite partitions of i
 A03-C5	informal argument	Acyclic sound finite abstraction suffices for termination, but unbounded countdown admits no such abstraction	A03.md section 4	Derived; not Lean checked
 A03-C6	informal argument	Known local rank bounds give effective residual convergence modulus by weighted tail	A03.md section 5	Derived; not Lean checked
 A03-E1	computational evidence	72 parameter pairs classified by exact ray checks and 18432 orbit controls passed	A03.md section 6; a03-check.js; a03-results.tsv	V8 isolate; Node rerun not performed
+A04-C1	informal argument	Finite AND/OR and bounded weighted countable AND preserve zero-true residual semantics; analytic and tensor gates under stated hypotheses	A04.md section 1	Derived; finite scalar controls passed; not Lean checked
+A04-C2	negative result	Countable OR zero-set aggregator is discontinuous in product topology; unary zero-true NOT discontinuous	A04.md section 2	Derived; not Lean checked
+A04-C3	informal argument	Uniform computable nonnegative real zero sets exactly Pi^0_1 and positive sets exactly Sigma^0_1	A04.md section 3	Derived; hierarchy background source; not Lean checked
+A04-C4	informal argument	Uniform upper semicomputable nonnegative real zero sets exactly Pi^0_2 and positive sets exactly Sigma^0_2	A04.md section 4	Derived; not Lean checked
+A04-C5	informal argument	Finite first-order arithmetic nesting has nested Boolean limit representation; diagonal truncation unsound	A04.md section 5	Derived; explicit infinite counterexamples; not Lean checked
+A04-E1	computational evidence	66066 Boolean matrices and 162 scalar gate tests, 264426 exact check groups passed	A04.md section 6; a04-check.js; a04-results.tsv	V8 isolate; Node rerun not performed

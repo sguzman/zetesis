@@ -1,0 +1,6 @@
+n	matrices	aeTrue	eaTrue	eaNotAe	aeNotEa	checks
+1	2	1	1	0	0	8
+2	16	9	7	2	4	64
+3	512	343	169	42	216	2048
+4	65536	50625	14911	2702	38416	262144
+# scalar_gate_checks	162

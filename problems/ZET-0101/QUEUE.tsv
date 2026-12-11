@@ -2,7 +2,7 @@ id	state	next_or_exit
 A01	complete	Informal constructions and boundary recorded in A01.md
 A02	complete	Exact determinant/rank/resolvent derivations and 8477 exhaustive controls in A02.md
 A03	complete	Infinite parametric family classified; symbolic ranks, abstraction limitation and exact controls archived
-A04	ready	Boolean and countable quantifier encodings, polarity and effective approximation boundaries
-A05	pending	Analytic identity and operator alternatives
+A04	complete	Compositional gates, nested limits, expressivity classification and exact controls in A04.md
+A05	ready	Weighted survival operator, normalized resolvent, sufficient zero certificates and exact controls
 A06	pending	Literature comparison and selected formal checks
 A07	pending	Synthesis and stop
