@@ -59,3 +59,6 @@ Five C suites and all twelve output files reproduced byte-for-byte from committe
 
 ## 2026-12-10 — Campaign D activation
 Owner explicitly authorized next campaign after Gemini final assessment. Six bounded packages formalized: multi-residue automatic Dirichlet recurrences, certified block-moment/exponent-ladder evaluation, exact closure, repeated additive excursions, source-linked hybrid certificates, final audit. Initial literature discovery records established recurrence antecedents; no new results claimed. D01 ready; lifecycle reset to scoped 2/5, A–C preserved. C closure structural 48702735217 and Pages 48702735187 passed. Preserve parked ZET-0102 and all unrelated work. No automatic E or publication.
+
+## 2026-12-10 — D01 shifted Dirichlet recurrence
+Canonical positive residue splitting, zero-boundary treatment, contraction, Taylor remainder and unshifted tail exponent ladder derived. 198 programs, 33120 coefficient, 11988 residue, 11988 Taylor and 2664 boundary checks passed in exact V8 rationals; 12 shift counts. Heuberger/Krenn HTML theorem D and lemma 6.3 context inspected; no novelty or formal proof. Gemini feedback incorporated. D02 ready; activation CI passed; D01 CI unverified.

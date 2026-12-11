@@ -1,0 +1,4 @@
+group	programs	states	coefficients	residues	taylors	boundaries
+exhaustive-binary	144	288	18432	7776	7776	1728
+sampled-ternary	48	144	13824	3888	3888	864
+named	6	12	864	324	324	72

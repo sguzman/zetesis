@@ -8,7 +8,7 @@ Last updated: 2026-12-10.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0102 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 Campaign D D01, multi-residue shifted automatic Dirichlet recurrence. Six bounded packages authorized; A–C concluded and preserved, C closure CI passed. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 Campaign D D02, certified accelerated automatic Dirichlet evaluation. D01 exact canonical recurrence controls passed; activation CI passed; A–C preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -351,3 +351,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 Campaign C concluded: six packages, five reproducible suites/twelve files, repaired Lean run 48702373791 passed seven declarations (new two axiom-free). Exact integration and hybrid/certificate results archived, C04 source checker gap explicit, general question open. Scoped lifecycle 5/5. Registry 102 total, 98 paused, 4 concluded, 0 active. Final closure CI unobserved. No automatic follow-on.
 
 2026-12-10 — ZET-0101 Campaign D activated. Six bounded packages combine automatic Dirichlet integral evaluation, repeated additive excursions and source-linked hybrid certificates. D01 ready, no D mathematical result claimed. Registry 102 total, 98 paused, 3 concluded, 1 active. C closure CI passed, D activation CI unobserved. No other activation or new publication.
+
+2026-12-10 — D01 complete: canonical shifted Dirichlet recurrence, Taylor error and exponent-ladder reduction; exact finite controls passed, actual accelerated evaluator pending D02. D activation CI passed; new CI unverified.

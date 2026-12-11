@@ -4,3 +4,7 @@ D02-Q1	open question	Can digit-block power moments or exponent recurrences give 
 D03-Q1	open question	Which state-dependent shifts or combinations give finite exact moment closure and special-value identities	MODEL.md	Pending D03
 D04-Q1	open question	Which guarded repeated additive excursions admit an effective digit macrostep or terminal residual summary	MODEL.md	Pending D04
 D05-Q1	open question	Can an independent finite checker validate hybrid source-to-automaton semantic linkage	MODEL.md	Pending D05
+D01-C1	informal argument	Positive canonical Dirichlet recurrence and logarithmic integral identity under bounded output and Re(s)>1; exact single-digit boundary	D01.md	Derived; finite controls passed; not Lean checked
+D01-C2	informal argument	Full shift orbit has k^j distinct depth-j parameters; recurrence contracts by k^(1-s) on bounded real domain	D01.md	Derived; twelve shift-count controls passed
+D01-C3	informal argument	Taylor remainder and unshifted tail exponent ladder with invertible matrix I-k^(-s)S	D01.md	Derived; finite Taylor tests passed; certified evaluator pending D02
+D01-E1	computational evidence	33120 coefficient, 11988 residue, 11988 Taylor and 2664 zero-boundary comparisons	 recurrence-check.js; recurrence-results.tsv; shift-results.tsv	V8 exact rational; no Node CLI or timing
