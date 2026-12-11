@@ -2,7 +2,7 @@
 
 - Status: exploring (Campaign D active; A–C concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: D02 — certified accelerated automatic Dirichlet evaluation.
+- Next action: D03 — exact integral identities and finite shift closure.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -55,3 +55,5 @@ C05 completed: [independent certificate checker](campaign-c/C05.md) for digit-so
 Owner explicitly authorized on 2026-12-10 local date, after the Gemini final assessment. [Campaign D](campaign-d/CAMPAIGN.md), [model](campaign-d/MODEL.md), [advisory](campaign-d/ADVISORY.md), [queue](campaign-d/QUEUE.tsv). Six bounded packages: multi-residue recurrence, certified general evaluation, exact closure, repeated additive excursions, source-linked certificates and audit. D01 ready; setup only, no new D theorem or experiment claimed. A–C preserved; exact integral computation remains primary alongside zero certificates.
 
 D01 completed: [canonical shifted Dirichlet recurrence](campaign-d/D01.md), exact boundary, convergence, Taylor error and exponent-ladder reduction with finite rational controls. D02 ready; actual accelerated evaluator pending.
+
+D02 completed: [certified exponent ladder](campaign-d/D02.md) evaluates dense and nonperiodic automatic residuals, including shifted and signed values, with 108 interval controls up to 512 bits. D03 ready; proofs informal.

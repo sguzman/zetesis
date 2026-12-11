@@ -62,3 +62,6 @@ Owner explicitly authorized next campaign after Gemini final assessment. Six bou
 
 ## 2026-12-10 — D01 shifted Dirichlet recurrence
 Canonical positive residue splitting, zero-boundary treatment, contraction, Taylor remainder and unshifted tail exponent ladder derived. 198 programs, 33120 coefficient, 11988 residue, 11988 Taylor and 2664 boundary checks passed in exact V8 rationals; 12 shift counts. Heuberger/Krenn HTML theorem D and lemma 6.3 context inspected; no novelty or formal proof. Gemini feedback incorporated. D02 ready; activation CI passed; D01 CI unverified.
+
+## 2026-12-10 — D02 certified exponent ladder
+Derived and executed exact outward dyadic interval evaluation with explicit Taylor tail and verified rational inverses. Six tables, 108 intervals and direct-prefix overlaps at 32/128/512 bits; independent zeta/identity and alternate N controls passed. V8 BigInt; operation counts, no runtime or general parameter claim. Gemini feedback qualified. D01 structural/Pages CI passed. D03 ready; D02 CI unverified.
