@@ -21,3 +21,7 @@ A03-C2	informal argument	Strict descent existence along a fixed guarded word is 
 A03-C3	informal argument	Guarded repeated block target search uses monotone entry powers and finite hitting preimages; extrema at first/last block entry	A03.md	Ten repeated fixtures passed; no general time bound beyond arithmetic counts
 A03-C4	counterexample	Explicit target hit lists can grow linearly with word length	 temporal-edges.tsv	Translation alternating parity controls
 A03-E1	computational evidence	27648 observation comparisons, 13824 associativity controls and 80 repeated queries	 temporal-check.js; temporal-*.tsv	Exact V8; no Collatz experiment or timing
+A04-C1	informal argument	Known guarded block chains have exact quadratic sum-of-squares endpoint certificates on N0; four-square domain encoding yields degree at most four	A04.md	Exact bounded witness controls passed; not Lean checked
+A04-C2	informal argument	Finite inclusive hit/first-hit/recurrence predicates admit explicit root polynomials and nonzero witnesses; two-ray descent has bounded-degree slack polynomial	A04.md	Exact finite controls passed; no unbounded-time inference
+A04-C3	counterexample	Same residue and branch word do not imply identical bounded target hit status	polynomial-neg.tsv	Generic floor-halving example
+A04-E1	computational evidence	5376 chain checks, 10752 predicate groups, 107520 first-time checks and degree/size controls	polynomial-check.js; polynomial-*.tsv	Exact V8; no timing or new Collatz experiment

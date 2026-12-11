@@ -12,3 +12,6 @@ Exact single-congruence pullback composition for supplied words, residue-table l
 
 ## 2026-12-11 — A03 temporal predicates
 Derived and tested exact composable target events, default constant hits, two-ray descent, extrema and recurrence, repeated interior target search with guard validation. 27648 observation comparisons, 13824 associative merges, 80 repeated queries and seven linear-size controls passed in exact V8. Feedback corrections recorded. No new Collatz experiment or Lean proof. A04 ready; CI unverified.
+
+## 2026-12-11 — A04 polynomial trajectory witnesses
+Derived fixed-word quadratic SOS chain, four-square domain conversion, inclusive hit/first-time/recurrence polynomials and bounded-degree descent slack. 5376 chain checks, 9216 tamper rejections, 10752 predicate groups, 107520 first-time checks, 257 four-square controls and cost table passed in exact V8. Gemini residue invariance rejected, C11 generating polynomial distinguished. No Collatz experiment or Lean proof. A03 structural CI passed; Pages queued. A05 ready; A04 CI unverified.

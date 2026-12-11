@@ -1,0 +1,3 @@
+case	m	modulus	detail
+same-residue-different-hit	1,3	2	floor-halving target 0, horizon 1, both odd; only 1 hits
+finite-root-inclusion	1,3	-	(t-1)(t-3) divides hit polynomial with roots 1,3,5; finite algebraic family only
