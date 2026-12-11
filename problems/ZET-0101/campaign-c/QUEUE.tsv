@@ -3,5 +3,5 @@ C01	complete	Normalized kernels, exact tails and 45 certified intervals; sensiti
 C02	complete	Reachable-span zero test, Cartier compiler, exact controls and exponential-delay witness
 C03	complete	Matched logarithmic moments give exact rational integrals; accelerated Beta tail and certified controls
 C04	complete	Bounded carry/lookahead compiler for decreasing hybrid digit rules with one-way additive transfer
-C05	ready	Independent certificate checker, semantic linkage and tamper controls; selected Lean theorem
-C06	pending	Audit synthesis and stop
+C05	complete	Independent digit, span and moment certificate checks; semantic linkage and tamper controls; Lean candidate staged
+C06	ready	Reproduce C experiments, inspect Lean result, targeted literature and final synthesis; stop

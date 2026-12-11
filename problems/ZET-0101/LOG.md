@@ -50,3 +50,6 @@ Derived matched logarithmic moment closure (scalar exact rational integrals, mat
 
 ## 2026-12-10 — C04 hybrid compiler
 Derived finite carry/lookahead invariant and B03 residue transfer for strictly decreasing digit offsets, finite low decisions, one-way additive phase. 1032 programs, 241488 direct coefficient and 1872 interval comparisons passed; shifted-power nonperiodic and 2^200+1 stress; nondecreasing guard rejected. V8 exact BigInt; no timing/Lean compiler claim. C03 CI passed. C05 ready; new CI unverified. Gemini feedback summarized with matched-offset caveat.
+
+## 2026-12-10 — C05 certificate layer
+Independent source-linked B04 digit graph, integer span and exact matched moment certificates with JSON roundtrip and tamper rejection. Results and 201-digit witness/shifted-power 4/3 fixtures archived. Lean finite graph invariant soundness theorem staged on pinned toolchain, pending. No full checker formalization or timing claim. C04 and intervening registry commit CI passed. C06 ready; preserve parked ZET-0102.

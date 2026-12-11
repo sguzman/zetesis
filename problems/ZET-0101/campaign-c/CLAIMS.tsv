@@ -19,3 +19,8 @@ C03-E1	computational evidence	24 Beta comparisons, 24 logarithmic closed-form en
 C04-C1	informal argument	Bounded carry and finite lookahead compile specified decreasing offset-digit programs with one-way B03 transfer into finite automatic residuals	C04.md	Derived; exact controls passed; not Lean checked
 C04-C2	informal argument	Shifted powers of two arise as nonrational hybrid residual; dropping decrease guard admits a high fixed point	C04.md section 3	Explicit derivation and stress controls; no general nonclosure claim
 C04-E1	computational evidence	1032 programs; 241488 coefficient and 1872 integral comparisons passed	 hybrid-check.js; hybrid-results.tsv	Exact V8 BigInt; no Node CLI or timing
+C05-C1	informal argument	Finite B04 source-linked equation checks and canonical graph invariant/trace certificates imply exact positive-input identity or witness	C05.md	Checker controls passed; selected graph theorem Lean pending
+C05-C2	informal argument	Explicit nonzero-scale integer span relations certify rational closure and canonical identity	C05.md	Exact certificate/tamper controls passed; not Lean checked
+C05-C3	informal argument	Support and row-norm contraction certify matched log integral by finite exact solve including shifted powers alpha=-1	C05.md	Exact moment checks passed; analytic theorem informal
+C05-E1	computational evidence	Valid graph, span, moment certificates and deliberate corruption controls	certificate-results.tsv; certificate-fixtures.json; certificate-check.js	V8 BigInt, no timing or Node CLI
+C05-F1	formal candidate	Canonical graph invariant soundness	../lean/ZeroCertificates.lean	Hosted check pending; no formal claim yet

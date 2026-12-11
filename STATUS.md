@@ -8,7 +8,7 @@ Last updated: 2026-12-10.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0102 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 Campaign C C05, independently checkable certificates. C01–C04 complete; bounded carry/lookahead hybrid compiler passed; C03 CI passed; A/B preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 Campaign C C06, final audit and synthesis. C01–C05 complete; independent certificate controls passed; selected Lean theorem pending; C04 CI passed; A/B preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -345,3 +345,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 C04 complete: finite bounded carry/lookahead hybrid compiler; 1032 programs, 241488 coefficient and 1872 interval comparisons passed. Nonperiodic shifted-power stress and guard rejection passed. C05 ready; proofs informal; new CI unverified.
 
 2026-12-10 — ZET-0102 parked intake: execution-context recursion and process identity, distinct from historical guarded recursion. Original intuition, competing cycle semantics, counterexamples and preliminary prior-work links archived. Intake 1/5; no campaign, implementation or website publication. Registry now 102 entries; active ZET-0101 campaign unaffected. Structural CI unverified at intake.
+
+2026-12-10 — ZET-0101 C05 complete: independent digit/source, span and matched moment certificates; valid/tamper tests passed. Selected finite Lean graph theorem staged, not checked yet. C06 ready. Registry 102 total including parked ZET-0102; no unrelated changes.

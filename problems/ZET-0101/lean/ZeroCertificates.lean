@@ -62,3 +62,42 @@ end Zetesis.ZeroCertificates
 #print axioms Zetesis.ZeroCertificates.rank_bound
 #print axioms Zetesis.ZeroCertificates.rank_terminates
 #print axioms Zetesis.ZeroCertificates.closed_nonterminal
+
+namespace Zetesis.ZeroCertificates
+
+/-- Traverse the finite digit transition table, least significant digit first. -/
+def walkDigits {Q k : Nat} (step : Fin Q → Fin k → Fin Q)
+    (q : Fin Q) : List (Fin k) → Fin Q
+  | [] => q
+  | r :: rs => walkDigits step (step q r) rs
+
+/-- The finite certificate obligations: initial membership, closure, and rejection
+    after every nonzero final digit. Padding and the empty word are excluded. -/
+def DigitZeroCertificate {Q k : Nat} (step : Fin Q → Fin k → Fin Q)
+    (bad invariant : Fin Q → Bool) (start : Fin Q) : Prop :=
+  invariant start = true ∧
+  (∀ q r, invariant q = true → invariant (step q r) = true) ∧
+  (∀ q r, invariant q = true → r.val ≠ 0 → bad (step q r) = false)
+
+theorem walkDigits_invariant {Q k : Nat} (step : Fin Q → Fin k → Fin Q)
+    (invariant : Fin Q → Bool)
+    (closed : ∀ q r, invariant q = true → invariant (step q r) = true)
+    (w : List (Fin k)) (q : Fin Q) (hq : invariant q = true) :
+    invariant (walkDigits step q w) = true := by
+  induction w generalizing q with
+  | nil => exact hq
+  | cons r rs ih =>
+    exact ih (step q r) (closed q r hq)
+
+theorem digit_zero_certificate_sound {Q k : Nat}
+    (step : Fin Q → Fin k → Fin Q) (bad invariant : Fin Q → Bool)
+    (start : Fin Q) (cert : DigitZeroCertificate step bad invariant start)
+    (prefix : List (Fin k)) (last : Fin k) (hlast : last.val ≠ 0) :
+    bad (step (walkDigits step start prefix) last) = false := by
+  exact cert.2.2 _ last
+    (walkDigits_invariant step invariant cert.2.1 prefix start cert.1) hlast
+
+end Zetesis.ZeroCertificates
+
+#print axioms Zetesis.ZeroCertificates.walkDigits_invariant
+#print axioms Zetesis.ZeroCertificates.digit_zero_certificate_sound
