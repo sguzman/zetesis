@@ -1,8 +1,8 @@
 # ZET-0101 — Analytic Encoding of Unbounded Logical Computation
 
-- Status: exploring (Campaign B active; Campaign A concluded).
+- Status: concluded (Campaigns A and B; unrestricted question remains open).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: B05 — evidence audit, literature comparison, formal checks and synthesis.
+- Next action: None; further work requires owner authorization.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -18,7 +18,7 @@ Finite Boolean composition, countable quantification, recursion, unbounded execu
 [ZET-0027](../ZET-0027/PROBLEM.md), [ZET-0029](../ZET-0029/PROBLEM.md), [ZET-0079](../ZET-0079/PROBLEM.md), [ZET-0100](../ZET-0100/PROBLEM.md), [ZET-0099](../ZET-0099/PROBLEM.md). Their parked states remain unchanged. This is the central active synthesis, not a separate duplicate campaign for each predecessor.
 
 ## Evidence and roadmap
-[Campaign](CAMPAIGN.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [first mathematical analysis](A01.md), [handoff](HANDOFF.md). A01 establishes a baseline and a precise uniform obstruction, with informal mathematical arguments only. [A02](A02.md) derives exact finite-state determinant, rank and resolvent certificates; exhaustive small controls passed. [A03](A03.md) gives a uniform exact-zero classification of an infinite parametric family of infinite-state computations using finite ranking and cycle certificates, with symbolic and orbit controls. [A04](A04.md) gives compositional gates, nested quantifier limit encodings, exact uniform effective-real/upper-semicomputable expressivity boundaries, and exhaustive finite controls. [A05](A05.md) derives weighted Abel-resolvent, fixed-point and dual occupation-measure certificates, with rational infinite-state controls and a heavy-tail counterexample. [A06](A06.md) compares antecedents, derives exact integral shortcuts for periodic residuals, and stages core Lean proof candidates. No checked Lean result, novelty or Collatz solution claimed. No PUBLIC.md or external publication authorized.
+[Campaign](CAMPAIGN.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [first mathematical analysis](A01.md), [handoff](HANDOFF.md). A01 establishes a baseline and a precise uniform obstruction, with informal mathematical arguments only. [A02](A02.md) derives exact finite-state determinant, rank and resolvent certificates; exhaustive small controls passed. [A03](A03.md) gives a uniform exact-zero classification of an infinite parametric family of infinite-state computations using finite ranking and cycle certificates, with symbolic and orbit controls. [A04](A04.md) gives compositional gates, nested quantifier limit encodings, exact uniform effective-real/upper-semicomputable expressivity boundaries, and exhaustive finite controls. [A05](A05.md) derives weighted Abel-resolvent, fixed-point and dual occupation-measure certificates, with rational infinite-state controls and a heavy-tail counterexample. [A06](A06.md) compares antecedents, derives exact integral shortcuts for periodic residuals, and stages core Lean proof candidates. Five selected core Lean lemmas subsequently checked in B05; broader analytic proofs remain informal. No novelty or Collatz solution claimed. No PUBLIC.md or external publication authorized.
 
 ## Campaign A conclusion
 [Final report](REPORT.md) and [evidence audit](AUDIT.tsv). All seven bounded packages completed. Exact computational controls reproduced; three symbolic integral checks independently reproduced. Lean candidates remain unverified (hosted run queued at closure), so verification milestone remains 0. Conclusion milestone is complete. No universal solution or novelty claimed. No publication or automatic follow-on.
@@ -31,3 +31,6 @@ B02 completed: [compact rational representation and certified integration](campa
 B03 completed: [finite-control one-counter compiler](campaign-b/B03.md) constructs a rational residual per initial control, with 7380 programs and 109790 oracle comparisons passed. B04 ready; mathematical proofs informal.
 
 B04 completed: [digit-recursive compiler](campaign-b/B04.md) generates nonrational functional equations, exact graph zero tests and certified sparse integral evaluations. B05 ready. A06 Lean setup failed before proof checking; first repair staged.
+
+## Campaign B conclusion
+[Final report](campaign-b/REPORT.md), [experiment audit](campaign-b/AUDIT.tsv), [formal audit](campaign-b/FORMAL-AUDIT.txt). B01–B05 complete, positive constructive acceptance criteria met on restricted classes; all four harnesses reproduced, five A core Lean declarations checked. Verification milestone awarded for scoped reproducibility and selected formal checks, not formal proof of B compilers. General question open. No automatic follow-on.

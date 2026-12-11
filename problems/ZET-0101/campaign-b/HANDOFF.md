@@ -1,2 +1,2 @@
-# B04 complete
-Read CAMPAIGN.md, QUEUE.tsv, B01–B04.md, source and result TSVs. B05 ready: reproduce all archived B outputs; targeted prior art on one-counter reachability and automatic sequences/Mahler equations; inspect new Lean run (first repair: missing manifest); at most one additional repair if actionable. Report actual verification separately, no wait loop or automatic Campaign C. Preserve integral evaluation as legitimate progress.
+# Campaign B concluded
+Read REPORT.md, AUDIT.tsv, FORMAL-AUDIT.txt and CLAIMS.tsv. All five packages complete. B compiler proofs informal; five A core Lean declarations checked in run 48694574233, no unexpected axioms. Original general problem remains open. A possible future hybrid additive/digit recursion campaign is documented as a lead only; explicit owner authorization required. No automatic Campaign C, no unrelated research or publication.

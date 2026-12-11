@@ -11,3 +11,6 @@ B03-E1	computational evidence	7380 programs, 14760 residuals, 109790 start compa
 B04-C1	informal argument	Digit-recursive finite control programs admit unique analytic coupled functional equations and exact graph zero test	B04.md	Derived; not Lean checked
 B04-C2	informal argument	Powers-of-two residual nonrational; functional-equation integral has logarithmic number of retained terms at b bits	B04.md	Derived; stress passed; not Lean checked
 B04-E1	computational evidence	5898 programs; 1128064 coefficient and 17626 integral comparisons passed	 digit-recursive.js; small-digit-results.tsv; digit-stress.tsv	Exact V8 execution; Node not run
+B05-E1	computational evidence	Four B harnesses reproduced all six result TSVs byte-identically	AUDIT.tsv; REPORT.md	V8 rerun passed; no timing or independent implementation
+B05-F1	formal proof	Five A core zero/rank/invariant theorems checked with Lean 4.19.0	FORMAL-AUDIT.txt; ../lean/ZeroCertificates.lean	Run 48694574233 success; only standard allowed axioms; B compiler claims remain informal
+B05-L1	literature comparison	One-counter reachability and automatic/Mahler sequence frameworks established antecedents	REPORT.md	Targeted abstract/record comparison, not novelty audit

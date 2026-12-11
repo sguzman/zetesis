@@ -1,0 +1,15 @@
+Hosted run https://github.com/sguzman/zetesis/actions/runs/48694574233
+Job https://github.com/sguzman/zetesis/actions/runs/48694574233/job/149678332865
+Source commit 4ce9c7b733a009fde6eea439d57cdcac45a3d0a9
+Lean package pin: leanprover/lean4:v4.19.0
+Build and separate Axiom audit steps successful. Extracted actual log lines (UTC 2026-12-11 01:59:52):
+Built ZeroCertificates
+Build completed successfully.
+Run lake env lean ZeroCertificates.lean
+'Zetesis.ZeroCertificates.and_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zetesis.ZeroCertificates.or_zero' does not depend on any axioms
+'Zetesis.ZeroCertificates.rank_bound' depends on axioms: [propext, Quot.sound]
+'Zetesis.ZeroCertificates.rank_terminates' depends on axioms: [propext, Quot.sound]
+'Zetesis.ZeroCertificates.closed_nonterminal' does not depend on any axioms
+Job conclusion success; no unexpected axiom or sorryAx in listed theorems.
+Scope: exactly these five declarations; B compiler theorems not formally checked.

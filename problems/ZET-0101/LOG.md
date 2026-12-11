@@ -32,3 +32,6 @@ Derived and tested compact rational residual compiler for deterministic bounded 
 
 ## 2026-12-10 — B04 digit recursion
 Derived nonperiodic functional-equation compiler and graph zero certificate, 5898 programs, 1128064 coefficient comparisons and 17626 integral comparisons passed; powers-of-two stress to 4096 bits. V8 exact endpoints, no Node CLI or timing claim. A06 CI failed at missing Lake manifest before proof checking; first repair added manifest, pending. B05 ready; investigation complete.
+
+## 2026-12-10 — B05 conclusion
+All four B scripts reran with six byte-identical TSVs. Scoped computational audit plus actual successful Lean 4.19.0 build and axiom audit of five A core lemmas, run 48694574233, job 149678332865; no sorryAx or unexpected axioms. B04 structural and approved Pages checks passed. B compiler proofs remain informal. Targeted one-counter/automatic/Mahler antecedent comparison; no novelty claim. B bounded acceptance met, lifecycle 5/5 for scoped work, general question open. Report and handoff archived; no automatic follow-on. Closure CI unobserved.
