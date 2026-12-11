@@ -15,3 +15,6 @@ Derived and tested exact composable target events, default constant hits, two-ra
 
 ## 2026-12-11 — A04 polynomial trajectory witnesses
 Derived fixed-word quadratic SOS chain, four-square domain conversion, inclusive hit/first-time/recurrence polynomials and bounded-degree descent slack. 5376 chain checks, 9216 tamper rejections, 10752 predicate groups, 107520 first-time checks, 257 four-square controls and cost table passed in exact V8. Gemini residue invariance rejected, C11 generating polynomial distinguished. No Collatz experiment or Lean proof. A03 structural CI passed; Pages queued. A05 ready; A04 CI unverified.
+
+## 2026-12-11 — A05 unbounded reachability
+Derived least/greatest fixed points and discounted contraction, finite arithmetic-ray induction and avoidance proof rules. 4330 finite graph/target systems, 17066 state comparisons, five generic infinite-domain certificates, 41 corruptions rejected and censorship controls passed in V8. Gemini corrections recorded. A04 structural and Pages CI passed. A06 ready; new CI unverified. No Collatz experiment or Lean proof.

@@ -3,6 +3,6 @@ A01	complete	Exact guarded affine/polynomial baseline, unit residue coding and n
 A02	complete	Exact modular guard composition, residue tables, guarded powers and coefficient controls
 A03	complete	Exact half-open event algebra, descent thresholds, extrema/recurrence and guarded repeated interior hits
 A04	complete	Exact endpoint/temporal polynomial witnesses, compact descent and degree/size controls
-A05	ready	Unbounded reachability fixed points and independent ranking/avoidance certificates
-A06	pending	General synthesis, discriminating controls and Collatz-specific research obligations
+A05	complete	Least fixed point, discounted transform and finite arithmetic-ray induction/avoidance certificates
+A06	ready	General synthesis, discriminating controls and Collatz-specific research obligations
 A07	pending	Reproduction, formal/claims/literature audit and closure

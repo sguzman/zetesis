@@ -8,7 +8,7 @@ Last updated: 2026-12-11.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. ZET-0101 final closure CI passed.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0104 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0103 Campaign A A05, unbounded reachability and independent certificates. A01–A04 controls passed; ZET-0101 A–D concluded and closure CI passed. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0103 Campaign A A06, unified mathematical toolkit and Collatz research obligations. A01–A05 controls passed; ZET-0101 A–D concluded and closure CI passed. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 - ZET-0104 Neural Approximation Spectroscopy: intake registered and parked by owner request; no research campaign authorized. Related to ZET-0004, 0025, 0074, 0093 and 0096; no novelty claim.
 
@@ -375,3 +375,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-11 — ZET-0103 A03 complete: half-open event algebra, descent thresholds, extrema/recurrence and guarded repeated interior-hit controls passed. A04 ready. CI unverified.
 
 2026-12-11 — ZET-0103 A04 complete: polynomial endpoint and temporal witnesses, compact descent, exact controls and size accounting. A05 ready; no formal check or Collatz-specific experiment. CI unverified.
+
+2026-12-11 — ZET-0103 A05 complete: least fixed points, discounted transform, finite arithmetic-ray reachability and avoidance certificates; exact controls passed. A06 ready; A04 CI passed, new CI unverified.

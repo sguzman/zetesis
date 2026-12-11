@@ -1,0 +1,5 @@
+q	graphs	systems	fp	nonunique	states	dual	ranks	avoid	transform
+1	1	2	3	1	2	2	0	1	2
+2	4	16	26	8	32	16	4	12	32
+3	27	216	366	108	648	216	126	198	648
+4	256	4096	7128	2048	16384	4096	3936	4256	16384
