@@ -1,0 +1,10 @@
+id	kind	statement	evidence	verification
+A-C01	definition	C(m,n)=T^n(m) for total deterministic T; time zero included	MODEL.md	Conventions
+A-C02	informal argument	Integer parity/equality masks and Boolean products encode finite endpoint, by-time and first-hit predicates	MODEL.md	Baseline identities; controls pending A01/A03
+A-C03	negative result	Single real polynomial cannot agree with standard Collatz at every positive integer	MODEL.md	Elementary infinite-root argument; not a general polynomial encoding obstruction
+A-C04	prior work	DPRM represents recursively enumerable relations by existential integer polynomial equations	MODEL.md	Scholarpedia and AFP search records; no explicit fixed-size Collatz polynomial constructed
+A-C05	informal argument	Finite-horizon polynomial witness systems encode actual trajectory with explicit parity/integer constraints	MODEL.md	Derived baseline; A04 audit pending
+A-C06	informal argument	Reach and avoidance correspond to least and greatest fixed points, not arbitrary solutions of recurrence	MODEL.md	Candidate derivation and independent certificates pending A05
+A-Q01	open question	Useful parameterized symbolic representations and cost reductions	CAMPAIGN.md	Pending A01/A02
+A-Q02	open question	Composable trajectory logic with useful structural closure	CAMPAIGN.md	Pending A03/A04
+A-Q03	open question	Noncircular unbounded reachability reductions and certificates	CAMPAIGN.md	Pending A05/A06

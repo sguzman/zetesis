@@ -1,0 +1,8 @@
+id	state	next_or_exit
+A01	ready	Exact representation baseline, finite-time semantics, cost taxonomy and toy controls
+A02	pending	Guarded symbolic composition, block powers and structural evaluation shortcuts
+A03	pending	Composable temporal predicates and segment summaries
+A04	pending	Polynomial witness systems and fixed-size existential representation boundary
+A05	pending	Unbounded reachability fixed points and independent certificates
+A06	pending	General synthesis, discriminating controls and Collatz-specific research obligations
+A07	pending	Reproduction, formal/claims/literature audit and closure
