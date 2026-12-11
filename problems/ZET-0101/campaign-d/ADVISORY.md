@@ -1,0 +1,5 @@
+# Research collaboration notes
+
+Owner authorized Campaign D after reviewing Gemini's final assessment of Campaigns A–C. Three adopted directions: (1) interacting residue classes and shifted automatic Dirichlet series; (2) accelerated additive excursions, including repeated mixed phases; (3) end-to-end source-linked hybrid certificates. Prioritize integral values and shortcuts, then expressiveness and verification. Existing automatic/regular Dirichlet literature is an antecedent, not evidence of new theorem priority.
+
+Clarifications: C06 reproduced five suites with twelve output files, not twelve independent suites. Seven Lean declarations checked, the two new graph theorems are axiom-free and earlier ones use only standard listed axioms; not full compiler or analytic verification. Mere coprime multiplication does not prove undecidability or escape from Mahler classes. Finite corruption tests do not prove universal checker soundness. A–C scope and limitations remain intact. No raw transcript stored. Further feedback can be incorporated within the approved bounded queue; new unrelated research requires authorization.

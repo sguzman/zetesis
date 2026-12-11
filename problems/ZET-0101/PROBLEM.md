@@ -1,8 +1,8 @@
 # ZET-0101 — Analytic Encoding of Unbounded Logical Computation
 
-- Status: concluded (Campaigns A, B and C; unrestricted question remains open).
+- Status: exploring (Campaign D active; A–C concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: None; further work requires owner authorization.
+- Next action: D01 — multi-residue shifted automatic Dirichlet recurrence.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -50,3 +50,6 @@ C05 completed: [independent certificate checker](campaign-c/C05.md) for digit-so
 
 ## Campaign C conclusion
 [Final report](campaign-c/REPORT.md), [experiment audit](campaign-c/AUDIT.tsv), [formal audit](campaign-c/FORMAL-AUDIT.txt). All six bounded packages complete; positive results include alternative kernels, exact polynomial-Mahler identity test, rational matched log integrals, bounded carry hybrid compiler, independent finite certificates. Five suites/twelve outputs reproduced; two additional finite graph Lean lemmas checked (seven total), both new lemmas axiom-free. Hybrid source reduction and analytic theorems remain informal; no universal decision or novelty claim. No automatic follow-on.
+
+## Campaign D — automatic Dirichlet integrals and compositional recursion
+Owner explicitly authorized on 2026-12-10 local date, after the Gemini final assessment. [Campaign D](campaign-d/CAMPAIGN.md), [model](campaign-d/MODEL.md), [advisory](campaign-d/ADVISORY.md), [queue](campaign-d/QUEUE.tsv). Six bounded packages: multi-residue recurrence, certified general evaluation, exact closure, repeated additive excursions, source-linked certificates and audit. D01 ready; setup only, no new D theorem or experiment claimed. A–C preserved; exact integral computation remains primary alongside zero certificates.

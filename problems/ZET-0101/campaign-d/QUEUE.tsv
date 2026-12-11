@@ -1,0 +1,7 @@
+id	state	next_or_exit
+D01	ready	Multi-residue shifted Dirichlet recurrence and exact canonical coefficient controls
+D02	pending	Certified block-moment or exponent-ladder evaluation and cost comparison
+D03	pending	Exact special-value and finite closure criteria; positive and failure controls
+D04	pending	Accelerated repeated additive excursions with guarded digit macrosteps
+D05	pending	Independent hybrid source reduction certificates and selected Lean verification
+D06	pending	Reproduction literature formal audit and synthesis; stop
