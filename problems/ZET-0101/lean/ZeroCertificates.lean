@@ -92,10 +92,10 @@ theorem walkDigits_invariant {Q k : Nat} (step : Fin Q → Fin k → Fin Q)
 theorem digit_zero_certificate_sound {Q k : Nat}
     (step : Fin Q → Fin k → Fin Q) (bad invariant : Fin Q → Bool)
     (start : Fin Q) (cert : DigitZeroCertificate step bad invariant start)
-    (prefix : List (Fin k)) (last : Fin k) (hlast : last.val ≠ 0) :
-    bad (step (walkDigits step start prefix) last) = false := by
+    (digits : List (Fin k)) (last : Fin k) (hlast : last.val ≠ 0) :
+    bad (step (walkDigits step start digits) last) = false := by
   exact cert.2.2 _ last
-    (walkDigits_invariant step invariant cert.2.1 prefix start cert.1) hlast
+    (walkDigits_invariant step invariant cert.2.1 digits start cert.1) hlast
 
 end Zetesis.ZeroCertificates
 
