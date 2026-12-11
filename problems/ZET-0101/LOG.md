@@ -38,3 +38,6 @@ All four B scripts reran with six byte-identical TSVs. Scoped computational audi
 
 ## 2026-12-10 — Campaign C activation
 Owner explicitly authorized next campaign using both Gemini assessments and our proposed directions. Scoped six packages, preserved kernel/integration research and added precise finite linear identity testing, hybrid fragment exploration and certificate generation. Qualified unsupported carry/Turing-completeness/non-Mahler claims in ADVISORY.md. Setup only; C01 ready. B closure structural 48695011369 and Pages 48695011480 passed. Active lifecycle 2/5; B historical 5/5 preserved. No other activation or publication changes.
+
+## 2026-12-10 — C01 alternative integral kernels
+Normalized geometric and polynomial kernels; full-support zero equivalence, exact tails, black-box tradeoff and structural sparse/parity integral shortcuts. 12 visibility rows, 258 exact tail identities, 45 certified intervals and 27 direct-prefix overlap checks passed in V8 BigInt. No timing or general speedup claim; proofs informal. Additional Gemini feedback summarized with Mellin and convergence corrections. C02 ready. Activation CI 48696202263 and Pages 48696202131 passed; C01 CI unverified. No publication.

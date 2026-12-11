@@ -4,3 +4,7 @@ C02-Q1	open question	Which finite digit linear representations admit efficient e
 C03-Q1	open question	Can functional-equation moment recursions reduce certified integral computation cost or yield closed expressions	MODEL.md	Pending C03
 C04-Q1	open question	Which explicit additive-digit hybrid fragments admit sound finite analytic compilers	MODEL.md	Pending C04
 C05-Q1	open question	Can a small independent checker verify semantic linkage and exact-zero certificates from compiler output	MODEL.md	Pending C05
+C01-C1	informal argument	Normalized polynomial kernels m>=1 have full-support exact beta weights and explicit telescoping tails; same zero semantics as geometric kernel	C01.md	Derived; 258 tail identities checked; not Lean checked
+C01-C2	informal argument	Black-box prefix uncertainty equals full tail; decreasing summable moment weights satisfy n*w(n)->0	C01.md	Derived; not formally checked
+C01-C3	informal argument	Sparse powers and parity structure enable fast certified evaluation despite polynomial generic tail; explicit normalized parity formulas	C01.md	Derived; exact interval controls and independent prefix overlap checks passed; not Lean checked
+C01-E1	computational evidence	12 visibility rows, 258 tail identity checks, 45 certified intervals and 27 direct-prefix overlap checks passed	kernel-check.js; visibility.tsv; evaluation.tsv; kernel-checks.tsv	V8 BigInt execution; no Node CLI or timing

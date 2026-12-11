@@ -1,6 +1,6 @@
 id	state	next_or_exit
-C01	ready	Alternative kernels and certified visibility/tail/cost comparison
-C02	pending	Finite linear representation identity tests and Mahler literature
+C01	complete	Normalized kernels, exact tails and 45 certified intervals; sensitivity and structural cost comparisons
+C02	ready	Exact rational reachable-span identity test, canonical digit words and finite witnesses
 C03	pending	Moment recursion and integral evaluation shortcuts
 C04	pending	Hybrid cascades and bounded carry-aware recursion with sound controls
 C05	pending	Certificate generation and independent soundness checker
