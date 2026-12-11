@@ -3,7 +3,7 @@
 - Status: exploring (Campaign A active).
 - Field: Discrete dynamics · Symbolic iteration · Algebraic logic · Reachability.
 - Owner authorization: 2026-12-11, begin the proposed three-track research direction, incorporate useful independent feedback.
-- Next action: A02 — guarded symbolic composition and structural shortcuts.
+- Next action: A03 — composable trajectory predicates and segment summaries.
 - Budget: bounded desk mathematics and small CPU-only general mathematical controls; Collatz-specific work belongs in the dedicated repository, with a separately explicit scope and budget before experiments. No paid compute, external publication or manuscript.
 
 ## Owner's original question (verbatim excerpts)
@@ -32,6 +32,8 @@ C. Unbounded reachability: algebraic and analytic reductions, existential polyno
 
 ## Active roadmap
 
-[Campaign A](CAMPAIGN.md), [starting model](MODEL.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [advisory](ADVISORY.md), [handoff](HANDOFF.md). A01 complete; A02 ready. [Exact baseline and controls](A01.md). No novelty claim.
+[Campaign A](CAMPAIGN.md), [starting model](MODEL.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [advisory](ADVISORY.md), [handoff](HANDOFF.md). A01–A02 complete; A03 ready. [Exact baseline and controls](A01.md). No novelty claim.
 
 A01 derived exact generic guarded-affine and polynomial witness equivalence, uniform-unit residue/shift coding and limitations; 7168 baseline comparisons and 10457 word classifications passed. Mathematical arguments informal.
+
+A02 completed: [guarded symbolic composition and iteration](A02.md), exact modular pullback guards, unit residue tables, guarded repeat powers, finite polynomial observables; 2039 word summaries and 7680 table queries tested. Proofs informal, no bit-time or novelty claim.

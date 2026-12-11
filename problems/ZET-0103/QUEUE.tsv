@@ -1,7 +1,7 @@
 id	state	next_or_exit
 A01	complete	Exact guarded affine/polynomial baseline, unit residue coding and negative controls passed
-A02	ready	Guarded symbolic composition, block powers and structural evaluation shortcuts
-A03	pending	Composable temporal predicates and segment summaries
+A02	complete	Exact modular guard composition, residue tables, guarded powers and coefficient controls
+A03	ready	Composable temporal predicates and segment summaries; preserve internal visits and boundaries
 A04	pending	Polynomial witness systems and fixed-size existential representation boundary
 A05	pending	Unbounded reachability fixed points and independent certificates
 A06	pending	General synthesis, discriminating controls and Collatz-specific research obligations

@@ -1,0 +1,8 @@
+name	depth	words	empty	members	endpoints	assoc	representatives
+mixed	5	63	31	4032	384	63	96
+constant	5	364	348	23296	384	364	48
+translation	5	63	52	4032	384	63	33
+halving	5	63	0	4032	384	63	189
+ternary-unit	5	364	0	23296	384	364	1092
+quaternary-unit	4	341	0	21824	320	341	1023
+quinary-unit	4	781	0	49984	320	781	2343

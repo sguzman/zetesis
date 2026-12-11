@@ -6,3 +6,6 @@ Owner authorized the three-track depth-wise trajectory logic research following 
 
 ## 2026-12-11 — A01 exact representation baseline
 Derived guarded affine elimination, one-hot polynomial witnesses and unit-residue coding with inverse-limit shift. Corrected Gemini standard/shortcut conflation, frequency and witness-size claims; literature abstract/tuple statement inspected. 7168 baseline comparisons, 12288 witness corruptions rejected, 10457 word classes and 20914 lift/shift comparisons passed in V8 BigInt. Three negative controls. No new Collatz experiment or Lean proof. A02 ready; activation CI last observed queued; A01 CI unverified.
+
+## 2026-12-11 — A02 guarded composition and structural shortcuts
+Exact single-congruence pullback composition for supplied words, residue-table lifting and verified repeated powers; polynomial observable closure. 2039 word summaries, 130496 membership comparisons, 7680 table queries, 56 power controls and 896 observable comparisons passed in V8 BigInt. Gemini composition order, guard and complexity caveats recorded. No Collatz-specific experiment or formal proof. Preserved concurrent parked ZET-0104 intake. A03 ready; CI unverified.

@@ -1,0 +1,8 @@
+name	word	repetitions	steps	accepted	ops	cases	reject	maxOps	maxGuardBits	maxCoeffBits	endpoint
+translation-alternating	01	64	128	true	7	8	0	7	2	8	128
+translation-invalid-repeat	0	128	128	false	8	8	6	8	2	1	-
+halving-valid	0	128	128	true	8	8	0	8	129	129	1
+halving-invalid	0	128	128	false	8	8	6	8	129	129	-
+constant-cycle	1	128	128	true	8	8	0	8	2	1	1
+empty-word	-	128	0	true	8	8	0	8	1	1	7
+unit-repeated	0	128	128	true	8	8	0	8	203	203	1
