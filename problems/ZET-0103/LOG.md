@@ -9,3 +9,6 @@ Derived guarded affine elimination, one-hot polynomial witnesses and unit-residu
 
 ## 2026-12-11 — A02 guarded composition and structural shortcuts
 Exact single-congruence pullback composition for supplied words, residue-table lifting and verified repeated powers; polynomial observable closure. 2039 word summaries, 130496 membership comparisons, 7680 table queries, 56 power controls and 896 observable comparisons passed in V8 BigInt. Gemini composition order, guard and complexity caveats recorded. No Collatz-specific experiment or formal proof. Preserved concurrent parked ZET-0104 intake. A03 ready; CI unverified.
+
+## 2026-12-11 — A03 temporal predicates
+Derived and tested exact composable target events, default constant hits, two-ray descent, extrema and recurrence, repeated interior target search with guard validation. 27648 observation comparisons, 13824 associative merges, 80 repeated queries and seven linear-size controls passed in exact V8. Feedback corrections recorded. No new Collatz experiment or Lean proof. A04 ready; CI unverified.

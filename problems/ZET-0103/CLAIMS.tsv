@@ -16,3 +16,8 @@ A02-C1	informal argument	Every supplied word in A01 residue-affine grammar has e
 A02-C2	informal argument	Unit class residue tables give constant-count BigInt operations per L-step block after finite exponential setup	A02.md	Finite batch controls passed; no bit-time speedup claim
 A02-C3	informal argument	Guarded repeated-word powers use logarithmically many compositions and preserve exact admissibility; fixed-degree polynomial observables close under supplied affine maps	A02.md	Power and coefficient controls passed
 A02-E1	computational evidence	2039 word summaries, 130496 membership tests, 7680 table queries, 56 power and 896 observable checks	composition-check.js; composition-*.tsv	Exact V8; no timing or Collatz-specific experiment
+A03-C1	informal argument	Half-open first-hit events compose by min, time shift and affine pullback; constant prefixes give default times	A03.md	Exact generic controls passed; not Lean checked
+A03-C2	informal argument	Strict descent existence along a fixed guarded word is union of at most two integer rays; extrema and recurrence via affine forms	A03.md	Finite controls passed; first descent may require more data
+A03-C3	informal argument	Guarded repeated block target search uses monotone entry powers and finite hitting preimages; extrema at first/last block entry	A03.md	Ten repeated fixtures passed; no general time bound beyond arithmetic counts
+A03-C4	counterexample	Explicit target hit lists can grow linearly with word length	 temporal-edges.tsv	Translation alternating parity controls
+A03-E1	computational evidence	27648 observation comparisons, 13824 associativity controls and 80 repeated queries	 temporal-check.js; temporal-*.tsv	Exact V8; no Collatz experiment or timing

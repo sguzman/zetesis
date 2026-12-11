@@ -1,0 +1,11 @@
+name	steps	tests	rejected	target	first	min	max	fullGuardOps	fullPowerCalls	fullAffineOps	powerCalls	affineOps	guardOps
+translation-interior	128	8	0	71	71	0	128	7	8	54	27	133	28
+translation-endpoint	128	8	0	128	128	0	128	7	7	52	26	131	28
+translation-absent	128	8	0	129	Infinity	0	128	7	7	52	26	131	28
+halving	128	8	0	8	125	1	340282366920938463463374607431768211456	8	9	83	28	162	29
+fixed-cycle	128	8	0	1	1	0	1	7	2	12	11	41	28
+constant-entry	128	8	0	1	1	1	4	7	2	12	11	41	28
+constant-initial	128	8	0	4	0	1	4	7	2	12	11	41	28
+invalid-repeat	128	8	6	7	invalid	-	-	8	0	0	0	0	29
+empty-word	0	8	0	7	0	7	7	8	0	0	0	0	29
+unit-halving	128	8	0	1	128	1	11790184577738583171520872861412518665678211592275841109096961	8	2	14	11	43	29
