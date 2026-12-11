@@ -35,3 +35,6 @@ Derived nonperiodic functional-equation compiler and graph zero certificate, 589
 
 ## 2026-12-10 — B05 conclusion
 All four B scripts reran with six byte-identical TSVs. Scoped computational audit plus actual successful Lean 4.19.0 build and axiom audit of five A core lemmas, run 48694574233, job 149678332865; no sorryAx or unexpected axioms. B04 structural and approved Pages checks passed. B compiler proofs remain informal. Targeted one-counter/automatic/Mahler antecedent comparison; no novelty claim. B bounded acceptance met, lifecycle 5/5 for scoped work, general question open. Report and handoff archived; no automatic follow-on. Closure CI unobserved.
+
+## 2026-12-10 — Campaign C activation
+Owner explicitly authorized next campaign using both Gemini assessments and our proposed directions. Scoped six packages, preserved kernel/integration research and added precise finite linear identity testing, hybrid fragment exploration and certificate generation. Qualified unsupported carry/Turing-completeness/non-Mahler claims in ADVISORY.md. Setup only; C01 ready. B closure structural 48695011369 and Pages 48695011480 passed. Active lifecycle 2/5; B historical 5/5 preserved. No other activation or publication changes.

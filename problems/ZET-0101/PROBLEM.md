@@ -1,8 +1,8 @@
 # ZET-0101 — Analytic Encoding of Unbounded Logical Computation
 
-- Status: concluded (Campaigns A and B; unrestricted question remains open).
+- Status: exploring (Campaign C active; A and B concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: None; further work requires owner authorization.
+- Next action: C01 — alternative integral encodings and certified sensitivity/convergence comparisons.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -34,3 +34,6 @@ B04 completed: [digit-recursive compiler](campaign-b/B04.md) generates nonration
 
 ## Campaign B conclusion
 [Final report](campaign-b/REPORT.md), [experiment audit](campaign-b/AUDIT.tsv), [formal audit](campaign-b/FORMAL-AUDIT.txt). B01–B05 complete, positive constructive acceptance criteria met on restricted classes; all four harnesses reproduced, five A core Lean declarations checked. Verification milestone awarded for scoped reproducibility and selected formal checks, not formal proof of B compilers. General question open. No automatic follow-on.
+
+## Campaign C — analytic evaluation and hybrid computation
+Owner authorized setup on 2026-12-10, incorporating both external Gemini assessments and the prior recommended directions. [Campaign C](campaign-c/CAMPAIGN.md), [model](campaign-c/MODEL.md), [advisory assessment](campaign-c/ADVISORY.md), [queue](campaign-c/QUEUE.tsv). Six bounded packages cover alternative kernels, symbolic identity tests, integration of functional equations, hybrid recursion, independently checkable certificates and final audit. C01 ready; no C results claimed at setup. A/B remain historical. Exact zero is a minimum, not a method restriction.

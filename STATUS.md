@@ -4,11 +4,11 @@ Last updated: 2026-12-10.
 
 ## Current snapshot
 
-- Registry: 101 problems, 97 paused, 4 concluded, 0 active. ZET-0014, ZET-0071, ZET-0072 and ZET-0101 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- Registry: 101 problems, 97 paused, 3 concluded, 1 active (ZET-0101 Campaign C). ZET-0014, ZET-0071, ZET-0072 and ZET-0101 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0101 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: none. ZET-0101 Campaign B concluded with constructive restricted-class compilers, six reproducible outputs, and five checked A core Lean lemmas; general question open; explicit owner resumption required. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 Campaign C C01, alternative integral encodings. Owner authorized six bounded packages; A/B concluded and preserved; B closure CI passed. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -333,3 +333,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 B04 complete; 5898 digit programs, 1128064 coefficient checks, 17626 interval comparisons. Sparse nonrational residual stress to 4096 bits. A06 Lean failed before build due to missing manifest; first repair staged. B05 ready; investigation milestone complete.
 
 2026-12-10 — ZET-0101 Campaign B concluded: all five packages completed, four harnesses and six TSVs reproduced; selected core Lean proofs and axiom audit passed (48694574233), B04 structural and Pages passed. B general compiler claims informal, no universal result or novelty claim. Scoped lifecycle 5/5. Registry 97 paused, 4 concluded, 0 active. Closure CI unverified. No automatic follow-on or new PUBLIC.md.
+
+2026-12-10 — ZET-0101 Campaign C activated; C01 ready. Combined prior proposal with Gemini assessments, explicitly retaining integration and correcting unproved hybrid-boundary assumptions. Setup/model/queue/ledger/handoff archived; no C experiment or proof claim. Registry 97 paused, 3 concluded, 1 active. B closure CI passed, activation CI unverified.

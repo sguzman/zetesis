@@ -1,0 +1,7 @@
+id	state	next_or_exit
+C01	ready	Alternative kernels and certified visibility/tail/cost comparison
+C02	pending	Finite linear representation identity tests and Mahler literature
+C03	pending	Moment recursion and integral evaluation shortcuts
+C04	pending	Hybrid cascades and bounded carry-aware recursion with sound controls
+C05	pending	Certificate generation and independent soundness checker
+C06	pending	Audit synthesis and stop

@@ -1,0 +1,6 @@
+id	kind	statement	evidence	verification
+C01-Q1	open question	Can alternative full-support kernels improve practical witness visibility without sacrificing tractable certified evaluation	MODEL.md	Pending C01
+C02-Q1	open question	Which finite digit linear representations admit efficient exact identity and witness certificates with canonical words	MODEL.md	Pending C02
+C03-Q1	open question	Can functional-equation moment recursions reduce certified integral computation cost or yield closed expressions	MODEL.md	Pending C03
+C04-Q1	open question	Which explicit additive-digit hybrid fragments admit sound finite analytic compilers	MODEL.md	Pending C04
+C05-Q1	open question	Can a small independent checker verify semantic linkage and exact-zero certificates from compiler output	MODEL.md	Pending C05
