@@ -24,3 +24,6 @@ Unified source-linked block/predicate/polynomial/region certificate, bounded can
 
 ## 2026-12-11 — A07 reproduction and formal candidates
 Six suites, 21 outputs reproduced exactly; A06 structural/Pages passed. Targeted literature rechecked; seven local Lean candidate declarations and separate hosted workflow submitted, not yet checked. A07 remains verifying, closure pending actual logs. No new Collatz work.
+
+## 2026-12-11 — A07 first build repair
+Hosted Lean action failed before theorem compilation because the new local package lacked lake-manifest.json. Added dependency-free manifest; proof source unchanged. Repair 1/2. Structural and Pages checks passed. Formal claims remain pending.
