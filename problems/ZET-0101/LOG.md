@@ -65,3 +65,6 @@ Canonical positive residue splitting, zero-boundary treatment, contraction, Tayl
 
 ## 2026-12-10 — D02 certified exponent ladder
 Derived and executed exact outward dyadic interval evaluation with explicit Taylor tail and verified rational inverses. Six tables, 108 intervals and direct-prefix overlaps at 32/128/512 bits; independent zeta/identity and alternate N controls passed. V8 BigInt; operation counts, no runtime or general parameter claim. Gemini feedback qualified. D01 structural/Pages CI passed. D03 ready; D02 CI unverified.
+
+## 2026-12-10 — D03 exact integral identities
+Derived rational affine shift feasibility and exact matched multi-residue moment solve; 256 graph classifications, named branching integral 1036/675, polynomial enclosures, product-state relations and periodic regrouping passed after one missing-argument repair before commit. Refuted coprime denominator closure; corrected endpoint sign in difference representations. V8 BigInt rationals, informal proof, no timing/novelty. D02 CI passed. D04 ready; new CI unverified.

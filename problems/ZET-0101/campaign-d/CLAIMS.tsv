@@ -10,3 +10,7 @@ D01-C3	informal argument	Taylor remainder and unshifted tail exponent ladder wit
 D01-E1	computational evidence	33120 coefficient, 11988 residue, 11988 Taylor and 2664 zero-boundary comparisons	 recurrence-check.js; recurrence-results.tsv; shift-results.tsv	V8 exact rational; no Node CLI or timing
 D02-C1	informal argument	Descending finite exponent ladder with explicit Taylor remainder and outward-rounded inverse solve encloses shifted Dirichlet values	D02.md	Derived; not Lean checked
 D02-E1	computational evidence	108 interval widths and direct-prefix overlaps passed; alternate-cutoff and exact identity controls passed at up to 512 bits	ladder-check.js; ladder-intervals.tsv; ladder-costs.tsv	Exact V8 BigInt; no wall-clock claim
+D03-C1	counterexample	Coprime rational shift denominator need not remain fixed under dilation shifts	D03.md; closure-examples.tsv	Explicit 1/3 -> 1/6 sequence
+D03-C2	informal argument	Affine edge constraints decide one-shift-per-state closure in [0,1]; norm contraction gives exact rational integrals	D03.md; closure-check.js	Exact graph and polynomial controls passed; not Lean checked
+D03-C3	informal argument	Canonical product-state coefficient relations imply equalities across all convergent Dirichlet moments and Hurwitz zeta combinations	D03.md	Three graph controls and finite regrouping passed
+D03-E1	computational evidence	256 graph classifications, two named exact multi-residue examples, relation and periodic controls passed	closure-check.js; closure-*.tsv	Exact V8 rationals; no timing or novelty claim

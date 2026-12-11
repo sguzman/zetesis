@@ -1,0 +1,4 @@
+case	shifts	moments	polynomialTerms
+branching-matched	0/1,1/2,1/4	1036/675,136/225,16/25	30
+two-residue-cycle	1/3,2/3	87/125,267/500	16
+coprime-denominator-counterexample	1/3,1/6,1/12,1/24,1/48,1/96,1/192,1/384,1/768	not-closed	0

@@ -2,7 +2,7 @@
 
 - Status: exploring (Campaign D active; A–C concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: D03 — exact integral identities and finite shift closure.
+- Next action: D04 — guarded repeated additive excursions and digit macrosteps.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -57,3 +57,5 @@ Owner explicitly authorized on 2026-12-10 local date, after the Gemini final ass
 D01 completed: [canonical shifted Dirichlet recurrence](campaign-d/D01.md), exact boundary, convergence, Taylor error and exponent-ladder reduction with finite rational controls. D02 ready; actual accelerated evaluator pending.
 
 D02 completed: [certified exponent ladder](campaign-d/D02.md) evaluates dense and nonperiodic automatic residuals, including shifted and signed values, with 108 interval controls up to 512 bits. D03 ready; proofs informal.
+
+D03 completed: [state-dependent shift closure and exact integral relations](campaign-d/D03.md), with multi-residue rational examples, complement/equality relations and denominator-growth counterexample. D04 ready; proofs informal.

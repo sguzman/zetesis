@@ -1,7 +1,7 @@
 id	state	next_or_exit
 D01	complete	Canonical residue identities, convergence, Taylor remainder and exponent-ladder reduction; exact controls passed
 D02	complete	Certified exponent ladder on dense/nonperiodic/signed tables; 108 intervals up to 512 bits
-D03	ready	Exact state-dependent shift closure, special-value relations and failure controls
-D04	pending	Accelerated repeated additive excursions with guarded digit macrosteps
+D03	complete	State-dependent shift solver, multi-residue rational integrals, exact coefficient relations and counterexamples
+D04	ready	Derive guarded repeated additive excursions and exact decreasing digit macrostep compiler
 D05	pending	Independent hybrid source reduction certificates and selected Lean verification
 D06	pending	Reproduction literature formal audit and synthesis; stop

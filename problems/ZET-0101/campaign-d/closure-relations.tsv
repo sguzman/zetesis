@@ -1,0 +1,4 @@
+case	equal	edges	states	witness
+complement	true	4	2	-
+equivalent-distinct	true	8	4	-
+inequivalent	false	2	0	1
