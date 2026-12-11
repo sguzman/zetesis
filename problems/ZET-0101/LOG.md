@@ -11,3 +11,6 @@ Uniform classification for a>=1,d>=0; well-founded ranks and closed sets; finite
 
 ## 2026-12-10 — A04 compositional quantifier encodings
 Finite and countable gate semantics; discontinuity of NOT and infinite OR, exact Pi1/Pi2 uniform real expressivity classifications, finite nested limit representation and invalid diagonal truncation examples. 66066 matrices plus 162 scalar gate tests, 264426 exact check groups passed in V8 isolate. Source and output archived; informal proofs, no independent Node or Lean run. A02 and A03 structural CI queued at inspection; A04 CI unverified. A05 ready; no publication changes or other problem activation.
+
+## 2026-12-10 — A05 analytic operators
+Weighted Abel-resolvent identity; strongest bounded fixed point, topology distinction, summable dual certificate equivalence to finite weighted survival time, rational residue family and heavy-tail counterexample. 126 residue systems; 2399 exact check groups (including classification) passed in V8 isolate. Source and TSV archived; informal proofs, no independent Node or Lean run. A02–A04 structural CI queued at inspection; A03 Pages cancelled, A02 queued and A04 pending. A05 CI unverified. A06 ready. No publication or other problem activation.

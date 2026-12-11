@@ -8,7 +8,7 @@ Last updated: 2026-12-10.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0100 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 A05, analytic identities and operator alternatives. A01–A04 complete; finite and infinite-family controls plus 66066 Boolean matrices passed; other questions remain parked. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 A06, targeted literature and selected formal checks. A01–A05 complete; weighted resolvent and dual certificates with 126 residue systems tested; other questions remain parked. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -317,3 +317,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 A03 complete: uniform infinite-state family classification by rank/cycle certificates; finite abstraction limits and effective convergence modulus. 72 parameter pairs, 2790 certificate groups, 18432 orbit controls and 367136 transitions passed; source and TSV archived. Informal proofs only. A02 CI queued at inspection; A03 closure CI unverified. A04 ready; lifecycle 2/5 unchanged.
 
 2026-12-10 — ZET-0101 A04 complete: compositional gates, Pi1/Pi2 effective-real classifications, nested quantifier limits and diagonal truncation counterexamples. 66066 matrices, 264426 exact check groups passed; source and TSV archived. Informal proofs only; A02/A03 CI queued at inspection, A04 closure CI unverified. A05 ready; lifecycle 2/5 unchanged.
+
+2026-12-10 — ZET-0101 A05 complete: weighted Abel-limit zero identity, dual occupation certificate, topology distinction, rational infinite residue family, heavy-tail counterexample. 126 systems, 2399 exact check groups passed; archived source and TSV. Investigation milestone complete (3/5); formal checks pending. A02–A04 structural CI queued at inspection, A03 Pages cancelled; A05 closure CI unverified. A06 ready.

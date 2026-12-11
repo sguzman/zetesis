@@ -1,0 +1,8 @@
+k	systems	zeroSystems	survivalChecks	abelChecks	dualChecks
+1	2	1	26	6	32
+2	4	1	52	12	32
+3	8	1	104	24	32
+4	16	1	208	48	32
+5	32	1	416	96	32
+6	64	1	832	192	32
+# heavy_tail_checks	65

@@ -20,3 +20,9 @@ A04-C3	informal argument	Uniform computable nonnegative real zero sets exactly P
 A04-C4	informal argument	Uniform upper semicomputable nonnegative real zero sets exactly Pi^0_2 and positive sets exactly Sigma^0_2	A04.md section 4	Derived; not Lean checked
 A04-C5	informal argument	Finite first-order arithmetic nesting has nested Boolean limit representation; diagonal truncation unsound	A04.md section 5	Derived; explicit infinite counterexamples; not Lean checked
 A04-E1	computational evidence	66066 Boolean matrices and 162 scalar gate tests, 264426 exact check groups passed	A04.md section 6; a04-check.js; a04-results.tsv	V8 isolate; Node rerun not performed
+A05-C1	informal argument	Weighted Abel-normalized resolvent tends to nontermination residual; zero iff sub-pole growth; rational removability criterion	A05.md section 1	Derived; rational controls passed; not Lean checked
+A05-C2	informal argument	Universal termination gives pointwise and weighted convergence on bounded inputs but not necessarily strong l-infinity convergence	A05.md section 2	Derived; countdown counterexample; not Lean checked
+A05-C3	informal argument	Summable nonnegative dual supersolution v-P*v>=w iff finite weighted total survival time; implies exact zero	A05.md section 3	Derived; 192 dual checks; not Lean checked
+A05-C4	informal argument	Infinite residue-shift family rational resolvent with pole coefficient B and zero iff up subset empty	A05.md section 4	Derived; 126 systems tested; not Lean checked
+A05-C5	counterexample	Heavy-tail countdown terminates globally despite divergent resolvent and absence of summable dual certificate at fixed weights	A05.md section 5	Derived; 65 rational controls passed; not Lean checked
+A05-E1	computational evidence	126 residue subsets and 2399 exact check groups passed	A05.md section 6; a05-check.js; a05-results.tsv	V8 isolate; Node rerun not performed
