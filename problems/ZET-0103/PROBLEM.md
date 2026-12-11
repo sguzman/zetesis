@@ -3,7 +3,7 @@
 - Status: exploring (Campaign A active).
 - Field: Discrete dynamics · Symbolic iteration · Algebraic logic · Reachability.
 - Owner authorization: 2026-12-11, begin the proposed three-track research direction, incorporate useful independent feedback.
-- Next action: A01 — representation baseline and discriminating controls.
+- Next action: A02 — guarded symbolic composition and structural shortcuts.
 - Budget: bounded desk mathematics and small CPU-only general mathematical controls; Collatz-specific work belongs in the dedicated repository, with a separately explicit scope and budget before experiments. No paid compute, external publication or manuscript.
 
 ## Owner's original question (verbatim excerpts)
@@ -32,4 +32,6 @@ C. Unbounded reachability: algebraic and analytic reductions, existential polyno
 
 ## Active roadmap
 
-[Campaign A](CAMPAIGN.md), [starting model](MODEL.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [advisory](ADVISORY.md), [handoff](HANDOFF.md). Setup complete; A01 ready. No new theorem, experiment, or novelty claim at activation.
+[Campaign A](CAMPAIGN.md), [starting model](MODEL.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [advisory](ADVISORY.md), [handoff](HANDOFF.md). A01 complete; A02 ready. [Exact baseline and controls](A01.md). No novelty claim.
+
+A01 derived exact generic guarded-affine and polynomial witness equivalence, uniform-unit residue/shift coding and limitations; 7168 baseline comparisons and 10457 word classifications passed. Mathematical arguments informal.

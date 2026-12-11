@@ -1,0 +1,4 @@
+case	start	word	formalEnd	actualEnd	result
+mixed-guard	2	1	3	1	endpoint integral but guard false
+nonunit	0,3	1	0	0	endpoint integral, guard false; two distinct residues share two-digit code
+endpoint-vs-ever	1	1	0	0	target 1 already hit at time zero, endpoint not target

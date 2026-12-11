@@ -8,3 +8,7 @@ A-C06	informal argument	Reach and avoidance correspond to least and greatest fix
 A-Q01	open question	Useful parameterized symbolic representations and cost reductions	CAMPAIGN.md	Pending A01/A02
 A-Q02	open question	Composable trajectory logic with useful structural closure	CAMPAIGN.md	Pending A03/A04
 A-Q03	open question	Noncircular unbounded reachability reductions and certificates	CAMPAIGN.md	Pending A05/A06
+A01-C1	informal argument	Exact finite guarded affine word and one-hot polynomial witness equivalence for residue-affine grammar	A01.md	Derived and finite controls passed; no Lean
+A01-C2	informal argument	Uniform denominator k and unit slopes give unique residue class via endpoint congruence and compatible shift coding	A01.md	Derived and exhaustive finite-depth generic controls passed; established antecedent for shortcut Collatz
+A01-C3	counterexample	Endpoint integrality alone does not enforce mixed/nonunit guards; endpoint is not ever-hit	baseline-negative.tsv	Three explicit controls passed
+A01-E1	computational evidence	7168 baseline comparisons, 10457 word classifications, 20914 representative/shift checks	baseline-check.js; baseline-*.tsv	Exact V8 BigInt; no timing or Collatz experiment

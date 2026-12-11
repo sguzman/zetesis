@@ -1,0 +1,4 @@
+name	depth	words	lifts	shiftChecks	prefixChecks	largestModulus
+ternary-unit	6	1092	2184	2184	2178	729
+quaternary-unit	6	5460	10920	10920	10912	4096
+quinary-unit	5	3905	7810	7810	7800	3125
