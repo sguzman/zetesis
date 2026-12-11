@@ -1,7 +1,7 @@
 id	state	next_or_exit
 C01	complete	Normalized kernels, exact tails and 45 certified intervals; sensitivity and structural cost comparisons
 C02	complete	Reachable-span zero test, Cartier compiler, exact controls and exponential-delay witness
-C03	ready	Moment/kernel recursion, domain-invariant kernel variants and certified evaluation shortcuts
-C04	pending	Hybrid cascades and bounded carry-aware recursion with sound controls
+C03	complete	Matched logarithmic moments give exact rational integrals; accelerated Beta tail and certified controls
+C04	ready	Construct sound one-way cascades and bounded carry-aware decreasing hybrid fragment
 C05	pending	Certificate generation and independent soundness checker
 C06	pending	Audit synthesis and stop

@@ -44,3 +44,6 @@ Normalized geometric and polynomial kernels; full-support zero equivalence, exac
 
 ## 2026-12-10 — C02 identity and Cartier compiler
 Derived exact finite reachable-span procedure for canonical positive digit words and polynomial Mahler-to-Cartier representation with consistent constants. 26244 representations and 813564 direct evaluations; 288 polynomial systems, 37440 coefficient checks; six delay controls up to first index 2^63 passed. Exact V8 integer arithmetic, no timing or Lean compiler proof. Corrected Gemini polynomial-index claim with explicit chain; C03 kernel suggestion retained with closure caveat. C01 structural and Pages CI passed. C03 ready; new CI unverified.
+
+## 2026-12-10 — C03 functional-equation integration
+Derived matched logarithmic moment closure (scalar exact rational integrals, matrix extension informal) and Beta lacunary tail acceleration with exact remainder. 24 matched Beta intervals, 24 log closed-form enclosures, 16 dense/parity/zero controls passed in V8 BigInt. No timing or Lean claim. Latest Gemini feedback summarized with canonical-digit and repeated-closure qualifications. C02 structural and Pages CI passed. C04 ready; new CI unverified.
