@@ -1,8 +1,8 @@
 # ZET-0101 — Analytic Encoding of Unbounded Logical Computation
 
-- Status: exploring (Campaign D active; A–C concluded).
+- Status: concluded (Campaigns A–D; unrestricted question remains open).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: D06 — reproduction, formal audit and final synthesis.
+- Next action: None; further research requires explicit owner authorization.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -63,3 +63,6 @@ D03 completed: [state-dependent shift closure and exact integral relations](camp
 D04 completed: [repeated additive excursion compiler](campaign-d/D04.md), with decreasing digit macros, exact terminal cycles and finite low boundary; 51600 coefficient groups and huge stress passed. D05 ready; full source certification pending.
 
 D05 completed: [source-linked hybrid certificates](campaign-d/D05.md), independent checks for C04 no-transfer and D04 guarded source-to-automaton/analytic equations, valid/tamper controls and selected Lean candidates staged. D06 ready; formal build pending.
+
+## Campaign D conclusion
+[Final report](campaign-d/REPORT.md), [reproducibility audit](campaign-d/AUDIT.tsv), [formal audit](campaign-d/FORMAL-AUDIT.txt). Six packages completed: canonical Dirichlet recurrences, certified exponent-ladder evaluation up to 512 bits, state-dependent exact integral closure, repeated additive excursions, source-linked hybrid certificates and final audit. All five D suites and twelve outputs reproduced; ten total Lean declarations checked. Full compiler/analytic formalization and unrestricted question remain open. No automatic follow-on.

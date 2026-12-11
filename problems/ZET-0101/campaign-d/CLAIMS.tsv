@@ -19,4 +19,6 @@ D04-C2	informal argument	Bounded carry/lookahead and terminal residue summaries 
 D04-E1	computational evidence	272 programs; 51600 coefficient groups and 400 interval comparisons; huge shifted powers and period-four controls	D04.md; excursion-check.js; excursion-results.tsv; excursion-stress.tsv	Exact V8 BigInt; no timing or novelty claim
 D05-C1	informal argument	Finite source path/cycle, bounded carry tuple, terminal concrete trace and selector equation checks imply correct source-linked residual for C04 no-transfer and D04 guarded grammar	D05.md	Independent checker controls passed; full semantic proof informal
 D05-E1	computational evidence	Source-linked certificates and deliberate corruptions plus huge D04 fixtures checked	 source-certificate-check.js; source-certificate-results.tsv; source-certificate-fixtures.json	Exact V8; no timing claim
-D05-F1	formal candidate	Binary carry decomposition/bound and digit-list output recurrence	../lean/ZeroCertificates.lean	Hosted build pending; no formal claim yet
+D05-F1	formal proof	Binary carry decomposition/bound and digit-list output recurrence	../lean/ZeroCertificates.lean; FORMAL-AUDIT.txt	Lean 4.19.0 run 48771409763 passed; no sorryAx or nonstandard axioms
+D06-E1	computational evidence	Five D suites and twelve outputs reproduced byte-identically	AUDIT.tsv; REPORT.md	V8 replay passed; no timing or independent toolchain claim
+D06-L1	literature comparison	Established automatic/regular Dirichlet series and one-counter research antecedents; novelty unassessed	REPORT.md	Public records rechecked 2026-12-11

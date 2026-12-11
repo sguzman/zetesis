@@ -18,3 +18,6 @@ Adopted bounded net offset reduction and repeated additive excursion analysis. C
 
 ## D05 feedback (2026-12-11)
 Adopted path/cycle, carry tuple and analytic selector certificates linked to original source; full D04 grammar and C04 no-transfer fragment checked. Use Q*k residue vertices, not merely Q controls. Correct identity floor((k*y+r+c+d)/k)=y+floor((r+c+d)/k); proposed reconstruction equation false. Carry stays in closed interval, not necessarily strict interior. Selected binary Lean carry lemmas and digit-list recurrence staged, no full Lean source/compiler/analytic proof. D02 ladder and D03 exact value certificates not merged here. No raw transcript retained.
+
+## D06 final feedback (2026-12-11)
+Owner-supplied Gemini audit checklist addressed: ten Lean declarations, five suites/twelve output files reproduced and precise scope summary. Qualified trust-base assertion: the JS witness checker, arithmetic and informal semantics still require trust; the Lean kernel checks local lemmas only. D02 and D03 value checks are separate, not unified with D05 source witness. No raw transcript retained. No follow-on authorized.

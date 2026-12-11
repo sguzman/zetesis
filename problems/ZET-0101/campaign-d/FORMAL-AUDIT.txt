@@ -1,0 +1,18 @@
+Run https://github.com/sguzman/zetesis/actions/runs/48771409763
+Job https://github.com/sguzman/zetesis/actions/runs/48771409763/job/149936188392
+Source commit c2d111a37305c08f1791e0a2cb389ce8f7527d40
+Lean 4.19.0; lake build and separate lake env lean ZeroCertificates.lean succeeded.
+Actual axiom output 2026-12-11 11:15:55 UTC:
+'Zetesis.ZeroCertificates.and_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zetesis.ZeroCertificates.or_zero' does not depend on any axioms
+'Zetesis.ZeroCertificates.rank_bound' depends on axioms: [propext, Quot.sound]
+'Zetesis.ZeroCertificates.rank_terminates' depends on axioms: [propext, Quot.sound]
+'Zetesis.ZeroCertificates.closed_nonterminal' does not depend on any axioms
+'Zetesis.ZeroCertificates.walkDigits_invariant' does not depend on any axioms
+'Zetesis.ZeroCertificates.digit_zero_certificate_sound' does not depend on any axioms
+ZeroCertificates.lean:114:33: warning: unused variable `hD`
+'Zetesis.ZeroCertificates.binary_carry_step' depends on axioms: [propext, Quot.sound]
+'Zetesis.ZeroCertificates.binary_carry_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zetesis.ZeroCertificates.digit_output_recurrence' does not depend on any axioms
+Ten declarations checked; no sorryAx or nonstandard axioms. No repair required.
+Scope: local binary carry identities/bounds, digit-list recurrence and earlier finite invariants/ranking lemmas, NOT full compiler or interval checker verification.

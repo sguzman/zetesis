@@ -4,4 +4,4 @@ D02	complete	Certified exponent ladder on dense/nonperiodic/signed tables; 108 i
 D03	complete	State-dependent shift solver, multi-residue rational integrals, exact coefficient relations and counterexamples
 D04	complete	Repeated additive/division macro compiler with cycle summaries, closed low graph and automatic residual controls
 D05	complete	Source-linked C04 no-transfer and D04 excursion/automaton/analytic certificates; tamper checks; Lean candidates staged
-D06	ready	Reproduce D suites, inspect actual Lean logs, literature and final synthesis; stop
+D06	complete	Five suites/twelve outputs reproduced; ten Lean declarations checked; final report archived; stop
