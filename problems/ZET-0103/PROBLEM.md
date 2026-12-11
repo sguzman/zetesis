@@ -1,9 +1,9 @@
 # ZET-0103 — Algebraic Logic of Iterated Trajectories
 
-- Status: exploring (Campaign A active).
+- Status: concluded (Campaign A complete; general question open).
 - Field: Discrete dynamics · Symbolic iteration · Algebraic logic · Reachability.
 - Owner authorization: 2026-12-11, begin the proposed three-track research direction, incorporate useful independent feedback.
-- Next action: A07 — reproduction, formal verification and synthesis.
+- Next action: none; explicit owner authorization required for further work.
 - Budget: bounded desk mathematics and small CPU-only general mathematical controls; Collatz-specific work belongs in the dedicated repository, with a separately explicit scope and budget before experiments. No paid compute, external publication or manuscript.
 
 ## Owner's original question (verbatim excerpts)
@@ -30,9 +30,9 @@ C. Unbounded reachability: algebraic and analytic reductions, existential polyno
 
 [ZET-0002](../ZET-0002/PROBLEM.md) symbolic iteration; [ZET-0006](../ZET-0006/PROBLEM.md) orbit operators; [ZET-0090](../ZET-0090/PROBLEM.md) fast-forwarding; [ZET-0099](../ZET-0099/PROBLEM.md) conditional algebra; [ZET-0100](../ZET-0100/PROBLEM.md) residual logic; [ZET-0101](../ZET-0101/PROBLEM.md) completed A–D, exact restricted analytic compilation and computability boundary. Do not reactivate or duplicate those entries. Collatz C01 already derives admissible parity-word affine formulas, C05 analytic interpolation, C06 killed operators and C11 first-hit polynomial layers / bivariate identities; [dedicated Collatz repository](https://github.com/sguzman/collatz-research) canonical for map-specific experiments and conjecture-directed results. General methods and controls live here; Collatz-specific numerical/proof campaigns need named scope/budget in that repository. Preserve completed results and all parked campaigns.
 
-## Active roadmap
+## Completed roadmap
 
-[Campaign A](CAMPAIGN.md), [starting model](MODEL.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [advisory](ADVISORY.md), [handoff](HANDOFF.md). A01–A06 complete; A07 ready. [Exact baseline and controls](A01.md). No novelty claim.
+[Campaign A](CAMPAIGN.md), [starting model](MODEL.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [advisory](ADVISORY.md), [handoff](HANDOFF.md). A01–A07 complete. [Exact baseline and controls](A01.md). No novelty claim.
 
 A01 derived exact generic guarded-affine and polynomial witness equivalence, uniform-unit residue/shift coding and limitations; 7168 baseline comparisons and 10457 word classifications passed. Mathematical arguments informal.
 
@@ -46,4 +46,4 @@ A05 completed: [unbounded reachability certificates](A05.md), least fixed points
 
 A06 completed: [unified toolkit](A06.md), independent direct-ray source checker, bounded rank/avoid candidate pruning and seven serialized certificates. [Formal plan](FORMAL-PLAN.md). Collatz transfer plan parked; full semantic proof informal.
 
-A07 underway: [reproduction audit](AUDIT.tsv) all 21 outputs passed; [formal candidates and audit](A07.md) pending hosted Lean results. Campaign not yet closed.
+A07 completed: [final report](A07.md), [reproduction audit](AUDIT.tsv), [formal audit](FORMAL-AUDIT.txt). All 21 outputs reproduced and seven selected Lean theorems passed. No full formal checker proof or Collatz solution. Future Collatz transfer plan parked; no automatic continuation.

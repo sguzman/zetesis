@@ -1,13 +1,13 @@
 id	kind	statement	evidence	verification
 A-C01	definition	C(m,n)=T^n(m) for total deterministic T; time zero included	MODEL.md	Conventions
-A-C02	informal argument	Integer parity/equality masks and Boolean products encode finite endpoint, by-time and first-hit predicates	MODEL.md	Baseline identities; controls pending A01/A03
+A-C02	informal argument	Integer parity/equality masks and Boolean products encode finite endpoint, by-time and first-hit predicates	MODEL.md	Baseline identities; A01/A03 finite controls passed
 A-C03	negative result	Single real polynomial cannot agree with standard Collatz at every positive integer	MODEL.md	Elementary infinite-root argument; not a general polynomial encoding obstruction
 A-C04	prior work	DPRM represents recursively enumerable relations by existential integer polynomial equations	MODEL.md	Scholarpedia and AFP search records; no explicit fixed-size Collatz polynomial constructed
-A-C05	informal argument	Finite-horizon polynomial witness systems encode actual trajectory with explicit parity/integer constraints	MODEL.md	Derived baseline; A04 audit pending
-A-C06	informal argument	Reach and avoidance correspond to least and greatest fixed points, not arbitrary solutions of recurrence	MODEL.md	Candidate derivation and independent certificates pending A05
-A-Q01	open question	Useful parameterized symbolic representations and cost reductions	CAMPAIGN.md	Pending A01/A02
-A-Q02	open question	Composable trajectory logic with useful structural closure	CAMPAIGN.md	Pending A03/A04
-A-Q03	open question	Noncircular unbounded reachability reductions and certificates	CAMPAIGN.md	Pending A05/A06
+A-C05	informal argument	Finite-horizon polynomial witness systems encode actual trajectory with explicit parity/integer constraints	MODEL.md	Derived baseline; A04 finite witness controls passed
+A-C06	informal argument	Reach and avoidance correspond to least and greatest fixed points, not arbitrary solutions of recurrence	MODEL.md	A05 argument and finite controls passed
+A-Q01	open question	Useful parameterized symbolic representations and cost reductions	CAMPAIGN.md	Restricted results A01/A02; general efficient word discovery open
+A-Q02	open question	Composable trajectory logic with useful structural closure	CAMPAIGN.md	Restricted results A03/A04; general compact closure open
+A-Q03	open question	Noncircular unbounded reachability reductions and certificates	CAMPAIGN.md	Sufficient certificates A05/A06; general discovery and Collatz open
 A01-C1	informal argument	Exact finite guarded affine word and one-hot polynomial witness equivalence for residue-affine grammar	A01.md	Derived and finite controls passed; no Lean
 A01-C2	informal argument	Uniform denominator k and unit slopes give unique residue class via endpoint congruence and compatible shift coding	A01.md	Derived and exhaustive finite-depth generic controls passed; established antecedent for shortcut Collatz
 A01-C3	counterexample	Endpoint integrality alone does not enforce mixed/nonunit guards; endpoint is not ever-hit	baseline-negative.tsv	Three explicit controls passed
@@ -19,8 +19,8 @@ A02-E1	computational evidence	2039 word summaries, 130496 membership tests, 7680
 A03-C1	informal argument	Half-open first-hit events compose by min, time shift and affine pullback; constant prefixes give default times	A03.md	Exact generic controls passed; not Lean checked
 A03-C2	informal argument	Strict descent existence along a fixed guarded word is union of at most two integer rays; extrema and recurrence via affine forms	A03.md	Finite controls passed; first descent may require more data
 A03-C3	informal argument	Guarded repeated block target search uses monotone entry powers and finite hitting preimages; extrema at first/last block entry	A03.md	Ten repeated fixtures passed; no general time bound beyond arithmetic counts
-A03-C4	counterexample	Explicit target hit lists can grow linearly with word length	 temporal-edges.tsv	Translation alternating parity controls
-A03-E1	computational evidence	27648 observation comparisons, 13824 associativity controls and 80 repeated queries	 temporal-check.js; temporal-*.tsv	Exact V8; no Collatz experiment or timing
+A03-C4	counterexample	Explicit target hit lists can grow linearly with word length	temporal-edges.tsv	Translation alternating parity controls
+A03-E1	computational evidence	27648 observation comparisons, 13824 associativity controls and 80 repeated queries	temporal-check.js; temporal-*.tsv	Exact V8; no Collatz experiment or timing
 A04-C1	informal argument	Known guarded block chains have exact quadratic sum-of-squares endpoint certificates on N0; four-square domain encoding yields degree at most four	A04.md	Exact bounded witness controls passed; not Lean checked
 A04-C2	informal argument	Finite inclusive hit/first-hit/recurrence predicates admit explicit root polynomials and nonzero witnesses; two-ray descent has bounded-degree slack polynomial	A04.md	Exact finite controls passed; no unbounded-time inference
 A04-C3	counterexample	Same residue and branch word do not imply identical bounded target hit status	polynomial-neg.tsv	Generic floor-halving example
@@ -28,9 +28,9 @@ A04-E1	computational evidence	5376 chain checks, 10752 predicate groups, 107520 
 A05-C1	informal argument	Actual eventual hit is least fixed point; discounted operator has unique bounded solution with uniform finite-horizon tail, not uniform z-to-one convergence	A05.md	Finite graph and censorship controls passed; not Lean checked
 A05-C2	informal argument	Finite arithmetic-ray cover with source-checked universal hit or smaller certified endpoint proves unbounded reachability by induction; target-free closed macro region proves avoidance	A05.md	Five generic certificate controls passed; incomplete method
 A05-C3	counterexample	Fixed-point equation, bounded censorship, and exchanging infimum with pointwise limit do not decide universal reachability	A05.md; reachability-negative.tsv; reachability-transforms.tsv	Explicit controls passed
-A05-E1	computational evidence	4330 finite systems, 17066 state comparisons, five infinite-domain certificates, 41 tamper rejections	 reachability-check.js; reachability-*.tsv	Exact V8; no timing or Collatz experiment
+A05-E1	computational evidence	4330 finite systems, 17066 state comparisons, five infinite-domain certificates, 41 tamper rejections	reachability-check.js; reachability-*.tsv	Exact V8; no timing or Collatz experiment
 A06-C1	informal argument	Source-ray propagation validates supplied word, finite predicates, quadratic endpoint polynomial and unbounded labeled-region obligations	A06.md	Independent prototype checker controls passed; not full formal soundness
 A06-C2	informal argument	Pruning finite candidate rank/hit and target-free macro regions yields sound partial classifications; not complete search	A06.md	Generic controls passed
 A06-E1	computational evidence	Seven wire certificates, 159 prefix checks, 71 polynomial checks, 63 deliberate corruptions rejected	toolkit-check.js; toolkit-results.tsv; toolkit-negative.tsv; toolkit-fixtures.json	Exact V8; no timing or Collatz-specific run
 A07-E1	computational evidence	Six suites and 21 archived files reproduced byte-identically	AUDIT.tsv; A07.md	Exact V8 replay passed
-A07-F1	formal candidate	Seven local trajectory certificate lemmas	lean/TrajectoryCertificates.lean	Hosted build and axiom audit pending; no formal claim yet
+A07-F1	formal proof	Seven local theorems: affine_compose, guard_pullback, quadratic_witness, iter_add, hit_concat, rank_reach, macro_avoid	lean/TrajectoryCertificates.lean; FORMAL-AUDIT.txt	Lean 4.19.0 hosted build and axiom audit passed; no sorryAx; local statements only

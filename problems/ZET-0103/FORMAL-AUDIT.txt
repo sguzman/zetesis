@@ -1,0 +1,17 @@
+Lean 4.19.0 (pinned leanprover/lean4:v4.19.0)
+Commit: 00010c14e5d7299cb93264e68bde5d7600d96f31
+Source blob: 1ba0bc2629de53c6ddfdf488d4583b6ab834082f
+Workflow: https://github.com/sguzman/zetesis/actions/runs/48810655138
+Job: 150072818202
+Build completed successfully (2026-12-11T15:11:35Z).
+Separate lake env lean TrajectoryCertificates.lean axiom audit completed successfully (15:11:36Z).
+'Zetesis.TrajectoryCertificates.affine_compose' depends on axioms: [propext, Quot.sound]
+'Zetesis.TrajectoryCertificates.guard_pullback' depends on axioms: [propext, Quot.sound]
+'Zetesis.TrajectoryCertificates.quadratic_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zetesis.TrajectoryCertificates.iter_add' depends on axioms: [propext]
+'Zetesis.TrajectoryCertificates.hit_concat' depends on axioms: [propext, Quot.sound]
+'Zetesis.TrajectoryCertificates.rank_reach' depends on axioms: [propext]
+'Zetesis.TrajectoryCertificates.macro_avoid' depends on axioms: [propext, Quot.sound]
+Seven audited declarations; no sorryAx or nonstandard axiom reported.
+Structural workflow 48810655089 and Pages workflow 48810655185 completed successfully.
+First run 48809989085 failed before compilation (missing manifest); repair 1/2 added the dependency-free manifest. No proof source modification required.

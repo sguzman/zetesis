@@ -22,3 +22,5 @@ Adopted integrated block/predicate/polynomial/inductive certificate format, boun
 
 ## A07 feedback
 Adopted six-suite replay, integer SOS proof target and selected rank/avoidance proof targets. Full gcd-intersection algorithm and extended-natural first-time minimum not claimed formally verified; candidate local guard pullback and half-open hit concatenation explicitly distinguish scope. Source checker still trusted. No raw transcript retained.
+
+Final disposition: six-suite replay and seven selected Lean statements passed, including quadratic witness, well-founded rank reach and macro avoidance. Full gcd solver, min-time extended-natural formula and JS verifier not formally proved; scope deliberately limited to approved local lemmas. No new Collatz campaign or publication.
