@@ -20,3 +20,6 @@ Owner explicitly clarified that exact zero is a minimum objective and direct int
 
 ## 2026-12-10 — A07 conclusion
 Seven packages complete; all four archived V8 harnesses reproduced byte-identical TSV (328161 heterogeneous check groups), and SymPy 1.14.0 reproduced three symbolic endpoint checks. Independently checked literature excerpts and recorded close July 2026 Perisic preprint antecedent (public description only). Lean workflow 48691394155 and A02–A06 structural runs queued at inspection; local Lean tools absent. No machine-checked proof claim, no verification milestone awarded. Campaign A concluded, lifecycle 4/5 with verification outstanding; general problem unresolved. No new website publication or other problem activation. No follow-on without owner authorization.
+
+## 2026-12-10 — Campaign B activation and B01
+Owner continued after recommended constructive follow-on. B01 derives eventual periodicity and a rational compiler for residue-translation maps with finite low exceptions. 5580 maps, 85104 oracle comparisons, 279512 direct transitions and 10^30 large-jump controls passed in V8; proof informal. B02 ready. A06 Lean run still queued; A campaign archived unchanged. No PUBLIC.md changes. Active lifecycle reset to formalization complete for B (2/5), with historical A 4/5 retained in report.

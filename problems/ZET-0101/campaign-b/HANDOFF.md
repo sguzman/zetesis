@@ -1,0 +1,2 @@
+# B01 complete
+Read CAMPAIGN.md, QUEUE.tsv, CLAIMS.tsv, B01.md, compiler.js, results.tsv. Next B02: compact residue-wise representation and actual integration, certified evaluation/cost comparisons; avoid global lcm expansion where possible. Preserve exact-zero minimum, not exclusive method. Campaign A report and verification history remain intact. A06 Lean runner 48691394155 queued at B01 inspection; inspect when available but do not stall actionable work. No unrelated scope or automatic follow-on.

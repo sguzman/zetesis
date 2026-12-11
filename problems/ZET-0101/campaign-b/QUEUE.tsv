@@ -1,0 +1,6 @@
+id	state	next_or_exit
+B01	complete	Constructive residue-drift theorem and exact reference compiler pilot
+B02	ready	Compact output, integral evaluation and total-cost comparison
+B03	pending	Finite-control or carefully bounded extension
+B04	pending	Nonperiodic functional-equation family
+B05	pending	Audit, formal checks, literature and closure

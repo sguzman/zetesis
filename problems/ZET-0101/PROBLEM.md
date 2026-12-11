@@ -1,8 +1,8 @@
 # ZET-0101 — Analytic Encoding of Unbounded Logical Computation
 
-- Status: concluded (bounded Campaign A; original general question remains open).
+- Status: exploring (Campaign B active; Campaign A concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: None. Campaign A concluded; further research requires explicit authorization. Formal candidates are archived but not checked.
+- Next action: B02 — compact analytic representation, integral evaluation and cost comparison.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -22,3 +22,6 @@ Finite Boolean composition, countable quantification, recursion, unbounded execu
 
 ## Campaign A conclusion
 [Final report](REPORT.md) and [evidence audit](AUDIT.tsv). All seven bounded packages completed. Exact computational controls reproduced; three symbolic integral checks independently reproduced. Lean candidates remain unverified (hosted run queued at closure), so verification milestone remains 0. Conclusion milestone is complete. No universal solution or novelty claimed. No publication or automatic follow-on.
+
+## Campaign B — constructive discovery
+Owner continuation on 2026-12-10 authorized the recommended follow-on. [Campaign B](campaign-b/CAMPAIGN.md), [B01 theorem and compiler](campaign-b/B01.md), [queue](campaign-b/QUEUE.tsv). Derives exact rational residuals directly from a restricted class of recursive transition maps, without assuming coefficient periodicity. B01 exact controls passed; B02 ready. Campaign A conclusion remains historical; general question open.

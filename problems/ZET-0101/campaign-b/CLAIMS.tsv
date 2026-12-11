@@ -1,0 +1,4 @@
+id	kind	statement	evidence	verification
+B01-C1	informal argument	Residue-translation maps have effectively ultimately periodic nontermination coefficients with N=H+kC+1 and p=lcm(k,negative cycle magnitudes)	B01.md	Derived; not formally checked
+B01-C2	informal argument	Cycle drift acceleration and finite low graph construct exact residual rational function from transition rules	B01.md; compiler.js	Derived; exact controls passed; not Lean checked
+B01-E1	computational evidence	5580 maps, 85104 direct-oracle comparisons, 279512 direct transitions, large BigInt jump control passed	results.tsv; compiler.js	Executed V8; Node rerun not performed

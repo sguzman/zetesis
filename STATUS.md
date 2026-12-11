@@ -4,11 +4,11 @@ Last updated: 2026-12-10.
 
 ## Current snapshot
 
-- Registry: 101 problems, 97 paused, 4 concluded, 0 active. ZET-0014, ZET-0071, ZET-0072 and ZET-0101 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- Registry: 101 problems, 97 paused, 3 concluded, 1 active (ZET-0101 Campaign B). ZET-0014, ZET-0071, ZET-0072 and ZET-0101 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0101 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: none. ZET-0101 Campaign A concluded; general question open, Lean candidates unverified; explicit owner resumption required. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 Campaign B B02, compact residual representation and integral evaluation. B01 constructive compiler controls passed; A Lean candidates unverified. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -323,3 +323,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 A06: targeted literature comparison, owner scope correction, rational generating-function integral shortcut with three symbolic endpoint checks. Core Lean candidates and hosted workflow staged; local Lean unavailable and no formal verification yet. A07 ready; lifecycle 3/5 unchanged. No publication.
 
 2026-12-10 — ZET-0101 Campaign A concluded: seven packages complete; final report and evidence audit archived. Four harnesses reproduced byte-identical output, three symbolic checks reproduced in SymPy 1.14.0. Close Perisic Abel-Collatz antecedent recorded. Lean candidates remain unchecked; run 48691394155 queued at inspection. Lifecycle 4/5 (verification 0, conclusion 1); no mathematical novelty or general solution claimed. Registry 101: 97 paused, 4 concluded, 0 active. Closure CI unverified. No automatic follow-on or publication.
+
+2026-12-10 — ZET-0101 Campaign B activated and B01 complete: constructive residue-drift rational residual compiler, 5580 maps and 85104 oracle comparisons passed; large jump controls passed. Informal proof, B02 ready. Registry 97 paused, 3 concluded, 1 active; no publication changes. A Lean run queued; new CI unverified.
