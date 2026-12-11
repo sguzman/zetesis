@@ -1,0 +1,6 @@
+name = "TrajectoryCertificates"
+version = "0.1.0"
+defaultTargets = ["TrajectoryCertificates"]
+
+[[lean_lib]]
+name = "TrajectoryCertificates"

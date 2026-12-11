@@ -21,3 +21,6 @@ Derived least/greatest fixed points and discounted contraction, finite arithmeti
 
 ## 2026-12-11 — A06 integrated trajectory toolkit
 Unified source-linked block/predicate/polynomial/region certificate, bounded candidate generation and independent direct-ray verification. Seven fixtures, 159 source-prefix checks, 71 polynomial checks, 63 corruptions rejected; direct bounded oracle no contradiction. Collatz transfer plan and A07 formal targets archived; no Collatz execution or Lean proof yet. A05 CI passed; A07 ready; A06 CI unverified.
+
+## 2026-12-11 — A07 reproduction and formal candidates
+Six suites, 21 outputs reproduced exactly; A06 structural/Pages passed. Targeted literature rechecked; seven local Lean candidate declarations and separate hosted workflow submitted, not yet checked. A07 remains verifying, closure pending actual logs. No new Collatz work.

@@ -32,3 +32,5 @@ A05-E1	computational evidence	4330 finite systems, 17066 state comparisons, five
 A06-C1	informal argument	Source-ray propagation validates supplied word, finite predicates, quadratic endpoint polynomial and unbounded labeled-region obligations	A06.md	Independent prototype checker controls passed; not full formal soundness
 A06-C2	informal argument	Pruning finite candidate rank/hit and target-free macro regions yields sound partial classifications; not complete search	A06.md	Generic controls passed
 A06-E1	computational evidence	Seven wire certificates, 159 prefix checks, 71 polynomial checks, 63 deliberate corruptions rejected	toolkit-check.js; toolkit-results.tsv; toolkit-negative.tsv; toolkit-fixtures.json	Exact V8; no timing or Collatz-specific run
+A07-E1	computational evidence	Six suites and 21 archived files reproduced byte-identically	AUDIT.tsv; A07.md	Exact V8 replay passed
+A07-F1	formal candidate	Seven local trajectory certificate lemmas	lean/TrajectoryCertificates.lean	Hosted build and axiom audit pending; no formal claim yet

@@ -45,3 +45,5 @@ A04 completed: [polynomial witnesses](A04.md), exact guarded block SOS equations
 A05 completed: [unbounded reachability certificates](A05.md), least fixed points, discounted transform, finite source-checked arithmetic-ray rank and invariant certificates; 4330 finite systems and five generic infinite-domain controls passed. Proofs informal; no Collatz proof or universal decision.
 
 A06 completed: [unified toolkit](A06.md), independent direct-ray source checker, bounded rank/avoid candidate pruning and seven serialized certificates. [Formal plan](FORMAL-PLAN.md). Collatz transfer plan parked; full semantic proof informal.
+
+A07 underway: [reproduction audit](AUDIT.tsv) all 21 outputs passed; [formal candidates and audit](A07.md) pending hosted Lean results. Campaign not yet closed.

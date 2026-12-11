@@ -5,4 +5,4 @@ A03	complete	Exact half-open event algebra, descent thresholds, extrema/recurren
 A04	complete	Exact endpoint/temporal polynomial witnesses, compact descent and degree/size controls
 A05	complete	Least fixed point, discounted transform and finite arithmetic-ray induction/avoidance certificates
 A06	complete	Unified source-linked prototype, bounded candidate search, independent verifier and Collatz transfer/formal plan
-A07	ready	Reproduce six suites, actual selected Lean build/axiom audit, literature/claims synthesis and stop
+A07	verifying	All 21 archived outputs reproduced; Lean candidate build and axiom audit pending; close after actual results

@@ -19,3 +19,6 @@ Adopted least fixed point, finite inductive descent covers and target-free invar
 
 ## A06 feedback (2026-12-11)
 Adopted integrated block/predicate/polynomial/inductive certificate format, bounded candidate discovery, independent direct-ray source verification and selected Lean targets. Collatz residue sieves, cycle/preimage solving and huge-input fast-forwarding mapped to canonical proposed C08/C09/C02/C12 with C01/C06/C11 baselines; no new Collatz experiment or activation. Corrected C11 survival polynomials are start-index generating functions, not residue-constant evaluations or descent coverage. All-odd shortcut prefixes obstruct uniform bounded-horizon descent on all sufficiently large inputs, not every proof strategy. No raw transcript retained.
+
+## A07 feedback
+Adopted six-suite replay, integer SOS proof target and selected rank/avoidance proof targets. Full gcd-intersection algorithm and extended-natural first-time minimum not claimed formally verified; candidate local guard pullback and half-open hit concatenation explicitly distinguish scope. Source checker still trusted. No raw transcript retained.
