@@ -8,3 +8,6 @@ B02-E1	computational evidence	5580 systems, 85104 coefficient comparisons and 11
 B02-E2	computational evidence	Coprime4 measured 70 compact vs 4840 global queries; coprime6 186 compact vs calculated 9700488 global expansion requirement	stress-results.tsv	Global k=6 not executed; counts, not measured time
 B03-C1	informal argument	Finite-control residue-additive one-counter maps admit exact compact rational residuals per initial control via pair-cycle acceleration	B03.md	Derived; bounded oracle controls passed; not Lean checked
 B03-E1	computational evidence	7380 programs, 14760 residuals, 109790 start comparisons, 14760 integral comparisons passed; 10^30 stress controls	finite-control.js; finite-control-results.tsv	Exact V8 execution; Node CLI not run
+B04-C1	informal argument	Digit-recursive finite control programs admit unique analytic coupled functional equations and exact graph zero test	B04.md	Derived; not Lean checked
+B04-C2	informal argument	Powers-of-two residual nonrational; functional-equation integral has logarithmic number of retained terms at b bits	B04.md	Derived; stress passed; not Lean checked
+B04-E1	computational evidence	5898 programs; 1128064 coefficient and 17626 integral comparisons passed	 digit-recursive.js; small-digit-results.tsv; digit-stress.tsv	Exact V8 execution; Node not run

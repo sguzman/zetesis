@@ -2,5 +2,5 @@ id	state	next_or_exit
 B01	complete	Constructive residue-drift theorem and exact reference compiler pilot
 B02	complete	Per-residue compact compiler, symbolic integral formula, certified 512-bit enclosures and cost controls
 B03	complete	Finite-control one-counter rational compiler and 109790 direct-oracle comparisons
-B04	ready	Digit-recursive nonperiodic residuals; derive functional equations and certified integration
-B05	pending	Audit, formal checks, literature and closure
+B04	complete	Digit-recursive functional-equation compiler, nonrational sparse example and certified integration
+B05	ready	Reproduction, targeted prior art, formal checks and synthesis; stop

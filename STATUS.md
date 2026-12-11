@@ -8,7 +8,7 @@ Last updated: 2026-12-10.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0101 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 Campaign B B04, digit-recursive nonperiodic residuals. B01–B03 complete; finite-control compiler and integral controls passed; A Lean candidates unverified. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 Campaign B B05, audit and synthesis. B01–B04 complete; nonperiodic functional-equation compiler and certified integration controls passed; A Lean candidates unverified. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -329,3 +329,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 B02 complete: local thresholds/periods, exact symbolic integral formula and implemented certified intervals. 85104 coefficient comparisons, 11160 small integral comparisons passed, stress up to 512 bits. Global k=6 not expanded; measured compact 186 queries vs calculated global 9700488. No timing claim. B03 ready; new CI pending.
 
 2026-12-10 — ZET-0101 B03 complete: finite-control one-counter compiler, 7380 programs, 109790 start and 14760 integral comparisons passed, huge-counter controls passed. Proofs informal. B04 ready; new CI unverified.
+
+2026-12-10 — ZET-0101 B04 complete; 5898 digit programs, 1128064 coefficient checks, 17626 interval comparisons. Sparse nonrational residual stress to 4096 bits. A06 Lean failed before build due to missing manifest; first repair staged. B05 ready; investigation milestone complete.

@@ -2,7 +2,7 @@
 
 - Status: exploring (Campaign B active; Campaign A concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: B04 — nonperiodic analytic representations from digit-recursive computations.
+- Next action: B05 — evidence audit, literature comparison, formal checks and synthesis.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -29,3 +29,5 @@ Owner continuation on 2026-12-10 authorized the recommended follow-on. [Campaign
 B02 completed: [compact rational representation and certified integration](campaign-b/B02.md), including explicit cost comparisons and 512-bit certified enclosures. B03 ready. No universal shortcut or formal verification claimed.
 
 B03 completed: [finite-control one-counter compiler](campaign-b/B03.md) constructs a rational residual per initial control, with 7380 programs and 109790 oracle comparisons passed. B04 ready; mathematical proofs informal.
+
+B04 completed: [digit-recursive compiler](campaign-b/B04.md) generates nonrational functional equations, exact graph zero tests and certified sparse integral evaluations. B05 ready. A06 Lean setup failed before proof checking; first repair staged.

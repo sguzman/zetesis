@@ -29,3 +29,6 @@ Derived residue-local period/threshold compiler and exact roots-of-unity integra
 
 ## 2026-12-10 — B03 finite-control extension
 Derived and tested compact rational residual compiler for deterministic bounded additive high transitions with finite control and one unbounded counter. 7380 programs, 14760 control residuals, 109790 direct-oracle start comparisons and 14760 integral interval comparisons passed; 10^30 control-dependent stress examples passed. V8 BigInt, no independent Node or Lean run, no timing claim. B04 ready; proofs informal and hosted CI unverified. No publication.
+
+## 2026-12-10 — B04 digit recursion
+Derived nonperiodic functional-equation compiler and graph zero certificate, 5898 programs, 1128064 coefficient comparisons and 17626 integral comparisons passed; powers-of-two stress to 4096 bits. V8 exact endpoints, no Node CLI or timing claim. A06 CI failed at missing Lake manifest before proof checking; first repair added manifest, pending. B05 ready; investigation complete.
