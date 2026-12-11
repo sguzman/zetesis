@@ -53,3 +53,6 @@ Derived finite carry/lookahead invariant and B03 residue transfer for strictly d
 
 ## 2026-12-10 — C05 certificate layer
 Independent source-linked B04 digit graph, integer span and exact matched moment certificates with JSON roundtrip and tamper rejection. Results and 201-digit witness/shifted-power 4/3 fixtures archived. Lean finite graph invariant soundness theorem staged on pinned toolchain, pending. No full checker formalization or timing claim. C04 and intervening registry commit CI passed. C06 ready; preserve parked ZET-0102.
+
+## 2026-12-10 — C06 conclusion
+Five C suites and all twelve output files reproduced byte-for-byte from committed sources. Initial Lean run 48702170115 failed reserved binder prefix; one repair 7896089dded57a34b7634b90cd0c06a566332559, run 48702373791 succeeded, seven declarations checked and new two axiom-free. Source-linked digit and algebraic checker scope distinguished from informal C04 reduction/analysis. Targeted literature incl automatic Dirichlet series; no novelty claim. Scoped six-package acceptance met, lifecycle 5/5, unrestricted problem open. Closure report/audits archived. No automatic follow-on, publication or other activation. Preserve parked ZET-0102. Closure CI unverified at write.

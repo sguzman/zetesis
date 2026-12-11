@@ -23,4 +23,6 @@ C05-C1	informal argument	Finite B04 source-linked equation checks and canonical 
 C05-C2	informal argument	Explicit nonzero-scale integer span relations certify rational closure and canonical identity	C05.md	Exact certificate/tamper controls passed; not Lean checked
 C05-C3	informal argument	Support and row-norm contraction certify matched log integral by finite exact solve including shifted powers alpha=-1	C05.md	Exact moment checks passed; analytic theorem informal
 C05-E1	computational evidence	Valid graph, span, moment certificates and deliberate corruption controls	certificate-results.tsv; certificate-fixtures.json; certificate-check.js	V8 BigInt, no timing or Node CLI
-C05-F1	formal candidate	Canonical graph invariant soundness	../lean/ZeroCertificates.lean	Hosted check pending; no formal claim yet
+C05-F1	formal proof	Canonical graph invariant soundness under finite certificate obligations	../lean/ZeroCertificates.lean; FORMAL-AUDIT.txt	Lean 4.19.0 run 48702373791 passed; two new theorems axiom-free
+C06-E1	computational evidence	All five C suites reproduced all twelve output files byte-identically	AUDIT.tsv; REPORT.md	Exact V8 rerun passed; no timing or independent toolchain claim
+C06-L1	literature comparison	Weighted automata, automatic/regular sequences, automatic Dirichlet series and one-counter reachability are established antecedents	REPORT.md	Targeted records/abstracts only; novelty unassessed

@@ -1,0 +1,16 @@
+Initial C05 run https://github.com/sguzman/zetesis/actions/runs/48702170115, job 149704216113, failed.
+Actual diagnostic: ZeroCertificates.lean:95:5: unexpected token 'prefix'; expected '_' or identifier
+Repair: rename binder to digits, commit 7896089dded57a34b7634b90cd0c06a566332559.
+Repaired run https://github.com/sguzman/zetesis/actions/runs/48702373791
+Job https://github.com/sguzman/zetesis/actions/runs/48702373791/job/149704916596
+Lean 4.19.0, lake build and lake env lean ZeroCertificates.lean successful.
+Actual axiom audit output UTC 2026-12-11 02:59:33:
+'Zetesis.ZeroCertificates.and_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Zetesis.ZeroCertificates.or_zero' does not depend on any axioms
+'Zetesis.ZeroCertificates.rank_bound' depends on axioms: [propext, Quot.sound]
+'Zetesis.ZeroCertificates.rank_terminates' depends on axioms: [propext, Quot.sound]
+'Zetesis.ZeroCertificates.closed_nonterminal' does not depend on any axioms
+'Zetesis.ZeroCertificates.walkDigits_invariant' does not depend on any axioms
+'Zetesis.ZeroCertificates.digit_zero_certificate_sound' does not depend on any axioms
+No sorryAx or unexpected axioms. Seven checked declarations; two new ones axiom-free.
+Scope: finite digit graph invariant and canonical final-digit rejection, not full source compiler or integration formalization.

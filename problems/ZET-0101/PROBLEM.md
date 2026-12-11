@@ -1,8 +1,8 @@
 # ZET-0101 — Analytic Encoding of Unbounded Logical Computation
 
-- Status: exploring (Campaign C active; A and B concluded).
+- Status: concluded (Campaigns A, B and C; unrestricted question remains open).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: C06 — reproduction, formal audit, literature and final synthesis.
+- Next action: None; further work requires owner authorization.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -47,3 +47,6 @@ C03 completed: [functional-equation integration](campaign-c/C03.md), including a
 C04 completed: [bounded carry/lookahead hybrid compiler](campaign-c/C04.md) for decreasing digit offsets and one-way additive transfers; exact controls and nonperiodic mixed example passed. C05 ready. Broader hybrid loops remain unsupported.
 
 C05 completed: [independent certificate checker](campaign-c/C05.md) for digit-source linkage, canonical graph/span zero and nonzero certificates and matched logarithmic integral values. Exact controls and tamper rejection passed; selected Lean graph theorem staged, check pending. C06 ready.
+
+## Campaign C conclusion
+[Final report](campaign-c/REPORT.md), [experiment audit](campaign-c/AUDIT.tsv), [formal audit](campaign-c/FORMAL-AUDIT.txt). All six bounded packages complete; positive results include alternative kernels, exact polynomial-Mahler identity test, rational matched log integrals, bounded carry hybrid compiler, independent finite certificates. Five suites/twelve outputs reproduced; two additional finite graph Lean lemmas checked (seven total), both new lemmas axiom-free. Hybrid source reduction and analytic theorems remain informal; no universal decision or novelty claim. No automatic follow-on.

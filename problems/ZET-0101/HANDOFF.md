@@ -1,2 +1,2 @@
-# Campaign C active
-Campaigns A and B concluded; their reports, evidence and selected verified Lean lemmas preserved. Read campaign-c/HANDOFF.md, CAMPAIGN.md, MODEL.md and QUEUE.tsv for current work. C01–C05 complete; C06 ready. Owner authorized combination of prior directions and Gemini suggestions. Full integral evaluation and shortcuts remain legitimate objectives. No automatic follow-on, other problems or new publication.
+# Campaigns A, B and C concluded
+Read PROBLEM.md, REPORT.md (A), campaign-b/REPORT.md, campaign-c/REPORT.md, relevant audits and LOG.md. No active task. Scoped constructive analytic compilers, exact/certified integration, identity and certificate checks preserved. Seven selected Lean declarations checked; full analytic/hybrid verification not claimed. General problem remains open. Further campaign requires explicit owner authorization; parked leads in C report. No external publication or automatic follow-on.

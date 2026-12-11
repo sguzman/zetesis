@@ -4,11 +4,11 @@ Last updated: 2026-12-10.
 
 ## Current snapshot
 
-- Registry: 102 problems, 98 paused, 3 concluded, 1 active (ZET-0101 Campaign C). ZET-0014, ZET-0071, ZET-0072 and ZET-0101 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- Registry: 102 problems, 98 paused, 4 concluded, 0 active. ZET-0014, ZET-0071, ZET-0072 and ZET-0101 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0102 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 Campaign C C06, final audit and synthesis. C01–C05 complete; independent certificate controls passed; selected Lean theorem pending; C04 CI passed; A/B preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: none. ZET-0101 Campaign C concluded; five suites/twelve outputs reproduced, seven selected Lean declarations checked; unrestricted question open; explicit resumption required. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -347,3 +347,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0102 parked intake: execution-context recursion and process identity, distinct from historical guarded recursion. Original intuition, competing cycle semantics, counterexamples and preliminary prior-work links archived. Intake 1/5; no campaign, implementation or website publication. Registry now 102 entries; active ZET-0101 campaign unaffected. Structural CI unverified at intake.
 
 2026-12-10 — ZET-0101 C05 complete: independent digit/source, span and matched moment certificates; valid/tamper tests passed. Selected finite Lean graph theorem staged, not checked yet. C06 ready. Registry 102 total including parked ZET-0102; no unrelated changes.
+
+2026-12-10 — ZET-0101 Campaign C concluded: six packages, five reproducible suites/twelve files, repaired Lean run 48702373791 passed seven declarations (new two axiom-free). Exact integration and hybrid/certificate results archived, C04 source checker gap explicit, general question open. Scoped lifecycle 5/5. Registry 102 total, 98 paused, 4 concluded, 0 active. Final closure CI unobserved. No automatic follow-on.
