@@ -2,7 +2,7 @@
 
 - Status: exploring (Campaign B active; Campaign A concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: B03 — finite-control extension of the compact analytic compiler.
+- Next action: B04 — nonperiodic analytic representations from digit-recursive computations.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -27,3 +27,5 @@ Finite Boolean composition, countable quantification, recursion, unbounded execu
 Owner continuation on 2026-12-10 authorized the recommended follow-on. [Campaign B](campaign-b/CAMPAIGN.md), [B01 theorem and compiler](campaign-b/B01.md), [queue](campaign-b/QUEUE.tsv). Derives exact rational residuals directly from a restricted class of recursive transition maps, without assuming coefficient periodicity. B01 exact controls passed; B02 ready. Campaign A conclusion remains historical; general question open.
 
 B02 completed: [compact rational representation and certified integration](campaign-b/B02.md), including explicit cost comparisons and 512-bit certified enclosures. B03 ready. No universal shortcut or formal verification claimed.
+
+B03 completed: [finite-control one-counter compiler](campaign-b/B03.md) constructs a rational residual per initial control, with 7380 programs and 109790 oracle comparisons passed. B04 ready; mathematical proofs informal.

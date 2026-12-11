@@ -1,0 +1,4 @@
+k	maps	functions	zeroMaps	zeroFunctions	comparisons	intervals	oracleSteps	queries	terms
+1	900	1800	50	136	7750	1800	22804	11600	3178
+2	6480	12960	140	412	102040	12960	325059	145240	36936
+# stress	{"huge":"1000000000000000000000000000000","skipped":"3999999999999999999999999999988","controlA":0,"controlB":1,"escape":true}
