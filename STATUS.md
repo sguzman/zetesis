@@ -8,7 +8,7 @@ Last updated: 2026-12-10.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0101 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 Campaign C C02, finite linear identity tests. C01 normalized kernels and structural certified evaluation complete; activation CI passed; A/B preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 Campaign C C03, functional-equation integration. C01–C02 complete; exact finite identity and Cartier compiler controls passed; C01 CI passed; A/B preserved. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -337,3 +337,5 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-10 — ZET-0101 Campaign C activated; C01 ready. Combined prior proposal with Gemini assessments, explicitly retaining integration and correcting unproved hybrid-boundary assumptions. Setup/model/queue/ledger/handoff archived; no C experiment or proof claim. Registry 97 paused, 3 concluded, 1 active. B closure CI passed, activation CI unverified.
 
 2026-12-10 — ZET-0101 C01 complete: normalized kernel family and certified 32/128/512-bit controls; 258 tail checks, 45 interval rows, 27 overlap checks passed. Additional Gemini advice integrated with corrections. C02 ready; no timing claim or formal proof. C activation CI passed; new CI unverified.
+
+2026-12-10 — ZET-0101 C02 complete: finite identity/Cartier compilation; 813564 direct word evaluations, 37440 coefficient comparisons and six delay controls passed. Polynomial coefficient-index bound refuted by degree-one chain; C03 ready. Proofs informal, new CI unverified.

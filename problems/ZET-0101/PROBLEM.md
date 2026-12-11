@@ -2,7 +2,7 @@
 
 - Status: exploring (Campaign C active; A and B concluded).
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: C02 — finite linear representation identity tests and symbolic witnesses.
+- Next action: C03 — functional-equation integration and weighted moment recursions.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -39,3 +39,5 @@ B04 completed: [digit-recursive compiler](campaign-b/B04.md) generates nonration
 Owner authorized setup on 2026-12-10, incorporating both external Gemini assessments and the prior recommended directions. [Campaign C](campaign-c/CAMPAIGN.md), [model](campaign-c/MODEL.md), [advisory assessment](campaign-c/ADVISORY.md), [queue](campaign-c/QUEUE.tsv). Six bounded packages cover alternative kernels, symbolic identity tests, integration of functional equations, hybrid recursion, independently checkable certificates and final audit. C01 ready; no C results claimed at setup. A/B remain historical. Exact zero is a minimum, not a method restriction.
 
 C01 completed: [normalized kernel family and certified comparison](campaign-c/C01.md), including polynomial witness visibility, exact tail bounds and structural integration shortcuts. C02 ready. Additional Gemini assessments incorporated with corrections in campaign-c/ADVISORY.md.
+
+C02 completed: [finite linear identity test and Cartier compilation](campaign-c/C02.md), with exact canonical witnesses, exponential-index delay controls and direct coefficient comparisons. C03 ready. Latest Gemini suggestions recorded with corrections.

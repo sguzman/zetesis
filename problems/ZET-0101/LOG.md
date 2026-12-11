@@ -41,3 +41,6 @@ Owner explicitly authorized next campaign using both Gemini assessments and our 
 
 ## 2026-12-10 — C01 alternative integral kernels
 Normalized geometric and polynomial kernels; full-support zero equivalence, exact tails, black-box tradeoff and structural sparse/parity integral shortcuts. 12 visibility rows, 258 exact tail identities, 45 certified intervals and 27 direct-prefix overlap checks passed in V8 BigInt. No timing or general speedup claim; proofs informal. Additional Gemini feedback summarized with Mellin and convergence corrections. C02 ready. Activation CI 48696202263 and Pages 48696202131 passed; C01 CI unverified. No publication.
+
+## 2026-12-10 — C02 identity and Cartier compiler
+Derived exact finite reachable-span procedure for canonical positive digit words and polynomial Mahler-to-Cartier representation with consistent constants. 26244 representations and 813564 direct evaluations; 288 polynomial systems, 37440 coefficient checks; six delay controls up to first index 2^63 passed. Exact V8 integer arithmetic, no timing or Lean compiler proof. Corrected Gemini polynomial-index claim with explicit chain; C03 kernel suggestion retained with closure caveat. C01 structural and Pages CI passed. C03 ready; new CI unverified.
