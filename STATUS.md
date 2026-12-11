@@ -8,7 +8,7 @@ Last updated: 2026-12-10.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. Current closure verification pending.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0100 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: ZET-0101 A03, structured infinite-state certificates. A01 and A02 complete; 8477 finite maps passed exact checks; other questions remain parked. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0101 A04, quantifier and compositional encoding. A01–A03 complete; 8477 finite maps and 72 infinite-family parameter controls passed; other questions remain parked. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 ## Historical record
 
@@ -313,3 +313,5 @@ Owner approved the proposed consolidation of all 36 selections, 11 into seven ex
 Central investigation activated at owner request. A01 informal analytic construction and effective-real obstruction recorded; lifecycle 2/5, A02 ready. No checked proofs or experiments, no publication. Registry 101: 97 paused, 3 concluded, 1 active. Structural CI pending.
 
 2026-12-10 — ZET-0101 A02 complete: determinant, linear/rank and resolvent derivations; 8477 exhaustive maps, 58546 exact check groups passed; source and TSV archived. Informal proofs, no machine proof. Activation CI and Pages passed; A02 closure CI pending. A03 ready; lifecycle 2/5 unchanged.
+
+2026-12-10 — ZET-0101 A03 complete: uniform infinite-state family classification by rank/cycle certificates; finite abstraction limits and effective convergence modulus. 72 parameter pairs, 2790 certificate groups, 18432 orbit controls and 367136 transitions passed; source and TSV archived. Informal proofs only. A02 CI queued at inspection; A03 closure CI unverified. A04 ready; lifecycle 2/5 unchanged.

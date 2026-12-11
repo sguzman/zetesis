@@ -5,3 +5,6 @@ Owner requested immediate work, emphasizing exact zero/nonzero rather than evalu
 
 ## 2026-12-10 — A02 finite-state certificates
 Derived determinant, rank/linear-system and rational resolvent criteria; all 8477 maps with 0..5 nonterminal states passed 58546 check groups in V8 isolate. Archived dependency-free JavaScript and TSV. JS chosen for small exact harness in available environment, no npm or paid resources. Proofs informal; no Lean or Node rerun. Activation structural CI 48682735377 and Pages workflow 48682735401 passed. First archival script had a syntax error before tool calls; corrected and reran exact harness. This batch structural CI pending. Next A03; no other problems activated or publication changes.
+
+## 2026-12-10 — A03 infinite-state certificates
+Uniform classification for a>=1,d>=0; well-founded ranks and closed sets; finite ray verifier and sound finite abstraction with countdown counterexample; quantitative convergence modulus. 72 parameter pairs, 2790 certificate groups, 18432 orbits and 367136 transitions passed in V8 isolate; source and TSV archived. Informal proofs, no Lean or independent Node rerun. A02 CI still queued when inspected (48688118605, 48688118289); A03 CI unverified. A04 ready; no other problems activated or publication changes.

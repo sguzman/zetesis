@@ -2,7 +2,7 @@
 
 - Status: exploring.
 - Owner authorization: 2026-12-10 local date; actively investigate finite encodings of possibly infinite logical computation and exact zero detection.
-- Next action: A03 — investigate finite symbolic certificates for structured infinite-state computations.
+- Next action: A04 — compositional zero encodings for Boolean operations and countable quantifiers.
 - Budget: bounded desk mathematics, small CPU-only exact examples, no paid services or external publication.
 
 ## Owner's motivation (verbatim excerpt)
@@ -18,4 +18,4 @@ Finite Boolean composition, countable quantification, recursion, unbounded execu
 [ZET-0027](../ZET-0027/PROBLEM.md), [ZET-0029](../ZET-0029/PROBLEM.md), [ZET-0079](../ZET-0079/PROBLEM.md), [ZET-0100](../ZET-0100/PROBLEM.md), [ZET-0099](../ZET-0099/PROBLEM.md). Their parked states remain unchanged. This is the central active synthesis, not a separate duplicate campaign for each predecessor.
 
 ## Evidence and roadmap
-[Campaign](CAMPAIGN.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [first mathematical analysis](A01.md), [handoff](HANDOFF.md). A01 establishes a baseline and a precise uniform obstruction, with informal mathematical arguments only. [A02](A02.md) derives exact finite-state determinant, rank and resolvent certificates; exhaustive small controls passed. No checked Lean result, novelty or Collatz solution claimed. No PUBLIC.md or external publication authorized.
+[Campaign](CAMPAIGN.md), [queue](QUEUE.tsv), [claims](CLAIMS.tsv), [first mathematical analysis](A01.md), [handoff](HANDOFF.md). A01 establishes a baseline and a precise uniform obstruction, with informal mathematical arguments only. [A02](A02.md) derives exact finite-state determinant, rank and resolvent certificates; exhaustive small controls passed. [A03](A03.md) gives a uniform exact-zero classification of an infinite parametric family of infinite-state computations using finite ranking and cycle certificates, with symbolic and orbit controls. No checked Lean result, novelty or Collatz solution claimed. No PUBLIC.md or external publication authorized.

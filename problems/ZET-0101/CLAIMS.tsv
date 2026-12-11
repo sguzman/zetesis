@@ -7,3 +7,10 @@ A02-C1	informal argument	For finite deterministic all-state termination J=0 iff 
 A02-C2	informal argument	Finite all-state termination iff (I-P)r=1 solvable iff integer hitting-time rank exists	A02.md section 2	Derived; rank and closed-set controls passed; not Lean checked
 A02-C3	informal argument	Abel-normalized finite resolvent limit equals residual b; removable pole iff J=0	A02.md section 3	Derived; not separately tested or Lean checked
 A02-E1	computational evidence	All 8477 deterministic maps with m<=5 passed 58546 check groups	A02.md section 4; a02-check.js; a02-results.tsv	Exact V8 execution; Node rerun not performed
+A03-C1	informal argument	Global natural-number descent certificate implies zero residual; converse by hitting time	A03.md section 1	Derived; not Lean checked
+A03-C2	informal argument	Nonempty forward-closed nonterminal set implies strictly positive residual integral	A03.md section 1	Derived; not Lean checked
+A03-C3	informal argument	For the parity growth/clipped division family a>=1,d>=0, J=0 iff d>=1, no uniform finite time bound for positive d	A03.md section 2	Uniform derivation; 72 parameter controls passed; not Lean checked
+A03-C4	informal argument	Piecewise affine rank descent on finite partitions of integer rays is finitely verifiable by slope and endpoint inequalities	A03.md section 3	Derived; exact symbolic controls passed; not Lean checked
+A03-C5	informal argument	Acyclic sound finite abstraction suffices for termination, but unbounded countdown admits no such abstraction	A03.md section 4	Derived; not Lean checked
+A03-C6	informal argument	Known local rank bounds give effective residual convergence modulus by weighted tail	A03.md section 5	Derived; not Lean checked
+A03-E1	computational evidence	72 parameter pairs classified by exact ray checks and 18432 orbit controls passed	A03.md section 6; a03-check.js; a03-results.tsv	V8 isolate; Node rerun not performed

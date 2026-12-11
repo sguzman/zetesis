@@ -1,8 +1,8 @@
 id	state	next_or_exit
 A01	complete	Informal constructions and boundary recorded in A01.md
 A02	complete	Exact determinant/rank/resolvent derivations and 8477 exhaustive controls in A02.md
-A03	ready	Derive sound ranking and nontermination invariants for structured infinite-state systems; exact toy controls
-A04	pending	Quantifier and compositional encoding
+A03	complete	Infinite parametric family classified; symbolic ranks, abstraction limitation and exact controls archived
+A04	ready	Boolean and countable quantifier encodings, polarity and effective approximation boundaries
 A05	pending	Analytic identity and operator alternatives
 A06	pending	Literature comparison and selected formal checks
 A07	pending	Synthesis and stop
