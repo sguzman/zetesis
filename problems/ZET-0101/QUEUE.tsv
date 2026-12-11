@@ -4,5 +4,5 @@ A02	complete	Exact determinant/rank/resolvent derivations and 8477 exhaustive co
 A03	complete	Infinite parametric family classified; symbolic ranks, abstraction limitation and exact controls archived
 A04	complete	Compositional gates, nested limits, expressivity classification and exact controls in A04.md
 A05	complete	Weighted Abel identity, dual certificate, topology limits and exact controls archived
-A06	ready	Targeted literature comparison and selected formal checks with bounded repair budget
-A07	pending	Synthesis and stop
+A06	complete	Literature and exact integral shortcut archived; Lean candidates staged, verification pending separately
+A07	ready	Synthesis and evidence audit; inspect hosted Lean if available, bounded repair only; no automatic follow-on

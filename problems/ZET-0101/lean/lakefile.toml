@@ -1,0 +1,6 @@
+name = "ZeroCertificates"
+version = "0.1.0"
+defaultTargets = ["ZeroCertificates"]
+
+[[lean_lib]]
+name = "ZeroCertificates"

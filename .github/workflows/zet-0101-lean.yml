@@ -1,0 +1,25 @@
+name: ZET-0101 Lean certificates
+on:
+  push:
+    paths:
+      - 'problems/ZET-0101/lean/**'
+      - '.github/workflows/zet-0101-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
+        with:
+          lake-package-directory: problems/ZET-0101/lean
+          auto-config: false
+          use-github-cache: false
+          use-mathlib-cache: false
+          build: true
+      - name: Axiom audit
+        working-directory: problems/ZET-0101/lean
+        run: lake env lean ZeroCertificates.lean

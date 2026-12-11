@@ -1,0 +1,11 @@
+Local analysis container, 2026-12-10 local date. Actual invocation: python with SymPy (existing environment; no install). Version not recorded.
+Source:
+import sympy as s
+x=s.symbols('x', real=True)
+for f,F in [(x/(1-x*x),-s.log(1-x*x)/2),(x*x/(1-x*x),s.atanh(x)-x),(x/(1-x),-s.log(1-x)-x)]:
+    print(s.simplify(s.diff(F,x)-f),s.simplify(F.subs(x,s.Rational(1,2))-F.subs(x,0)))
+Actual stdout, exit 0:
+0 -log(3)/2 + log(2)
+0 -1/2 + atanh(1/2)
+0 -1/2 + log(2)
+The middle endpoint equals (log(3)-1)/2 by atanh definition. This is symbolic differentiation/endpoint checking only.
