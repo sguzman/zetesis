@@ -1,0 +1,7 @@
+id	status	dependency	output
+A01	completed	-	CAMPAIGN.md; MODEL.md; CLAIMS.tsv
+A02	ready	A01	Exact proofs and finite witnesses in results/A02.md
+A03	queued	A02	Composition and fairness specification
+A04	queued	A02; A03	Pinned Lean source, commands, actual checks and axiom audit
+A05	queued	A01	Primary-source literature and assumptions audit
+A06	queued	A02; A03; A04; A05	Campaign synthesis and stop

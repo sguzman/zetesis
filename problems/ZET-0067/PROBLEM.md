@@ -1,11 +1,11 @@
 # ZET-0067 — Unconditional Person-Based Currency Issuance
 
-- Status: paused (parked candidate).
+- Status: formalizing (Campaign A active).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
-- Owner authorization: minimal intake and public presentation under standing instruction that all registered questions appear on the site; no research or implementation.
-- Next action: none until explicitly resumed.
-- Research budget: none authorized.
+- Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
+- Next action: Campaign A02, exact issuance invariants and counterexamples; see CAMPAIGN.md.
+- Research budget: bounded theoretical and CPU-only work per CAMPAIGN.md.
 
 ## Original intuition (verbatim)
 
@@ -31,8 +31,15 @@ Creating monetary units does not itself create goods, services, income of stable
 
 ## Research status
 
-Parked; intake only. This is an AI-assisted minimal formulation of the owner's idea. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
+Originally parked at intake; now resumed for formalization. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
 
-## Possible first bounded task (not authorized)
+## Historical candidate first bounded task
 
 Define a finite population and a one-event issuance rule. State eligibility and balance invariants, then distinguish alternative recurring issuance models and identity assumptions. Do not pick a consensus mechanism or monetary policy before the owner authorizes a subsequent campaign.
+
+
+## Resumption — 2026-12-12
+
+The owner clarifies that the end objective is UBI: recurring free grants at fixed rates for existing, with possible families of currencies tied to demographic membership, age, nationality, or developmental goals. Inflation and speculative/short-selling resistance are desired properties, not established consequences. Trusted third-party verification of eligibility is a candidate approach. Economic viability, fairness, identity, privacy and adversarial resistance remain open. Related: ZET-0068 external-activity-indexed currency networks; Circles is a relevant literature lead to investigate. The original intuition remains above unchanged.
+
+Research now proceeds through [Campaign A](CAMPAIGN.md), [reference model](MODEL.md), [claim ledger](CLAIMS.tsv), [queue](QUEUE.tsv) and [handoff](HANDOFF.md). A01 setup is complete; exact proofs and Lean checking are outstanding. Later campaigns and graduation require authorization. Public presentation is unchanged.

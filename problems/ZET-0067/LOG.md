@@ -6,3 +6,10 @@
 - Candidate definitions and examples are AI-assisted proposals, not established results or an attributed final design. Unspecified choices remain open.
 - Primary discipline: Finance and economics. Public statement included under standing instruction to publish every registered question; publication is not research completion.
 - Parked at 1/5; no research, literature audit, economic or legal assessment, implementation, live data access, launch, or investment action authorized or performed.
+
+## 2026-12-12 — Owner-authorized theoretical resumption
+
+- Reframed objective explicitly as UBI through existence-based monetary entitlements; preserved original intake verbatim.
+- Established bounded Campaign A and candidate B–H roadmap. Created v0.1 finite model, claim ledger, queue and handoff. A01 setup complete; A02 next.
+- Candidate issuance arguments and real-value counterexample are informal, not Lean-verified. No code execution, economic validation, novelty review, live currency, separate repo, or new website publication.
+- Retain intake-only lifecycle milestone until formalization is complete; no unrelated research resumed.
