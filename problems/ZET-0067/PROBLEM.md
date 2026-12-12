@@ -4,7 +4,7 @@
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: Campaign A02, exact issuance invariants and counterexamples; see CAMPAIGN.md.
+- Next action: Campaign A03, entitlement composition and fairness; see CAMPAIGN.md.
 - Research budget: bounded theoretical and CPU-only work per CAMPAIGN.md.
 
 ## Original intuition (verbatim)
@@ -42,4 +42,4 @@ Define a finite population and a one-event issuance rule. State eligibility and 
 
 The owner clarifies that the end objective is UBI: recurring free grants at fixed rates for existing, with possible families of currencies tied to demographic membership, age, nationality, or developmental goals. Inflation and speculative/short-selling resistance are desired properties, not established consequences. Trusted third-party verification of eligibility is a candidate approach. Economic viability, fairness, identity, privacy and adversarial resistance remain open. Related: ZET-0068 external-activity-indexed currency networks; Circles is a relevant literature lead to investigate. The original intuition remains above unchanged.
 
-Research now proceeds through [Campaign A](CAMPAIGN.md), [reference model](MODEL.md), [claim ledger](CLAIMS.tsv), [queue](QUEUE.tsv) and [handoff](HANDOFF.md). A01 setup is complete; exact proofs and Lean checking are outstanding. Later campaigns and graduation require authorization. Public presentation is unchanged.
+Research now proceeds through [Campaign A](CAMPAIGN.md), [reference model](MODEL.md), [claim ledger](CLAIMS.tsv), [queue](QUEUE.tsv) and [handoff](HANDOFF.md). A01 and A02 deductive arguments complete; see [A02 results](results/A02.md). A03 next; Lean checking outstanding. Later campaigns and graduation require authorization. Public presentation is unchanged.

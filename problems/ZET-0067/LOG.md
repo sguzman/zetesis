@@ -13,3 +13,8 @@
 - Established bounded Campaign A and candidate B–H roadmap. Created v0.1 finite model, claim ledger, queue and handoff. A01 setup complete; A02 next.
 - Candidate issuance arguments and real-value counterexample are informal, not Lean-verified. No code execution, economic validation, novelty review, live currency, separate repo, or new website publication.
 - Retain intake-only lifecycle milestone until formalization is complete; no unrelated research resumed.
+
+## 2026-12-12 — A02 complete
+
+- Exact deductive proofs A-C01–A-C04 and positive-price counterexample A-C05, generalized stock-flow identity, complete-settlement distinction, divisibility, and conditional real-income floor in results/A02.md.
+- Nine hand-derived witnesses, no executed tests or Lean verification. A03 next; formalization milestone remains open pending composition. No other scope activated.
