@@ -1,3 +1,3 @@
-# Active handoff — ZET-0067 Campaign F
+# Parked handoff — ZET-0067
 
-F01–F05 complete. F06 verification in progress; inspect F workflow, compare four archived outputs, inspect 26 candidate Lean declarations and axiom audit; at most two repair batches per blocker. Synthesize and park after verification; A–E unchanged. No new campaign without authorization.
+Campaigns A/B/C/D/E/F complete; no active work. Read campaign-f/results/F06.md, CLAIMS.tsv, QUEUE.tsv; prior syntheses results/A06.md, campaign-b/results/B06.md, campaign-c/results/C06.md, campaign-d/results/D06.md, campaign-e/results/E06.md. F06 source 26a006e, workflow 49149601530 passed four standalone reproductions (1,303,299 checks) and 26 scoped Lean declarations. Total 100 checked declarations. No general economic efficacy, crypto or JS refinement proof. Candidate G integrated architecture/tradeoff synthesis proposal only; explicit authorization required. No chosen monetary policy, deployment or separate repo. Closure CI pending.

@@ -165,3 +165,7 @@
 ## 2026-12-13 local — F05 complete
 
 - 3240 static and 1944 recurring matched configurations, 15552 policy paths, 578496 explicit checks. Matched expenditure allocation, baseline priority and prefix feasibility controls. F04 CI passed. F06 ready; no adopted policy, new Lean or standalone checks yet.
+
+## 2026-12-13 local — F06 verified and Campaign F concluded
+
+- Workflow 49149601530/job 151193210756 passed; actual logs inspected. Four archived outputs reproduced byte-identically (1,303,299 reported assertions), 26 scoped Lean declarations checked, no unexpected axioms or proof repairs. Initial staging tool failure resolved on retry. Exact scope in F06. A–E preserved. F01–F06 complete and parked. Closure CI pending.
