@@ -418,3 +418,6 @@ Central investigation activated at owner request. A01 informal analytic construc
 
 
 2026-12-13 — ZET-0067 D05 complete: matched monetary policy simulations with explicit backing and resource accounting. D06 ready; reproduction and Lean pending.
+
+
+2026-12-13 — ZET-0067 D06 verification staged, actual results pending. D05 CI passed.

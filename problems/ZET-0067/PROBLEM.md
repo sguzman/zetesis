@@ -54,4 +54,4 @@ Owner explicitly authorized the proposed bounded compositional architecture camp
 Owner authorized economic viability and adversarial market dynamics. [Plan](campaign-c/PLAN.md), [model](campaign-c/MODEL.md), [C01 results](campaign-c/results/C01.md). C01–C06 complete. [Verified economic synthesis](campaign-c/results/C06.md): 14 additional scoped Lean declarations and four reproduced numerical suites. Campaign C parked. A/B preserved; no live currency or policy selection.
 
 ## Campaign D activation — 2026-12-13
-Owner explicitly authorized endogenous economic feedback and productive demand. [Plan](campaign-d/PLAN.md), [reference economy](campaign-d/MODEL.md), [D01 results](campaign-d/results/D01.md). D01–D05 complete; D06 ready. A/B/C artifacts preserved. No final monetary policy, economic validation or standalone repository.
+Owner explicitly authorized endogenous economic feedback and productive demand. [Plan](campaign-d/PLAN.md), [reference economy](campaign-d/MODEL.md), [D01 results](campaign-d/results/D01.md). D01–D05 complete; D06 verification in progress. A/B/C artifacts preserved. No final monetary policy, economic validation or standalone repository.

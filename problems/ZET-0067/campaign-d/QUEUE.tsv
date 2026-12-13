@@ -4,4 +4,4 @@ D02	completed	D01	Stock-flow simulator and deterministic controls
 D03	completed	D02	Merchant acceptance and circulation
 D04	completed	D03	Endogenous feedback and stability
 D05	completed	D04	Paired monetary simulations
-D06	ready	D05	Reproduction; Lean audit; synthesis and stop
+D06	in_progress	D05	Reproduction; Lean audit; synthesis and stop

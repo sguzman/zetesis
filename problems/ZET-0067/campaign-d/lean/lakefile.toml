@@ -1,0 +1,6 @@
+name = "ProductiveEconomy"
+version = "0.1.0"
+defaultTargets = ["ProductiveEconomy"]
+
+[[lean_lib]]
+name = "ProductiveEconomy"

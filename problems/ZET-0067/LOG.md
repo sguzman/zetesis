@@ -109,3 +109,7 @@
 ## 2026-12-13 local — D05 complete
 
 - Executed 432 matched scenario combinations, 1296 policy paths, 25920 grid periods, 1810186 assertions including examples. Explicit all-outstanding backing, funded vs minted grants, common Z inflows and real material constraints. D04 CI passed. D06 next; no policy adopted, standalone reproduction and Lean pending.
+
+## 2026-12-13 local — D06 verification staged
+
+- D05 structural/Pages CI passed. Added standalone output comparison and 17 candidate core Lean declarations. Actual check pending, no proof promoted.
