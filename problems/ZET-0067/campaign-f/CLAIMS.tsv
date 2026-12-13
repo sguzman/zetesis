@@ -1,0 +1,16 @@
+id	obligation	evidence_status	artifact
+F-C01	Nominal grant equality differs from quoted, joint executable and realized outcomes	Conditional argument and hand witness	MODEL.md; results/F01.md
+F-C02	Positive scale invariance and Gini bounds do not establish adequacy	Deductive argument; Lean unchecked	MODEL.md; results/F01.md
+F-C03	HHI finite population bounds and equality cases	Deductive argument; Lean unchecked	MODEL.md; results/F01.md
+F-C04	Strict nested positive supplements conflict with equal total; normalized family budget trade-off	Conditional argument; A03/B preserved	MODEL.md; results/F01.md
+F-C05	Equal aligned complete eligible duration gives equal constant-rate scheduled baseline	Conditional argument; cohort settlement open	MODEL.md; results/F01.md
+F-C06	Delay lowers discounted equal-real payment with positive discounting	Conditional argument; timing convention not chosen	MODEL.md; results/F01.md
+F-C07	Identical net flows preserve unequal initial nominal balances	Deductive argument	MODEL.md; results/F01.md
+F-C08	Zero aggregate shortfall equivalent to universal floor; objectives differ	Conditional argument and hand witness	MODEL.md; results/F01.md
+F-C09	Funded and physical universal-target constraints and prefix feasibility	Conditional C05 consequence	MODEL.md; results/F01.md
+F-C10	Overlapping family alternatives, rounding and empty or unknown membership tradeoffs	Open F02	MODEL.md; results/F01.md
+F-C11	Adoption, cohort timing, catch-up and historical purchasing power	Open F03	MODEL.md; results/F01.md
+F-C12	Concentration under holding dynamics, transfers, decay and inheritance	Open F04	MODEL.md; results/F01.md
+F-C13	Comparison of baseline priority and alternative feasible allocation rules	Open F05	MODEL.md; results/F01.md
+F-C14	Long-horizon population funding and material stress with matched envelopes	Open F05	MODEL.md; results/F01.md
+F-C15	Scoped formal structural verification and reproduction	Open F06	MODEL.md; results/F01.md
