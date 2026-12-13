@@ -4,17 +4,17 @@ Last updated: 2026-12-13.
 
 ## Current snapshot
 
-- Registry: 105 problems, 100 paused, 5 concluded, 0 active. ZET-0014, ZET-0071, ZET-0072, ZET-0101 and ZET-0103 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
+- Registry: 105 problems, 99 paused, 5 concluded, 1 active. ZET-0014, ZET-0071, ZET-0072, ZET-0101 and ZET-0103 have concluded campaigns; ZET-0068 Campaign A is complete and its B–G roadmap is parked.
 - Previous 98-entry expansion passed structural CI; ZET-0099–0100 add conditional-function and residual intake. ZET-0101 final closure CI passed.
 - Website source inventory: 71 approved PUBLIC.md files; ZET-0072–0105 have no PUBLIC.md. Do not publish them without recorded owner approval.
 - Latest pre-maintenance closure commit `92b8d232a694ba419e460adc5af55d6d6bb62e52`: [structural checks passed](https://github.com/sguzman/zetesis/actions/runs/47447713289) and [Pages workflow passed](https://github.com/sguzman/zetesis/actions/runs/47447713377). No new local build or visual inspection was performed.
-- Next authorized action: none; ZET-0067 A/B/C/D complete and parked; all other parked investigations remain parked. ZET-0103 Campaign A A01–A07 concluded; 21 archived outputs reproduced and seven selected Lean theorems checked. General reachability and Collatz remain open; explicit authorization required for further work. ZET-0101 A–D concluded and closure CI passed. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
+- Next authorized action: ZET-0067 Campaign E02; all other parked investigations remain parked. ZET-0103 Campaign A A01–A07 concluded; 21 archived outputs reproduced and seven selected Lean theorems checked. General reachability and Collatz remain open; explicit authorization required for further work. ZET-0101 A–D concluded and closure CI passed. Other questions remain parked or concluded. Collatz-specific work belongs in collatz-research. No new website publication approved.
 
 - ZET-0104 Neural Approximation Spectroscopy: intake registered and parked by owner request; no research campaign authorized. Related to ZET-0004, 0025, 0074, 0093 and 0096; no novelty claim.
 
 - ZET-0105 Temporal Distributional Spectroscopy: intake registered and parked; descriptive resemblance scores, limitations, potential applications and future empirical roadmap documented. No predictive or economic evidence, research authorization or website publication. Structural CI for this intake not yet observed.
 
-- ZET-0067 A/B/C/D complete and paused. 54 scoped Lean declarations checked; C06 reproduced 21,033 checks and D06 reproduced 2,230,196 checks (49129678149). Economic efficacy remains unvalidated; no selected policy, live currency or standalone repository. Further work requires explicit authorization. D closure CI pending.
+- ZET-0067 A/B/C/D complete; 54 scoped Lean declarations checked; C06/D06 numerical reproduction passed. D closure CI passed (49129839387,49129839262). Owner authorized E identity, eligibility and privacy; E01 trust model complete, E02 ready. No new E executable checks, actual identity data or final policy.
 
 ## Historical record
 
@@ -424,3 +424,6 @@ Central investigation activated at owner request. A01 informal analytic construc
 
 
 2026-12-13 — ZET-0067 D concluded: four standalone suites reproduced and 17 scoped Lean declarations passed, exact evidence in D06. Paused awaiting authorization; closure CI pending.
+
+
+2026-12-13 — ZET-0067 E activated and E01 complete: bounded roadmap, trust contracts, seven conditional results, six open obligations, twelve expected fixtures. A–D unchanged. E02 ready; new CI pending.
