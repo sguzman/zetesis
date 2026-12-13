@@ -161,3 +161,7 @@
 ## 2026-12-13 local — F04 complete
 
 - 1728 matched configurations, 5184 paths, 31104 periods, 318749 checks. Explicit household/merchant stock flow, consumption, decay, lineage inheritance and quote/liquidity boundary. F03 CI passed. F05 ready; no adopted policy or new Lean checks.
+
+## 2026-12-13 local — F05 complete
+
+- 3240 static and 1944 recurring matched configurations, 15552 policy paths, 578496 explicit checks. Matched expenditure allocation, baseline priority and prefix feasibility controls. F04 CI passed. F06 ready; no adopted policy, new Lean or standalone checks yet.
