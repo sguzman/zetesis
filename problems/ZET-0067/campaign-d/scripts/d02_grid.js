@@ -7,7 +7,7 @@ function runD02(engine){
  let s=state(),c=config();let a=period(s,c);
  ok(same(s,[0,0,4,10],0,[0,0,0,0],4),"F01 state");
  ok(s.mint===4&&s.wages===4&&s.wholesale===4&&s.retail===8&&equal(a.consumed,[2,2]),"F01 flows");
- const f01={money:s.money,output:s.produced,consumed:s.consumed,mint:s.mint,turnover:s.wages+s.wholesale+s.retail};
+ const f01={money:[...s.money],output:s.produced,consumed:s.consumed,mint:s.mint,turnover:s.wages+s.wholesale+s.retail};
  const exhausted=period(s,c);ok(total(exhausted.hours)===0&&s.produced===4&&s.consumed===4,"F01 next exhausted");
  s=state();period(s,config({grant:0}));ok(same(s,[0,0,4,6],0,[0,0,0,2],2),"F02 state");ok(s.mint===0&&s.produced===4,"F02 flows");
  const f02={output:s.produced,consumed:s.consumed,mint:s.mint,stock:total(s.money)};
