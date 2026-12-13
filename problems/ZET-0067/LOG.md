@@ -125,3 +125,7 @@
 ## 2026-12-13 local — E02 complete
 
 - Executed 768 matched combinations, 2304 grid paths, 55386 checks; local/canonical/quarantine trust inputs and hidden truth scoring. Ten E01 fixtures exercised; privacy F09/F11 queued E04. E activation CI passed. E03 next; standalone reproduction and Lean pending, no real identity data.
+
+## 2026-12-13 local — E03 complete
+
+- Synthetic historical snapshots, overlapping slots, partition replay, strict vs catch-up and nonfinancial correction controls. 1296 matched combinations, 2592 paths, 302760 checks passed. E02 CI passed. E04 next; no real identities, selected policy, standalone reproduction or Lean verification.
