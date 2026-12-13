@@ -1,14 +1,17 @@
 id	obligation	evidence_status	artifact
-E-C01	Canonical event key at-most-once under serialized atomic settlement	Deductive conditional induction	MODEL.md; results/E01.md
-E-C02	Person uniqueness requires authentic canonical enrollment; key replay safety insufficient	Deductive conditional result and counterexample	MODEL.md; results/E01.md
-E-C03	Coverage and duplicate errors are independent; aggregate issuance can hide exclusion	Deductive accounting and witness	MODEL.md; results/E01.md
-E-C04	Credential authenticity does not identify hidden truth without issuer soundness	Deductive indistinguishability witness	MODEL.md; results/E01.md
-E-C05	Stable slot/person/period history across rotation and renewal	Conditional argument; migration rules open	MODEL.md; results/E01.md
+E-C01	Canonical event key at-most-once under serialized atomic settlement	Deductive conditional induction; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
+E-C02	Person uniqueness requires authentic canonical enrollment; key replay safety insufficient	Deductive conditional result and counterexample; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
+E-C03	Coverage and duplicate errors are independent; aggregate issuance can hide exclusion	Deductive accounting and witness; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
+E-C04	Credential authenticity does not identify hidden truth without issuer soundness	Deductive indistinguishability witness; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
+E-C05	Stable slot/person/period history across rotation and renewal	Conditional argument; migration rules open; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
 E-C06	Global equality linkage and scoped nullifier privacy limitations	Conditional observer argument; no cryptographic result	MODEL.md; results/E01.md
-E-C07	Independent baseline unaffected by unknown supplement under isolation	Conditional definition and witness	MODEL.md; results/E01.md
-E-C08	Federated issuer reconciliation and false-merge/duplicate tradeoffs	Open question E02/E05	MODEL.md; results/E01.md
+E-C07	Independent baseline unaffected by unknown supplement under isolation	Conditional definition and witness; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
+E-C08	Federated issuer reconciliation and false-merge/duplicate tradeoffs	Open question E02/E05; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
 E-C09	Snapshot lifecycle and correction preserve stable entitlement accounting	Open question E03	MODEL.md; results/E01.md
 E-C10	Scoped credential presentations reduce disclosure under explicit observer model	Open question E04	MODEL.md; results/E01.md
 E-C11	Revocation and recovery balance replay safety against exclusion	Open question E05	MODEL.md; results/E01.md
 E-C12	Authority compromise/collusion and availability affect coverage and truth	Open question E05	MODEL.md; results/E01.md
 E-C13	Formal structural invariants under stated trust assumptions	Open verification E06	MODEL.md; results/E01.md
+E-C14	Correct resolution and uncertain deferral trade duplicate prevention against false merge and exclusion	Conditional argument and finite executed controls; Lean unchecked	results/E02.md
+E-C15	Truth-scored event accounting separates missing duplicates false acceptance and unknown attribution including zero-rate cases	Conditional argument and finite executed controls; Lean unchecked	results/E02.md
+E-C16	Stable subject key survives authorized rotation and distinct subjects may share a delegate payout	Conditional argument and finite executed controls; Lean unchecked	results/E02.md

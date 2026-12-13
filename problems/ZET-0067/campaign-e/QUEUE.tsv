@@ -1,7 +1,7 @@
 id	status	dependency	output
 E01	completed	-	MODEL.md; CLAIMS.tsv; results/E01.md
-E02	ready	E01	Synthetic registration and replay controls
-E03	queued	E02	Compositional lifecycle and correction
+E02	completed	E01	Synthetic registration and replay controls
+E03	ready	E02	Compositional lifecycle and correction
 E04	queued	E03	Privacy architectures and bounded standards audit
 E05	queued	E04	Revocation recovery exclusion and fault scenarios
 E06	queued	E05	Reproduction; Lean audit; synthesis and stop
