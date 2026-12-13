@@ -105,3 +105,7 @@
 ## 2026-12-13 local — D04 complete
 
 - Added bounded lagged quantity/price feedback and reduced scalar convergence argument; 1944 grid paths, 38880 grid periods, 274183 explicit checks including examples and linear controls. Preserved D03 engine. D03 structural/Pages CI passed. D05 next; no empirical validation or new Lean checks.
+
+## 2026-12-13 local — D05 complete
+
+- Executed 432 matched scenario combinations, 1296 policy paths, 25920 grid periods, 1810186 assertions including examples. Explicit all-outstanding backing, funded vs minted grants, common Z inflows and real material constraints. D04 CI passed. D06 next; no policy adopted, standalone reproduction and Lean pending.
