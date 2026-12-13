@@ -73,3 +73,7 @@
 ## 2026-12-12 local — C03 complete
 
 - Derived five conditional market/liquidity results C-C12–16, with demand clearing, finite pool, joint execution, reserve redemption and shared reserve exposure. Exact controls: market_cases=72 pool_cases=96 sequence_cases=144 reserve_cases=180 coupling_cases=64 assertions=1816. Same function archived for Node reproduction, standalone invocation untested. C02 structural and Pages CI passed (49062654323, 49062654340). C04 next; no new Lean checks or policy selection.
+
+## 2026-12-12 local — C04 complete
+
+- Derived six defensive stress obligations C-C17–22; exact controls pool_cases=729 demand_cases=72 reserve_cases=135 recovery_cases=144 concentration_cases=13 exposure_cases=36 assertions=4799. No live trading, policy adoption, empirical calibration or new Lean checks. C03 structural and Pages CI passed (49063472760, 49063472777). C05 next.
