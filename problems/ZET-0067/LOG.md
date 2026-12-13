@@ -44,3 +44,7 @@
 ## 2026-12-12 local — B02 complete
 
 - Hand-derived independent, minted/funded common-settlement and collateralized traces; all ten B01 fixtures addressed. Conditional value matching and funding coupling, atomic exchange, look-through collateral accounting and underbacking examples recorded in campaign-b/results/B02.md. No executed tests or new Lean checks. B03 next; no design selected.
+
+## 2026-12-12 local — B03 complete
+
+- Proved B-C01–B-C08 under explicit abstract contracts; recorded failure witnesses for unguarded debit, replay, non-atomic exchange, shared collateral and shared funding. Clarified dedicated vault inbound restriction for exact backing. No executed tests or new Lean checks. B04 next.

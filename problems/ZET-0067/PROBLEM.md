@@ -4,7 +4,7 @@
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: Campaign B03, accounting and replay invariants; see campaign-b/PLAN.md.
+- Next action: Campaign B04, family composition policies; see campaign-b/PLAN.md.
 - Research budget: bounded theoretical and CPU-only work per campaign-b/PLAN.md.
 
 ## Original intuition (verbatim)
@@ -48,4 +48,4 @@ A05 bounded primary-source orientation complete: [literature and assumptions aud
 
 ## Campaign B activation — 2026-12-12 local
 
-Owner explicitly authorized the proposed bounded compositional architecture campaign. [Plan](campaign-b/PLAN.md), [typed model](campaign-b/MODEL.md), [claims](campaign-b/CLAIMS.tsv), [queue](campaign-b/QUEUE.tsv). B01–B02 complete, B03 ready. [Architecture comparison](campaign-b/results/B02.md). A closure structural and Pages CI passed. Preserve A lifecycle record and use B queue for current progress. No standalone repository, implementation or final policy selected.
+Owner explicitly authorized the proposed bounded compositional architecture campaign. [Plan](campaign-b/PLAN.md), [typed model](campaign-b/MODEL.md), [claims](campaign-b/CLAIMS.tsv), [queue](campaign-b/QUEUE.tsv). B01–B03 complete, B04 ready. [Accounting proofs](campaign-b/results/B03.md). [Architecture comparison](campaign-b/results/B02.md). A closure structural and Pages CI passed. Preserve A lifecycle record and use B queue for current progress. No standalone repository, implementation or final policy selected.

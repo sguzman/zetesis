@@ -1,7 +1,7 @@
 id	status	dependency	output
 B01	completed	-	MODEL.md; CLAIMS.tsv
 B02	completed	B01	results/B02.md architecture comparison and traces
-B03	ready	B02	results/B03.md proofs and counterexamples
-B04	queued	B03	results/B04.md family composition
+B03	completed	B02	results/B03.md proofs and counterexamples
+B04	ready	B03	results/B04.md family composition
 B05	queued	B03; B04	Lean source and actual audit
 B06	queued	B05	Synthesis and stop
