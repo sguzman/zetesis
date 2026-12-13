@@ -1,0 +1,6 @@
+name = "DistributiveFairness"
+version = "0.1.0"
+defaultTargets = ["DistributiveFairness"]
+
+[[lean_lib]]
+name = "DistributiveFairness"
