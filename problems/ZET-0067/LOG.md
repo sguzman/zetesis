@@ -149,3 +149,7 @@
 ## 2026-12-13 local — F activated and F01 complete
 
 - Owner authorized F. E closure structural/Pages passed (49139854453,49139854423). Six bounded packages; typed fairness/cohort model, nine conditional statements, six open obligations, thirteen expected fixtures. F02 next; no new executable or Lean verification. A–E unchanged.
+
+## 2026-12-13 local — F02 complete
+
+- 5832 matched inputs, three policy grids, 17496 evaluations, 21 equal-total controls, 291222 explicit checks. Exact Gini/HHI, normalization, rounding, unknown/empty and baseline isolation. F activation CI passed. F03 ready; no policy or new Lean checks.
