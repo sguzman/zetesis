@@ -31,7 +31,9 @@ theorem normalized_numerators_sum (budget : Nat) (weights : List Nat) :
   | nil =>
       simp [normalizedNumerators]
   | cons a rest ih =>
-      simp [normalizedNumerators, ih, Nat.mul_add]
+      change budget * a + (normalizedNumerators budget rest).sum =
+        budget * (a + rest.sum)
+      rw [ih, Nat.mul_add]
 
 structure Portfolio where
   baseline : Nat
