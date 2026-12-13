@@ -18,3 +18,7 @@
 
 - Exact deductive proofs A-C01–A-C04 and positive-price counterexample A-C05, generalized stock-flow identity, complete-settlement distinction, divisibility, and conditional real-income floor in results/A02.md.
 - Nine hand-derived witnesses, no executed tests or Lean verification. A03 next; formalization milestone remains open pending composition. No other scope activated.
+
+## 2026-12-12 — A03 complete
+
+- Defined matrix entitlement model, conditional real-value equality, nested membership monotonicity, partition and normalized allocation, identity/account distinction and cumulative duration. Added A-C08–A-C11 and resolved A-C06–A-C07 informally. No final policy choice or formal proof checks. Formalization milestone complete; A04 next.

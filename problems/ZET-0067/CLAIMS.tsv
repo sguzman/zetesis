@@ -4,5 +4,9 @@ A-C02	Total issuance equals rate times eligible count	Finite distinct population
 A-C03	Supply after T periods equals initial supply plus T times rate times eligible count	Full settlement; no burns; constant count and rate; no other minting	deductive argument	informal proved; Lean unchecked	results/A02.md
 A-C04	Positive fixed rate and fixed aggregate issuance conflict across distinct eligible counts	Full settlement; distinct counts; positive rate	deductive argument	informal proved; Lean unchecked	results/A02.md
 A-C05	Issuance alone does not imply a positive real-value floor	Unconstrained exchange values and positive basket price	deductive counterexample	informal proved; Lean unchecked	results/A02.md
-A-C06	Nominal entitlement composition does not establish equal real income	Multiple currencies; unconstrained exchange values	open question	unverified	MODEL.md
-A-C07	Per-account replay protection is distinct from uniqueness of physical persons	Abstract identity interface	open question	unverified	MODEL.md
+A-C06	Nominal entitlement composition does not establish equal real income	Multiple currencies; unconstrained exchange values	deductive counterexample	informal proved; Lean unchecked	results/A03.md
+A-C07	Per-account replay protection is distinct from uniqueness of physical persons	Abstract identity interface	deductive counterexample	informal proved; Lean unchecked	results/A03.md
+A-C08	Nested memberships yield weakly greater grant value; strictly if added weight positive	Nonnegative executable exogenous weights; additive composition	deductive argument	informal proved; Lean unchecked	results/A03.md
+A-C09	Exhaustive partition families with equal within-family value yield equal total grant value	Exactly one eligible per family; common baseline; full settlement	deductive argument	informal proved; Lean unchecked	results/A03.md
+A-C10	Normalized nonempty membership allocation conserves fixed supplemental budget	Positive coefficients; exact rational common settlement	deductive argument	informal proved; Lean unchecked	results/A03.md
+A-C11	Constant rate times eligible duration equals cumulative scheduled issuance	Finite horizon; unchanged rate; explicit eligibility periods	deductive argument	informal proved; Lean unchecked	results/A03.md

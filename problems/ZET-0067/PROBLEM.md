@@ -4,7 +4,7 @@
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: Campaign A03, entitlement composition and fairness; see CAMPAIGN.md.
+- Next action: Campaign A04, pinned Lean formalization; see CAMPAIGN.md.
 - Research budget: bounded theoretical and CPU-only work per CAMPAIGN.md.
 
 ## Original intuition (verbatim)
