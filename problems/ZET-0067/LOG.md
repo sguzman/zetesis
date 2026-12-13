@@ -97,3 +97,7 @@
 ## 2026-12-13 local — D02 complete
 
 - Executed eight reference fixtures, four additional controls and bounded three-period integer grid. Exact output in campaign-d/results/D02-grid.json. Archived reusable stockflow engine and runner; standalone reproduction unobserved. D01 activation structural/Pages passed. D03 next; no endogenous feedback, empirical or Lean result.
+
+## 2026-12-13 local — D03 complete
+
+- Two-currency acceptance and finite redemption extension; 1944 paths, 11664 periods, 93320 checks passed. First test's assumption of zero total cold-start consumption failed; distinguished H rejection from Z circulation and reran. No empirical or Lean evidence. D02 CI passed; D04 next.

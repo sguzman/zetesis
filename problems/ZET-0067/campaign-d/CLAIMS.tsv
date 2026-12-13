@@ -6,8 +6,11 @@ D-C04	Existence grant does not depend on labor participation	Definition and F04 
 D-C05	Production bounded by inputs labor capacity and feasible wage funding	Model constraint and hand witnesses; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
 D-C06	Nominal grants may raise feasible consumption without increasing fixed-period production	F01/F02 hand witness; endogenous response not established; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
 D-C07	Extra nominal grant cannot increase physical output past fixed capacity	F03/F06 hand witnesses; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
-D-C08	Merchant nonacceptance can block otherwise feasible purchases	F07 hand witness; endogenous acceptance open; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C08	Merchant nonacceptance can block otherwise feasible purchases	F07 hand witness; endogenous acceptance open; scoped D02 executed integer controls passed; Lean unchecked; scoped D03 acceptance and reuse controls; no general behavior claim	MODEL.md; results/D01.md; results/D02.md; results/D03.md
 D-C09	Equal issuance does not remove allocation-order effects	F08 hand witness; fair allocation policy open; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
 D-C10	Endogenous demand may induce production when slack resources and feasible funding exist	Open question; D02–D05	MODEL.md; results/D01.md
-D-C11	Currency circulation and acceptance may feed back into demand without implying real-resource creation	Open question; D03–D05	MODEL.md; results/D01.md
+D-C11	Currency circulation and acceptance may feed back into demand without implying real-resource creation	Open question; D03–D05; scoped D03 acceptance and reuse controls; no general behavior claim	MODEL.md; results/D01.md; results/D03.md
 D-C12	Lagged production price and acceptance feedback can stabilize or destabilize economic fulfillment	Open question; D04–D05	MODEL.md; results/D01.md
+D-C13	Lagged reuse threshold permits absorbing H nonacceptance; persistence of acceptance conditional	Conditional argument and exact finite controls; Lean unchecked	results/D03.md
+D-C14	Finite redemption consumes explicit Z reserve and burns H; redeemed Z can circulate	Conditional argument and exact finite controls; Lean unchecked	results/D03.md
+D-C15	Supplier acceptance and reuse affect H circulation without creating real goods	Conditional argument and exact finite controls; Lean unchecked	results/D03.md
