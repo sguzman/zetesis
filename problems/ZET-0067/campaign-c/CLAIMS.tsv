@@ -6,3 +6,7 @@ C-C04	Reserve and prefix funding bound	Deductive conditional result or counterex
 C-C05	Standalone versus joint liquidity	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
 C-C06	Supply does not identify price inflation	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
 C-C07	External exposure not excluded by ledger restriction	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
+C-C08	Closed-form fixed-input stock and equilibrium	Deductive result; exact grid supports C-C08/09 only; Lean unchecked (results/C02.md)
+C-C09	Variable net issuance convolution and bounds	Deductive result; exact grid supports C-C08/09 only; Lean unchecked (results/C02.md)
+C-C10	Stationary per-person stock and decay accounting	Deductive result; exact grid supports C-C08/09 only; Lean unchecked (results/C02.md)
+C-C11	Aggregate rounding error bound and account fragmentation witness	Deductive result; exact grid supports C-C08/09 only; Lean unchecked (results/C02.md)

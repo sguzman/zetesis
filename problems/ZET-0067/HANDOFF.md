@@ -1,3 +1,3 @@
 # Active handoff — ZET-0067 Campaign C
 
-Read campaign-c/PLAN.md, MODEL.md, CLAIMS.tsv, QUEUE.tsv and results/C01.md. A/B complete (23 scoped Lean declarations), preserve their artifacts. C01 complete; C02 next: stock trajectories under fixed issuance, population changes and decay; exact bounded rational grid and reproducible source. No real funds, deployment, identity data or live trading. Stop at C06; no policy selected. Earlier identity roadmap remains parked.
+C01–C02 complete. Read campaign-c/PLAN.md, MODEL.md, CLAIMS.tsv, QUEUE.tsv, results/C01.md and C02.md. C03 next: explicit executable price formation, liquidity and cross-currency exposure models. A/B preserved. C02 exact BigInt controls executed; archived Python equivalent not yet independently reproduced. No live money, real trading, policy selection or new Lean checks. Stop at C06.

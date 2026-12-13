@@ -65,3 +65,7 @@
 ## 2026-12-12 local — C activated and C01 complete
 
 - Owner authorized economic viability/adversarial market dynamics; established bounded six-package plan and separate ledger. Defined quoted/executable/joint purchasing power, stock, physical resource and reserve constraints; seven deductive conditional results or witnesses. No new Lean checks or empirical results. C02 next. A/B unchanged.
+
+## 2026-12-12 local — C02 complete
+
+- Fixed/variable stock equations, equilibrium, per-person stock and rounding bounds derived. Exact BigInt grid: constant_cases=675 variable_cases=432 assertions=2943. Python reproduction source archived, not executed yet. No market price claim or Lean verification; C03 next.
