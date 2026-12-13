@@ -81,3 +81,7 @@
 ## 2026-12-12 local — C05 complete
 
 - Derived equal-service and maximum-target fulfillment bounds, compared three routes with equal liquid resources, minimum reserve prefix condition and production-response modeling boundary. Four primary/institutional references reviewed at abstract or official-description level. Exact controls frontier_cases=1152 prefix_cases=243 funded_target_pass=198 market_target_pass=126 fully_backed_target_pass=160 assertions=11475. C04 structural and Pages CI passed (49063860884, 49063860882). C06 next; no empirical calibration or Lean checks yet.
+
+## 2026-12-13 local — C06 verification staged
+
+- Added 14 candidate core Lean declarations, pinned package, audit and standalone exact control reproduction workflow. C05 CI passed. Actual C06 checks pending; do not count as verified.

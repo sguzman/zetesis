@@ -1,0 +1,27 @@
+name: ZET-0067 Campaign C economic checks
+on:
+  push:
+    paths:
+      - 'problems/ZET-0067/campaign-c/lean/**'
+      - 'problems/ZET-0067/campaign-c/scripts/**'
+      - '.github/workflows/zet-0067-c-lean.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reproduce exact numerical controls
+        run: bash problems/ZET-0067/campaign-c/scripts/reproduce.sh
+      - uses: leanprover/lean-action@fe408643ea7367d8c0404a8be3975bb145f5fb64
+        with:
+          lake-package-directory: problems/ZET-0067/campaign-c/lean
+          auto-config: false
+          use-github-cache: false
+          use-mathlib-cache: false
+          build: false
+      - name: Kernel check and axiom audit
+        run: bash problems/ZET-0067/campaign-c/lean/check.sh

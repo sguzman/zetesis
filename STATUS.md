@@ -397,3 +397,6 @@ Central investigation activated at owner request. A01 informal analytic construc
 
 
 2026-12-12 — ZET-0067 C activated; C01 complete, C02 ready. A/B artifacts preserved; no new kernel checks.
+
+
+2026-12-13 — ZET-0067 C06 verification staged: 14 candidate Lean declarations and numerical reproduction workflow. C05 CI passed; C06 evidence pending.

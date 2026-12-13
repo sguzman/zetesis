@@ -4,4 +4,4 @@ C02	completed	C01	Supply dynamics and exact grid
 C03	completed	C02	Price and liquidity models
 C04	completed	C03	Defensive stress tests
 C05	completed	C04	Funding and viability frontier
-C06	ready	C05	Lean audit; synthesis and stop
+C06	in_progress	C05	Lean audit; synthesis and stop

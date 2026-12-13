@@ -1,0 +1,6 @@
+name = "Economics"
+version = "0.1.0"
+defaultTargets = ["Economics"]
+
+[[lean_lib]]
+name = "Economics"
