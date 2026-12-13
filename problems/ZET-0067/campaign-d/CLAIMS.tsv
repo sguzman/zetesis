@@ -1,13 +1,13 @@
 id	obligation	evidence_status	artifact
-D-C01	Per-denomination money conservation with explicit mint burn and boundary flows	Deductive transition accounting; implementation and Lean unchecked	MODEL.md; results/D01.md
-D-C02	Per-good stock-flow balance under internal transfers and recipe transformations	Deductive transition accounting; implementation and Lean unchecked	MODEL.md; results/D01.md
-D-C03	Atomic trades respect monetary and inventory feasibility; rejection leaves state unchanged	Contract definition; implementation unchecked	MODEL.md; results/D01.md
-D-C04	Existence grant does not depend on labor participation	Definition and F04 hand witness; no behavior claim	MODEL.md; results/D01.md
-D-C05	Production bounded by inputs labor capacity and feasible wage funding	Model constraint and hand witnesses	MODEL.md; results/D01.md
-D-C06	Nominal grants may raise feasible consumption without increasing fixed-period production	F01/F02 hand witness; endogenous response not established	MODEL.md; results/D01.md
-D-C07	Extra nominal grant cannot increase physical output past fixed capacity	F03/F06 hand witnesses	MODEL.md; results/D01.md
-D-C08	Merchant nonacceptance can block otherwise feasible purchases	F07 hand witness; endogenous acceptance open	MODEL.md; results/D01.md
-D-C09	Equal issuance does not remove allocation-order effects	F08 hand witness; fair allocation policy open	MODEL.md; results/D01.md
+D-C01	Per-denomination money conservation with explicit mint burn and boundary flows	Deductive transition accounting; implementation and Lean unchecked; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C02	Per-good stock-flow balance under internal transfers and recipe transformations	Deductive transition accounting; implementation and Lean unchecked; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C03	Atomic trades respect monetary and inventory feasibility; rejection leaves state unchanged	Contract definition; implementation unchecked; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C04	Existence grant does not depend on labor participation	Definition and F04 hand witness; no behavior claim; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C05	Production bounded by inputs labor capacity and feasible wage funding	Model constraint and hand witnesses; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C06	Nominal grants may raise feasible consumption without increasing fixed-period production	F01/F02 hand witness; endogenous response not established; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C07	Extra nominal grant cannot increase physical output past fixed capacity	F03/F06 hand witnesses; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C08	Merchant nonacceptance can block otherwise feasible purchases	F07 hand witness; endogenous acceptance open; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
+D-C09	Equal issuance does not remove allocation-order effects	F08 hand witness; fair allocation policy open; scoped D02 executed integer controls passed; Lean unchecked	MODEL.md; results/D01.md; results/D02.md
 D-C10	Endogenous demand may induce production when slack resources and feasible funding exist	Open question; D02–D05	MODEL.md; results/D01.md
 D-C11	Currency circulation and acceptance may feed back into demand without implying real-resource creation	Open question; D03–D05	MODEL.md; results/D01.md
 D-C12	Lagged production price and acceptance feedback can stabilize or destabilize economic fulfillment	Open question; D04–D05	MODEL.md; results/D01.md

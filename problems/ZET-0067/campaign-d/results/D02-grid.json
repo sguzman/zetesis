@@ -1,0 +1,1 @@
+{"fixtureGroups":8,"additionalControls":4,"gridCases":2916,"gridPeriods":8748,"explicitAssertions":52507,"F01":{"money":[2,2,4,10],"output":4,"consumed":4,"mint":4,"turnover":16},"F02":{"output":4,"consumed":2,"mint":0,"stock":10},"F03":{"output":4,"consumed":4,"mint":20,"stock":30}}
