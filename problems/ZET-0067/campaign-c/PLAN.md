@@ -10,4 +10,4 @@ Owner authorized 2026-12-12 local. Preserve A/B files and 23 checked declaration
 | C05 | Resource funding and viability frontier; synthetic scenarios comparing independent, pooled and backed designs; bounded primary literature audit |
 | C06 | Lean check selected tractable invariants, axiom audit, synthesis and stop; no next campaign without authorization |
 
-C01 completed with MODEL.md and results/C01.md. C02–C04 complete; C05 ready. Exact synthetic market and liquidity controls archived. No monetary policy selected. No real-world validation.
+C01 completed with MODEL.md and results/C01.md. C02–C05 complete; C06 ready. Exact synthetic market and liquidity controls archived. No monetary policy selected. No real-world validation.

@@ -77,3 +77,7 @@
 ## 2026-12-12 local — C04 complete
 
 - Derived six defensive stress obligations C-C17–22; exact controls pool_cases=729 demand_cases=72 reserve_cases=135 recovery_cases=144 concentration_cases=13 exposure_cases=36 assertions=4799. No live trading, policy adoption, empirical calibration or new Lean checks. C03 structural and Pages CI passed (49063472760, 49063472777). C05 next.
+
+## 2026-12-12 local — C05 complete
+
+- Derived equal-service and maximum-target fulfillment bounds, compared three routes with equal liquid resources, minimum reserve prefix condition and production-response modeling boundary. Four primary/institutional references reviewed at abstract or official-description level. Exact controls frontier_cases=1152 prefix_cases=243 funded_target_pass=198 market_target_pass=126 fully_backed_target_pass=160 assertions=11475. C04 structural and Pages CI passed (49063860884, 49063860882). C06 next; no empirical calibration or Lean checks yet.

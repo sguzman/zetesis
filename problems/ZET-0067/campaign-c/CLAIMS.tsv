@@ -21,3 +21,8 @@ C-C19	Reserve priority, pro-rata and segregation trade-offs	Deductive conditiona
 C-C20	Funded backlog recovery condition	Deductive conditional result; finite exact controls; Lean unchecked (results/C04.md)
 C-C21	Concentration bounds and transfer counterexample	Deductive conditional result; finite exact controls; Lean unchecked (results/C04.md)
 C-C22	External price-exposure boundary	Deductive conditional result; finite exact controls; Lean unchecked (results/C04.md)
+C-C23	Joint equal-service baseline frontier under fixed resources	Deductive conditional result; finite exact controls; Lean unchecked (results/C05.md)
+C-C24	Maximum target-served count under individual entitlement cap	Deductive conditional result; finite exact controls; Lean unchecked (results/C05.md)
+C-C25	Equal-resource mechanism comparison and full-redemption boundary	Deductive conditional result; finite exact controls; Lean unchecked (results/C05.md)
+C-C26	Minimum opening reserve for finite funding horizon	Deductive conditional result; finite exact controls; Lean unchecked (results/C05.md)
+C-C27	Production response requires explicit physical flows	Modeling boundary; no causal test; Lean unchecked (results/C05.md)
