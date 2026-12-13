@@ -153,3 +153,7 @@
 ## 2026-12-13 local — F02 complete
 
 - 5832 matched inputs, three policy grids, 17496 evaluations, 21 equal-total controls, 291222 explicit checks. Exact Gini/HHI, normalization, rounding, unknown/empty and baseline isolation. F activation CI passed. F03 ready; no policy or new Lean checks.
+
+## 2026-12-13 local — F03 complete
+
+- 2916 matched configurations, 5832 policy paths, 114832 exact checks. Cohort schedules, adoption/censoring, catch-up, payment-date quotes and discount controls. F02 CI passed. F04 ready; no adopted policy or new Lean checks.

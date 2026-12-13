@@ -1,7 +1,7 @@
 id	status	dependency	output
 F01	completed	-	MODEL.md; CLAIMS.tsv; results/F01.md
 F02	completed	F01	Overlapping entitlements and distributional inequalities
-F03	ready	F02	Lifetime accrual and intergenerational fairness
-F04	queued	F03	Wealth concentration and long-term purchasing power
+F03	completed	F02	Lifetime accrual and intergenerational fairness
+F04	ready	F03	Wealth concentration and long-term purchasing power
 F05	queued	F04	Paired allocation and resource sustainability
 F06	queued	F05	Reproduction; Lean audit; synthesis and stop
