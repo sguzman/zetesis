@@ -388,3 +388,6 @@ Central investigation activated at owner request. A01 informal analytic construc
 
 
 2026-12-12 — ZET-0067 Campaign B04 complete: independent additive, partitioned and normalized family policies compared for overlapping memberships; exact rational budget conservation, largest-remainder integer conservation/error bound, baseline separation and temporal replay specification recorded. B01–B04 complete; B05 Lean verification ready. No policy selected; no B proofs checked yet.
+
+
+2026-12-12 — ZET-0067 B05 batch 1: pinned Lean 4.19.0 core-only composition package with ten candidate declarations and axiom audit. Hosted verification pending; no B proofs yet checked. B01–B04 complete.

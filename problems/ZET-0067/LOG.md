@@ -52,3 +52,7 @@
 ## 2026-12-12 local — B04 complete
 
 - Compared independent additive, partitioned and normalized family policies for overlapping memberships; proved exact rational normalized budget conservation, largest-remainder integer conservation/error bound, partition equal-value condition, baseline algebraic separation, multi-family stacking and temporal family replay-key specification. Recorded empty-set, overlap, classification, rounding, denomination and shared-resource caveats. No final policy selected; no Lean checks or executable tests yet. B05 next.
+
+## 2026-12-12 local — B05 batch 1 staged
+
+- Added a pinned Lean 4.19.0 core-only package with ten candidate declarations and axiom audit for composition, normalized numerator conservation, baseline separation, currency isolation, family replay and aggregate rounding. No local Lean executable; hosted kernel check pending. Explicitly excludes largest-remainder ranking and per-label error proof. B05 in progress; no checked B proofs yet.
