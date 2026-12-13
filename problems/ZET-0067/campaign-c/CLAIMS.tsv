@@ -1,0 +1,8 @@
+id	obligation	status
+C-C01	Quoted versus executable basket value	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
+C-C02	Conditional jointly feasible real floor	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
+C-C03	Physical resource bound	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
+C-C04	Reserve and prefix funding bound	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
+C-C05	Standalone versus joint liquidity	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
+C-C06	Supply does not identify price inflation	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)
+C-C07	External exposure not excluded by ledger restriction	Deductive conditional result or counterexample; Lean unchecked (results/C01.md)

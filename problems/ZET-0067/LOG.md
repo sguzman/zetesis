@@ -61,3 +61,7 @@
 
 - B05 Lean 4.19.0 run 49055489380 / job 150894405675 passed after one bounded repair. Ten declarations checked; one axiom-free, five propext-only, two propext/Quot.sound, two propext/Classical.choice/Quot.sound; no sorryAx or unexpected axioms. Exact limits recorded in campaign-b/results/B05.md. B05 source commit structural CI 49055489397 passed; Pages was still in progress at inspection.
 - B06 synthesis complete. Campaign B queue 6/6, evidence and checked scope reconciled; candidate modular architecture and future economic/adversarial campaign proposal recorded but not activated. Registry status moved to paused; no standalone repo, policy or implementation. Closure CI pending observation.
+
+## 2026-12-12 local — C activated and C01 complete
+
+- Owner authorized economic viability/adversarial market dynamics; established bounded six-package plan and separate ledger. Defined quoted/executable/joint purchasing power, stock, physical resource and reserve constraints; seven deductive conditional results or witnesses. No new Lean checks or empirical results. C02 next. A/B unchanged.

@@ -1,3 +1,3 @@
-# Parked handoff — ZET-0067
+# Active handoff — ZET-0067 Campaign C
 
-Campaigns A and B are complete; ZET-0067 is paused. Read campaign-b/results/B06.md for synthesis and unresolved obligations, campaign-b/CLAIMS.tsv for exact evidence status, campaign-b/results/B05.md for Lean audit, and campaign-b/PLAN.md for scope. A: 13 Lean declarations checked. B: 10 scoped declarations checked in workflow 49055489380, no sorryAx/unexpected axioms. B01–B06 complete. Future economic viability/adversarial market campaign is only a proposal; it is not authorized. Do not create a standalone repository or currency without explicit owner approval. No human QA required for the completed theoretical tranche.
+Read campaign-c/PLAN.md, MODEL.md, CLAIMS.tsv, QUEUE.tsv and results/C01.md. A/B complete (23 scoped Lean declarations), preserve their artifacts. C01 complete; C02 next: stock trajectories under fixed issuance, population changes and decay; exact bounded rational grid and reproducible source. No real funds, deployment, identity data or live trading. Stop at C06; no policy selected. Earlier identity roadmap remains parked.
