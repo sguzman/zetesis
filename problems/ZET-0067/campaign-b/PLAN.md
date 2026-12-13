@@ -15,4 +15,4 @@ Compare independent predicate-indexed currencies, common settlement and collater
 | B05 | Lean verification | Pinned core, actual kernel checks and axiom audit of tractable B03/B04 results; scope limitations recorded |
 | B06 | Synthesis and stop | Evidence inventory, unresolved economic and identity obligations, proposed next bounded campaign; park |
 
-CPU only; <=10,000 synthetic cases per grid, <=60 seconds per individual check after provisioning, <=10-minute hosted job; two repair batches per concrete blocker. No expansion without authorization. B01 completed in activation batch; B02 next. Candidate claims are not findings. Preserve A files and original approved public summary; no new website content.
+CPU only; <=10,000 synthetic cases per grid, <=60 seconds per individual check after provisioning, <=10-minute hosted job; two repair batches per concrete blocker. No expansion without authorization. B01 and B02 complete; B03 next. B02 hand-derived traces and conditional comparison are in results/B02.md; no checked proof yet. Preserve A files and original approved public summary; no new website content.

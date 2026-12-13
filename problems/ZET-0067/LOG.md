@@ -40,3 +40,7 @@
 
 - Owner explicitly activated bounded Campaign B. Confirmed A closure structural run 49048334232 and Pages run 49048334231 passed. A artifacts and lifecycle record retained.
 - Created campaign-b plan, typed model, nine candidate obligations, ten synthetic expected fixtures and queue. Independent issuance, common settlement and collateralized conversion retained as alternatives. No executed tests or new checked proofs. B02 next; no other campaign activated.
+
+## 2026-12-12 local — B02 complete
+
+- Hand-derived independent, minted/funded common-settlement and collateralized traces; all ten B01 fixtures addressed. Conditional value matching and funding coupling, atomic exchange, look-through collateral accounting and underbacking examples recorded in campaign-b/results/B02.md. No executed tests or new Lean checks. B03 next; no design selected.
