@@ -56,3 +56,8 @@
 ## 2026-12-12 local — B05 batch 1 staged
 
 - Added a pinned Lean 4.19.0 core-only package with ten candidate declarations and axiom audit for composition, normalized numerator conservation, baseline separation, currency isolation, family replay and aggregate rounding. No local Lean executable; hosted kernel check pending. Explicitly excludes largest-remainder ranking and per-label error proof. B05 in progress; no checked B proofs yet.
+
+## 2026-12-12 local — B05 verified; B06 complete
+
+- B05 Lean 4.19.0 run 49055489380 / job 150894405675 passed after one bounded repair. Ten declarations checked; one axiom-free, five propext-only, two propext/Quot.sound, two propext/Classical.choice/Quot.sound; no sorryAx or unexpected axioms. Exact limits recorded in campaign-b/results/B05.md. B05 source commit structural CI 49055489397 passed; Pages was still in progress at inspection.
+- B06 synthesis complete. Campaign B queue 6/6, evidence and checked scope reconciled; candidate modular architecture and future economic/adversarial campaign proposal recorded but not activated. Registry status moved to paused; no standalone repo, policy or implementation. Closure CI pending observation.
