@@ -4,7 +4,7 @@
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: F04 wealth concentration and long-term purchasing power; see campaign-f/PLAN.md.
+- Next action: F05 paired allocation and resource sustainability; see campaign-f/PLAN.md.
 - Research budget: bounded theoretical and CPU-only work per campaign-f/PLAN.md.
 
 ## Original intuition (verbatim)
@@ -60,4 +60,4 @@ Owner explicitly authorized endogenous economic feedback and productive demand. 
 Owner explicitly authorized identity, eligibility and privacy-preserving attestations. [Plan](campaign-e/PLAN.md), [trust model](campaign-e/MODEL.md), [E01 results](campaign-e/results/E01.md). E01–E06 complete. [Verified synthesis](campaign-e/results/E06.md): 20 additional scoped Lean declarations, four byte-identically reproduced suites. Campaign E parked. A–D preserved. No real identities, final eligibility policy, cryptographic protocol or standalone repository.
 
 ## Campaign F activation — 2026-12-13
-Owner explicitly authorized distributive fairness and intergenerational sustainability. [Plan](campaign-f/PLAN.md), [reference model](campaign-f/MODEL.md), [F01 results](campaign-f/results/F01.md). F01–F03 complete; F04 ready. A–E preserved. No real demographics, economic validation, final fairness criterion or monetary policy chosen.
+Owner explicitly authorized distributive fairness and intergenerational sustainability. [Plan](campaign-f/PLAN.md), [reference model](campaign-f/MODEL.md), [F01 results](campaign-f/results/F01.md). F01–F04 complete; F05 ready. A–E preserved. No real demographics, economic validation, final fairness criterion or monetary policy chosen.

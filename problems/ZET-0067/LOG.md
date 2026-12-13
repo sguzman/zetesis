@@ -157,3 +157,7 @@
 ## 2026-12-13 local — F03 complete
 
 - 2916 matched configurations, 5832 policy paths, 114832 exact checks. Cohort schedules, adoption/censoring, catch-up, payment-date quotes and discount controls. F02 CI passed. F04 ready; no adopted policy or new Lean checks.
+
+## 2026-12-13 local — F04 complete
+
+- 1728 matched configurations, 5184 paths, 31104 periods, 318749 checks. Explicit household/merchant stock flow, consumption, decay, lineage inheritance and quote/liquidity boundary. F03 CI passed. F05 ready; no adopted policy or new Lean checks.
