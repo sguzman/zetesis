@@ -30,3 +30,8 @@
 ## 2026-12-12 — A05 complete (independent of pending A04)
 
 - Seven primary source documents reviewed; compared Circles personal/group minting, GoodDollar reserve, Alaska dividend, W3C credentials and BIEN definition. Recorded limitations and design leads in results/A05.md. No novelty claim, policy adoption or external publication. A04 workflow remained queued at inspection; A06 awaits disposition.
+
+## 2026-12-12 local — A04 verified and A06 concluded
+
+- Retrieved successful CI run 49044279955 and job 150857754511 logs; 13/13 checked, five axiom-free, four propext only, four propext/Quot.sound; no admitted proofs or unexpected axioms. Structural run 49044279975 passed; Pages run cancelled. Claim-specific checked scope recorded.
+- A06 synthesis complete, B proposed but not activated. Campaign A 6/6; lifecycle 5/5 for this completed campaign, not solution of UBI. Parked awaiting explicit activation; closure CI pending observation. No new public summary, currency or separate repository.

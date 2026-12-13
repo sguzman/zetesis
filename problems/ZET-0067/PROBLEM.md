@@ -1,10 +1,10 @@
 # ZET-0067 — Unconditional Person-Based Currency Issuance
 
-- Status: formalizing (Campaign A active).
+- Status: paused (Campaign A complete; subsequent campaigns not authorized).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: Campaign A04, check hosted Lean workflow and audit output; A05 can proceed independently while pending; see CAMPAIGN.md.
+- Next action: await explicit owner activation of a subsequent campaign; see results/A06.md.
 - Research budget: bounded theoretical and CPU-only work per CAMPAIGN.md.
 
 ## Original intuition (verbatim)
@@ -31,7 +31,7 @@ Creating monetary units does not itself create goods, services, income of stable
 
 ## Research status
 
-Originally parked at intake; now resumed for formalization. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
+Originally parked at intake; Campaign A now complete and parked again. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
 
 ## Historical candidate first bounded task
 
@@ -42,6 +42,6 @@ Define a finite population and a one-event issuance rule. State eligibility and 
 
 The owner clarifies that the end objective is UBI: recurring free grants at fixed rates for existing, with possible families of currencies tied to demographic membership, age, nationality, or developmental goals. Inflation and speculative/short-selling resistance are desired properties, not established consequences. Trusted third-party verification of eligibility is a candidate approach. Economic viability, fairness, identity, privacy and adversarial resistance remain open. Related: ZET-0068 external-activity-indexed currency networks; Circles is a relevant literature lead to investigate. The original intuition remains above unchanged.
 
-Research now proceeds through [Campaign A](CAMPAIGN.md), [reference model](MODEL.md), [claim ledger](CLAIMS.tsv), [queue](QUEUE.tsv) and [handoff](HANDOFF.md). A01–A03 complete; see [A02 results](results/A02.md) and [A03 composition](results/A03.md). [A04](results/A04.md) candidate Lean source prepared; hosted verification pending. Later campaigns and graduation require authorization. Public presentation is unchanged.
+Research now proceeds through [Campaign A](CAMPAIGN.md), [reference model](MODEL.md), [claim ledger](CLAIMS.tsv), [queue](QUEUE.tsv) and [handoff](HANDOFF.md). A01–A06 complete; see [A02 results](results/A02.md), [A03 composition](results/A03.md), [A04 checked Lean results](results/A04.md) and [A06 synthesis](results/A06.md). Later campaigns and graduation require authorization. Public presentation is unchanged.
 
-A05 bounded primary-source orientation complete: [literature and assumptions audit](results/A05.md). A04 verification remains pending; no further campaign activated.
+A05 bounded primary-source orientation complete: [literature and assumptions audit](results/A05.md). A04 verified 13 scoped theorems. No further campaign activated.

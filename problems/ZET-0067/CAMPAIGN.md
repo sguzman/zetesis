@@ -1,6 +1,6 @@
 # Campaign A — Axiomatic foundations of existence-based monetary systems
 
-Authorized 2026-12-12. Active. Develop the theory inside Zetesis, not a standalone repository, product, or currency launch. The owner has asked for mathematical rigor and Lean proofs before considering graduation.
+Authorized 2026-12-12. Completed 2026-12-12 local; parked at decision gate. Develop the theory inside Zetesis, not a standalone repository, product, or currency launch. The owner has asked for mathematical rigor and Lean proofs before considering graduation.
 
 ## Objective and limits
 
@@ -19,7 +19,7 @@ Scope: finite discrete-time models, exact arithmetic, small synthetic examples, 
 | A05 | Bounded literature orientation and assumptions audit | At most eight primary sources, including Circles; identify what is established elsewhere and what remains open; no novelty claim |
 | A06 | Synthesis and decision gate | Evidence ledger, reproducibility, residual questions and a precise proposal for the next campaign; stop |
 
-A01–A03 complete; A04 in progress: candidate Lean source and scoped CI; verification pending. Reference model and composition extension specify definitions, assumptions and obligations; formalization milestone complete. Deductive results in results/A02.md and results/A03.md are not Lean-verified. CPU only; at most 10,000 synthetic cases per grid; exact arithmetic; <=60 seconds per individual test/proof invocation after provisioning, <=10-minute hosted CI job if used. At most two concrete repair batches per blocked proof package before recording a limitation. No mandatory mathlib dependency if elementary Lean suffices. No autonomous activation of other campaigns.
+A01–A06 complete. See results/A04.md for scoped successful Lean checks and results/A06.md for synthesis and proposed B. No further campaign active.
 
 ## Candidate roadmap (not activated)
 
@@ -33,4 +33,4 @@ H: verified architecture synthesis, specification-to-implementation obligations 
 
 These are research directions, not promises of feasibility. Lean work can occur in every campaign; H is the eventual cross-layer synthesis. Each follow-on campaign requires explicit activation.
 
-A05 completed independently while A04 CI queued; see results/A05.md. A06 waits for A04 disposition.
+A05 completed independently while A04 CI queued. A04 subsequently passed; A06 complete. Original campaign bounds preserved in historical activation commit and A06 proposal.
