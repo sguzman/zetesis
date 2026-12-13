@@ -10,3 +10,8 @@ C-C08	Closed-form fixed-input stock and equilibrium	Deductive result; exact grid
 C-C09	Variable net issuance convolution and bounds	Deductive result; exact grid supports C-C08/09 only; Lean unchecked (results/C02.md)
 C-C10	Stationary per-person stock and decay accounting	Deductive result; exact grid supports C-C08/09 only; Lean unchecked (results/C02.md)
 C-C11	Aggregate rounding error bound and account fragmentation witness	Deductive result; exact grid supports C-C08/09 only; Lean unchecked (results/C02.md)
+C-C12	Uniform-price linear demand clearing and revenue bound	Deductive conditional result; exact synthetic controls passed; Lean unchecked (results/C03.md)
+C-C13	Finite pool proceeds, reserve conservation and quote slippage	Deductive conditional result; exact synthetic controls passed; Lean unchecked (results/C03.md)
+C-C14	Joint pool output and execution-order inequality	Deductive conditional result; exact synthetic controls passed; Lean unchecked (results/C03.md)
+C-C15	Fixed-price redemption coverage and rationing conservation	Deductive conditional result; exact synthetic controls passed; Lean unchecked (results/C03.md)
+C-C16	Shared reserve transmits economic exposure despite ledger isolation	Deductive conditional result; exact synthetic controls passed; Lean unchecked (results/C03.md)

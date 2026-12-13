@@ -4,7 +4,7 @@
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: C03 price formation and liquidity; see campaign-c/PLAN.md.
+- Next action: C04 defensive market stress tests; see campaign-c/PLAN.md.
 - Research budget: bounded theoretical and CPU-only work per campaign-c/PLAN.md.
 
 ## Original intuition (verbatim)
@@ -51,4 +51,4 @@ A05 bounded primary-source orientation complete: [literature and assumptions aud
 Owner explicitly authorized the proposed bounded compositional architecture campaign. [Plan](campaign-b/PLAN.md), [typed model](campaign-b/MODEL.md), [claims](campaign-b/CLAIMS.tsv), [queue](campaign-b/QUEUE.tsv). B01–B06 complete; ten scoped Campaign B Lean declarations checked. See campaign-b/results/B05.md and results/B06.md. [Accounting proofs](campaign-b/results/B03.md), [family composition](campaign-b/results/B04.md). [Architecture comparison](campaign-b/results/B02.md). A closure structural and Pages CI passed. Preserve A lifecycle record and use B queue for current progress. No standalone repository, implementation or final policy selected. Campaign B is parked.
 
 ## Campaign C activation — 2026-12-12 local
-Owner authorized economic viability and adversarial market dynamics. [Plan](campaign-c/PLAN.md), [model](campaign-c/MODEL.md), [C01 results](campaign-c/results/C01.md). C01–C02 complete; C03 ready. A/B preserved; no live currency or policy selection.
+Owner authorized economic viability and adversarial market dynamics. [Plan](campaign-c/PLAN.md), [model](campaign-c/MODEL.md), [C01 results](campaign-c/results/C01.md). C01–C03 complete; C04 ready. A/B preserved; no live currency or policy selection.

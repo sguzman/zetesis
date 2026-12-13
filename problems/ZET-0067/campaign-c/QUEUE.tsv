@@ -1,7 +1,7 @@
 id	status	dependency	output
 C01	completed	-	MODEL.md; results/C01.md
 C02	completed	C01	Supply dynamics and exact grid
-C03	ready	C02	Price and liquidity models
-C04	queued	C03	Defensive stress tests
+C03	completed	C02	Price and liquidity models
+C04	ready	C03	Defensive stress tests
 C05	queued	C04	Funding and viability frontier
 C06	queued	C05	Lean audit; synthesis and stop

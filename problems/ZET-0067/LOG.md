@@ -69,3 +69,7 @@
 ## 2026-12-12 local — C02 complete
 
 - Fixed/variable stock equations, equilibrium, per-person stock and rounding bounds derived. Exact BigInt grid: constant_cases=675 variable_cases=432 assertions=2943. Python reproduction source archived, not executed yet. No market price claim or Lean verification; C03 next.
+
+## 2026-12-12 local — C03 complete
+
+- Derived five conditional market/liquidity results C-C12–16, with demand clearing, finite pool, joint execution, reserve redemption and shared reserve exposure. Exact controls: market_cases=72 pool_cases=96 sequence_cases=144 reserve_cases=180 coupling_cases=64 assertions=1816. Same function archived for Node reproduction, standalone invocation untested. C02 structural and Pages CI passed (49062654323, 49062654340). C04 next; no new Lean checks or policy selection.

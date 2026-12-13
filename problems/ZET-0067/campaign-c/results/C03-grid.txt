@@ -1,0 +1,1 @@
+market_cases=72 pool_cases=96 sequence_cases=144 reserve_cases=180 coupling_cases=64 assertions=1816
