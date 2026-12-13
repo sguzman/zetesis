@@ -101,3 +101,7 @@
 ## 2026-12-13 local — D03 complete
 
 - Two-currency acceptance and finite redemption extension; 1944 paths, 11664 periods, 93320 checks passed. First test's assumption of zero total cold-start consumption failed; distinguished H rejection from Z circulation and reran. No empirical or Lean evidence. D02 CI passed; D04 next.
+
+## 2026-12-13 local — D04 complete
+
+- Added bounded lagged quantity/price feedback and reduced scalar convergence argument; 1944 grid paths, 38880 grid periods, 274183 explicit checks including examples and linear controls. Preserved D03 engine. D03 structural/Pages CI passed. D05 next; no empirical validation or new Lean checks.

@@ -2,6 +2,6 @@ id	status	dependency	output
 D01	completed	-	MODEL.md; CLAIMS.tsv; results/D01.md
 D02	completed	D01	Stock-flow simulator and deterministic controls
 D03	completed	D02	Merchant acceptance and circulation
-D04	ready	D03	Endogenous feedback and stability
-D05	queued	D04	Paired monetary simulations
+D04	completed	D03	Endogenous feedback and stability
+D05	ready	D04	Paired monetary simulations
 D06	queued	D05	Reproduction; Lean audit; synthesis and stop
