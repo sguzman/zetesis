@@ -113,3 +113,7 @@
 ## 2026-12-13 local — D06 verification staged
 
 - D05 structural/Pages CI passed. Added standalone output comparison and 17 candidate core Lean declarations. Actual check pending, no proof promoted.
+
+## 2026-12-13 local — D06 verified and Campaign D concluded
+
+- Workflow 49129678149/job 151129583160 passed; actual logs inspected. All four archived simulations reproduced byte-identical JSON (2,230,196 reported assertions); 17 scoped Lean declarations checked, standard axiom audit, no repairs. Precise limitations and evidence mappings recorded. A/B/C unchanged. D01–D06 complete and parked. No new policy, implementation or empirical validation. D closure CI pending.

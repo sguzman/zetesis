@@ -1,3 +1,3 @@
-# Active handoff — ZET-0067 Campaign D
+# Parked handoff — ZET-0067
 
-D01–D05 complete, D06 in progress. Check campaign-d economic verification workflow (standalone D02–D05 output comparisons and 17 candidate Lean declarations). Inspect logs; at most two concrete repairs. Map actual verification to ledger and synthesize, then park. A/B/C preserved; no new campaign or policy without approval.
+Campaigns A/B/C/D complete; no active work. Read campaign-d/results/D06.md, CLAIMS.tsv and QUEUE.tsv; earlier syntheses results/A06.md, campaign-b/results/B06.md, campaign-c/results/C06.md. D06 source 66c9f1f and workflow 49129678149 passed 17 scoped Lean declarations and four byte-identical simulation reproductions (2,230,196 reported checks). Total checked declarations 54. Not proof of real-world UBI viability or full implementation refinement. Candidate E identity/eligibility/privacy-preserving attestations remains a proposal; explicit owner authorization needed before any campaign or standalone repository. No actual currency or final policy. Closure CI to be checked separately.
