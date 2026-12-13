@@ -26,3 +26,7 @@
 ## 2026-12-12 — A04 batch 1
 
 - Added 13 candidate Lean theorems, pinned core-only package and scoped hosted CI with axiom audit; no locally available lean/elan/nix. No check result yet. A04 in progress; A05 independent while CI pending. Corrected stale A03 handoff wording in PROBLEM.md.
+
+## 2026-12-12 — A05 complete (independent of pending A04)
+
+- Seven primary source documents reviewed; compared Circles personal/group minting, GoodDollar reserve, Alaska dividend, W3C credentials and BIEN definition. Recorded limitations and design leads in results/A05.md. No novelty claim, policy adoption or external publication. A04 workflow remained queued at inspection; A06 awaits disposition.

@@ -32,3 +32,5 @@ G: finite-economy simulation and equilibrium/stress analysis.
 H: verified architecture synthesis, specification-to-implementation obligations and graduation criteria.
 
 These are research directions, not promises of feasibility. Lean work can occur in every campaign; H is the eventual cross-layer synthesis. Each follow-on campaign requires explicit activation.
+
+A05 completed independently while A04 CI queued; see results/A05.md. A06 waits for A04 disposition.
