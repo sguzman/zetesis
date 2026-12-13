@@ -133,3 +133,7 @@
 ## 2026-12-13 local — E04 complete
 
 - Compared three ideal identifier scopes, explicit equality observers and metadata/coalition controls; 216 configurations, 648 paths, 799308 pair evaluations, 4631 explicit checks. F09/F11 exercised. Six primary sources oriented; no crypto or real identity data. E03 CI passed. E05 next; standalone reproduction and Lean pending.
+
+## 2026-12-13 local — E05 complete
+
+- Synthetic threshold voting, revocation/recovery, split history, retrospective review and review-linkage controls: 1536 matched configurations, 9216 grid paths, 1139210 explicit checks. E04 CI passed. E06 ready; no real identity system, actual security proof, policy, standalone reproduction or Lean verification.
