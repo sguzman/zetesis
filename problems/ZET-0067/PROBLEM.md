@@ -1,10 +1,10 @@
 # ZET-0067 — Unconditional Person-Based Currency Issuance
 
-- Status: formalizing (Campaigns A/B/C/D complete; Campaign E active).
+- Status: paused (Campaigns A/B/C/D/E complete; awaiting explicit next authorization).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: E06 reproduction and Lean verification; see campaign-e/PLAN.md.
+- Next action: none; see campaign-e/results/E06.md for synthesis and proposed future work.
 - Research budget: bounded theoretical and CPU-only work per campaign-e/PLAN.md.
 
 ## Original intuition (verbatim)
@@ -31,7 +31,7 @@ Creating monetary units does not itself create goods, services, income of stable
 
 ## Research status
 
-Originally parked at intake; Campaigns A/B/C/D complete; E active. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
+Originally parked at intake; Campaigns A/B/C/D/E complete; parked. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
 
 ## Historical candidate first bounded task
 
@@ -57,4 +57,4 @@ Owner authorized economic viability and adversarial market dynamics. [Plan](camp
 Owner explicitly authorized endogenous economic feedback and productive demand. [Plan](campaign-d/PLAN.md), [reference economy](campaign-d/MODEL.md), [D01 results](campaign-d/results/D01.md). D01–D06 complete. [Verified synthesis](campaign-d/results/D06.md): 17 additional scoped Lean declarations, four reproducible simulation suites. Campaign D parked. A/B/C artifacts preserved. No final monetary policy, economic validation or standalone repository.
 
 ## Campaign E activation — 2026-12-13
-Owner explicitly authorized identity, eligibility and privacy-preserving attestations. [Plan](campaign-e/PLAN.md), [trust model](campaign-e/MODEL.md), [E01 results](campaign-e/results/E01.md). E01–E05 complete; E06 verification in progress. A–D preserved. No real identities, final eligibility policy, cryptographic protocol or standalone repository.
+Owner explicitly authorized identity, eligibility and privacy-preserving attestations. [Plan](campaign-e/PLAN.md), [trust model](campaign-e/MODEL.md), [E01 results](campaign-e/results/E01.md). E01–E06 complete. [Verified synthesis](campaign-e/results/E06.md): 20 additional scoped Lean declarations, four byte-identically reproduced suites. Campaign E parked. A–D preserved. No real identities, final eligibility policy, cryptographic protocol or standalone repository.
