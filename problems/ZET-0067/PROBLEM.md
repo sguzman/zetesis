@@ -4,7 +4,7 @@
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: Campaign A04, pinned Lean formalization; see CAMPAIGN.md.
+- Next action: Campaign A04, check hosted Lean workflow and audit output; A05 can proceed independently while pending; see CAMPAIGN.md.
 - Research budget: bounded theoretical and CPU-only work per CAMPAIGN.md.
 
 ## Original intuition (verbatim)
@@ -42,4 +42,4 @@ Define a finite population and a one-event issuance rule. State eligibility and 
 
 The owner clarifies that the end objective is UBI: recurring free grants at fixed rates for existing, with possible families of currencies tied to demographic membership, age, nationality, or developmental goals. Inflation and speculative/short-selling resistance are desired properties, not established consequences. Trusted third-party verification of eligibility is a candidate approach. Economic viability, fairness, identity, privacy and adversarial resistance remain open. Related: ZET-0068 external-activity-indexed currency networks; Circles is a relevant literature lead to investigate. The original intuition remains above unchanged.
 
-Research now proceeds through [Campaign A](CAMPAIGN.md), [reference model](MODEL.md), [claim ledger](CLAIMS.tsv), [queue](QUEUE.tsv) and [handoff](HANDOFF.md). A01 and A02 deductive arguments complete; see [A02 results](results/A02.md). A03 next; Lean checking outstanding. Later campaigns and graduation require authorization. Public presentation is unchanged.
+Research now proceeds through [Campaign A](CAMPAIGN.md), [reference model](MODEL.md), [claim ledger](CLAIMS.tsv), [queue](QUEUE.tsv) and [handoff](HANDOFF.md). A01–A03 complete; see [A02 results](results/A02.md) and [A03 composition](results/A03.md). [A04](results/A04.md) candidate Lean source prepared; hosted verification pending. Later campaigns and graduation require authorization. Public presentation is unchanged.

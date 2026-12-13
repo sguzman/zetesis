@@ -19,7 +19,7 @@ Scope: finite discrete-time models, exact arithmetic, small synthetic examples, 
 | A05 | Bounded literature orientation and assumptions audit | At most eight primary sources, including Circles; identify what is established elsewhere and what remains open; no novelty claim |
 | A06 | Synthesis and decision gate | Evidence ledger, reproducibility, residual questions and a precise proposal for the next campaign; stop |
 
-A01–A03 complete; A04 ready. Reference model and composition extension specify definitions, assumptions and obligations; formalization milestone complete. Deductive results in results/A02.md and results/A03.md are not Lean-verified. CPU only; at most 10,000 synthetic cases per grid; exact arithmetic; <=60 seconds per individual test/proof invocation after provisioning, <=10-minute hosted CI job if used. At most two concrete repair batches per blocked proof package before recording a limitation. No mandatory mathlib dependency if elementary Lean suffices. No autonomous activation of other campaigns.
+A01–A03 complete; A04 in progress: candidate Lean source and scoped CI; verification pending. Reference model and composition extension specify definitions, assumptions and obligations; formalization milestone complete. Deductive results in results/A02.md and results/A03.md are not Lean-verified. CPU only; at most 10,000 synthetic cases per grid; exact arithmetic; <=60 seconds per individual test/proof invocation after provisioning, <=10-minute hosted CI job if used. At most two concrete repair batches per blocked proof package before recording a limitation. No mandatory mathlib dependency if elementary Lean suffices. No autonomous activation of other campaigns.
 
 ## Candidate roadmap (not activated)
 

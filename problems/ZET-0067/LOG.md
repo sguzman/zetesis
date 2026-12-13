@@ -22,3 +22,7 @@
 ## 2026-12-12 — A03 complete
 
 - Defined matrix entitlement model, conditional real-value equality, nested membership monotonicity, partition and normalized allocation, identity/account distinction and cumulative duration. Added A-C08–A-C11 and resolved A-C06–A-C07 informally. No final policy choice or formal proof checks. Formalization milestone complete; A04 next.
+
+## 2026-12-12 — A04 batch 1
+
+- Added 13 candidate Lean theorems, pinned core-only package and scoped hosted CI with axiom audit; no locally available lean/elan/nix. No check result yet. A04 in progress; A05 independent while CI pending. Corrected stale A03 handoff wording in PROBLEM.md.

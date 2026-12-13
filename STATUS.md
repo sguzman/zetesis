@@ -14,7 +14,7 @@ Last updated: 2026-12-12.
 
 - ZET-0105 Temporal Distributional Spectroscopy: intake registered and parked; descriptive resemblance scores, limitations, potential applications and future empirical roadmap documented. No predictive or economic evidence, research authorization or website publication. Structural CI for this intake not yet observed.
 
-- ZET-0067 resumed by owner on 2026-12-12 for theoretical architecture and Lean verification before any graduation. A01–A03 complete; formalization milestone complete; A04 Lean verification ready. See problems/ZET-0067/CAMPAIGN.md and HANDOFF.md. No live currency, new standalone repository, checked Lean results, or new public summary.
+- ZET-0067 resumed by owner on 2026-12-12 for theoretical architecture and Lean verification before any graduation. A01–A03 complete; formalization milestone complete; A04 candidate Lean package committed; CI verification pending. See problems/ZET-0067/CAMPAIGN.md and HANDOFF.md. No live currency, new standalone repository, checked Lean results, or new public summary.
 
 ## Historical record
 
