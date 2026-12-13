@@ -1,11 +1,11 @@
 # ZET-0067 — Unconditional Person-Based Currency Issuance
 
-- Status: paused (Campaigns A/B/C/D/E/F complete; awaiting explicit next authorization).
+- Status: formalizing (Campaigns A/B/C/D/E/F complete; Campaign G active).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: none; see campaign-f/results/F06.md for synthesis and proposed future work.
-- Research budget: bounded theoretical and CPU-only work per campaign-f/PLAN.md.
+- Next action: G02 incompatibility theorems and feasibility boundaries; see campaign-g/PLAN.md.
+- Research budget: bounded theoretical and CPU-only work per campaign-g/PLAN.md.
 
 ## Original intuition (verbatim)
 
@@ -31,7 +31,7 @@ Creating monetary units does not itself create goods, services, income of stable
 
 ## Research status
 
-Originally parked at intake; Campaigns A/B/C/D/E/F complete; parked. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
+Originally parked at intake; Campaigns A/B/C/D/E/F complete; G active. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
 
 ## Historical candidate first bounded task
 
@@ -61,3 +61,6 @@ Owner explicitly authorized identity, eligibility and privacy-preserving attesta
 
 ## Campaign F activation — 2026-12-13
 Owner explicitly authorized distributive fairness and intergenerational sustainability. [Plan](campaign-f/PLAN.md), [reference model](campaign-f/MODEL.md), [F01 results](campaign-f/results/F01.md). F01–F06 complete. [Verified synthesis](campaign-f/results/F06.md): 26 additional scoped Lean declarations, four byte-identically reproduced suites. Campaign F parked. A–E preserved. No real demographics, economic validation, final fairness criterion or monetary policy chosen.
+
+## Campaign G activation — 2026-12-13
+Owner explicitly authorized integrated architecture and tradeoff synthesis. [Plan](campaign-g/PLAN.md), [integration contract](campaign-g/MODEL.md), [requirements](campaign-g/REQUIREMENTS.tsv), [G01 results](campaign-g/results/G01.md). G01 complete; G02 ready. A–F preserved. No chosen currency, policy, implementation or graduation authorization.

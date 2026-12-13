@@ -1,0 +1,17 @@
+id	class	requirement	provenance	boundary
+G-R01	Owner intent	Recurring grant based on existence without labor/capital/competitive computation condition	A06; D06	Hard reference predicate; not a consensus energy claim
+G-R02	Owner intent	Fixed positive baseline rate in nominal units	A06	Reference default; variable sensitivity labeled
+G-R03	Owner intent	Optional compositional membership currencies	A06; B06; F06	Independent/partition/normalized alternatives; no chosen taxonomy
+G-R04	Safety invariant	Denomination-specific stock and guarded atomic transfers	B06; D06; F06	Model-level invariant; no real consensus proof
+G-R05	Safety invariant	Atomic canonical slot/subject/period settlement and no duplicate key	B06; E06	Requires authentic binding and serialization; person uniqueness conditional
+G-R06	Safety invariant	Unknown eligibility defers, resource defer never consumes unpaid key	E06; G01	Integration requirement; test later
+G-R07	Safety invariant	No double use of reserve, backing, inventory or wrapped collateral	B06; C06; D06	Fully backed liability constraint candidate-specific
+G-R08	Conditional target	Baseline evidence isolation and resource protection	B06; E06; F06	Separate policy and resource coupling
+G-R09	Conditional target	Universal real basket floor and reliable access	C06; D06; F06	Depends on joint resource/acceptance feasibility
+G-R10	Conditional target	Coverage, redress and historical continuity	E06; F06	Truth denominator; no actual identity guarantee
+G-R11	Conditional target	Privacy and minimization of linkage	E06	Explicit observer views; no crypto guarantee
+G-R12	Conditional target	Price/liquidity stability and resilience to adverse exposure	C06	Shock sensitivity, no absolute short-proof promise
+G-R13	Conditional target	Distributive and cohort fairness	F06	Separate floor, concentration, count and timing objectives
+G-R14	Conditional target	Recurring financial and material sustainability	C06; D06; F06	Finite prefix conditions not perpetual viability
+G-R15	Open decision	Family semantics, rounding, fallback, grant and review priority, decay, inheritance	B06; E06; F06	Candidate choices only
+G-R16	Open decision	Governance, consensus, operating costs, empirical inputs, legal and real-world identity design	A–F	Outside integration proof; graduation blockers

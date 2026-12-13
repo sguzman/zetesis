@@ -1,0 +1,7 @@
+id	status	dependency	output
+G01	completed	-	MODEL.md; REQUIREMENTS.tsv; CLAIMS.tsv; results/G01.md
+G02	ready	G01	Incompatibility theorems and feasibility boundaries
+G03	queued	G02	Three bounded candidate contracts and component tests
+G04	queued	G03	Coupled identity and stock-flow economic simulations
+G05	queued	G04	Matched resource robustness and tradeoff assessment
+G06	queued	G05	Reproduction; Lean audit; graduation decision record and stop

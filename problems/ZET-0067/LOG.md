@@ -169,3 +169,7 @@
 ## 2026-12-13 local — F06 verified and Campaign F concluded
 
 - Workflow 49149601530/job 151193210756 passed; actual logs inspected. Four archived outputs reproduced byte-identically (1,303,299 reported assertions), 26 scoped Lean declarations checked, no unexpected axioms or proof repairs. Initial staging tool failure resolved on retry. Exact scope in F06. A–E preserved. F01–F06 complete and parked. Closure CI pending.
+
+## 2026-12-13 local — G activated and G01 complete
+
+- Explicit owner authorization. F closure CI: Research workspace checks 49149765106: completed/success; Publish Zetesis 49149765057: in_progress/pending. Six bounded packages; unified contract, 16 requirements, seven scoped arguments/contracts, eight open obligations, 16 expected hand fixtures. G02 ready; no new executable or Lean checks. A–F unchanged.

@@ -1,0 +1,16 @@
+id	obligation	evidence_status	artifact
+G-C01	Failed resource guard leaves entitlement key and financial state unspent; atomic success settles once	Reference transition contract; integration tests pending	MODEL.md; results/G01.md
+G-C02	Serialized stock flow conservation and separate backing encumbrance	Conditional induction argument; Lean unchecked	MODEL.md; results/G01.md
+G-C03	Fixed-ratio backing surplus guard and redemption preservation	Conditional algebra; Lean unchecked	MODEL.md; results/G01.md
+G-C04	Baseline evidence isolation does not imply shared-resource noninterference	Hand counterexample; G02/G04 pending	MODEL.md; results/G01.md
+G-C05	Fixed rate/fixed aggregate and nested positive supplements incompatibilities	Conditional deductions inherited A/F; new combination analysis pending	MODEL.md; results/G01.md
+G-C06	Joint material floor not guaranteed by issuance or quoted value	Conditional resource witness; G02 pending	MODEL.md; results/G01.md
+G-C07	Aggregate issuance/expenditure cannot identify coverage or minimum outcomes	Conditional witness; G04/G05 pending	MODEL.md; results/G01.md
+G-C08	Joint incompatibility and feasibility frontier for reference requirements	Open G02	MODEL.md; results/G01.md
+G-C09	Fully specified independent funded and backed candidate contracts and component tests	Open G03	MODEL.md; results/G01.md
+G-C10	Coupled eligibility settlement production and material conservation	Open G04	MODEL.md; results/G01.md
+G-C11	Historical deferral/catch-up resource contention and coverage	Open G04	MODEL.md; results/G01.md
+G-C12	Acceptance liquidity price and population shocks under matched trajectories	Open G04/G05	MODEL.md; results/G01.md
+G-C13	Multi-objective robustness comparison and non-dominance	Open G05	MODEL.md; results/G01.md
+G-C14	Integrated Lean invariants with exact evidence and reproducibility audit	Open G06	MODEL.md; results/G01.md
+G-C15	Readiness assessment and unresolved graduation prerequisites	Open G06	MODEL.md; results/G01.md
