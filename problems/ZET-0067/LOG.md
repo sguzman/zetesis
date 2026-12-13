@@ -89,3 +89,7 @@
 ## 2026-12-13 local — C06 verified and Campaign C concluded
 
 - Economic workflow 49119543349/job 151097455258 success; actual logs inspected. C02–C05 all reproduced byte-identical outputs (4,187 cases, 21,033 checks), 14 Lean declarations passed with standard axiom audit, no repairs. Precise coverage annotated; A/B preserved. Campaign C six packages complete, parked. No real economic validation, policy or implementation. Closure CI pending.
+
+## 2026-12-13 local — Campaign D activated and D01 complete
+
+- Owner authorized D. C closure structural and Pages passed (49119691094, 49119691105). Six bounded packages, finite stock-flow model, 12 candidate obligations/open questions, eight hand-derived controls recorded. D01 complete, D02 next. No executable tests or new Lean verification. A/B/C unchanged; no live token or policy adoption.
