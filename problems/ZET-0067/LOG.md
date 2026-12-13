@@ -35,3 +35,8 @@
 
 - Retrieved successful CI run 49044279955 and job 150857754511 logs; 13/13 checked, five axiom-free, four propext only, four propext/Quot.sound; no admitted proofs or unexpected axioms. Structural run 49044279975 passed; Pages run cancelled. Claim-specific checked scope recorded.
 - A06 synthesis complete, B proposed but not activated. Campaign A 6/6; lifecycle 5/5 for this completed campaign, not solution of UBI. Parked awaiting explicit activation; closure CI pending observation. No new public summary, currency or separate repository.
+
+## 2026-12-12 local — Campaign B authorized; B01 complete
+
+- Owner explicitly activated bounded Campaign B. Confirmed A closure structural run 49048334232 and Pages run 49048334231 passed. A artifacts and lifecycle record retained.
+- Created campaign-b plan, typed model, nine candidate obligations, ten synthetic expected fixtures and queue. Independent issuance, common settlement and collateralized conversion retained as alternatives. No executed tests or new checked proofs. B02 next; no other campaign activated.

@@ -1,0 +1,10 @@
+id	obligation	assumptions	status
+B-C01	Per-currency stock conservation across grant transfer burn	Exact amounts; atomic valid transitions	candidate
+B-C02	Unrelated currency balances and supply unchanged by single-currency grant	No coupled transition; independent ledger	candidate
+B-C03	Canonical grant replay cannot create extra issuance after account/version change	Authentic canonical person; atomic settled set; stable period	candidate
+B-C04	Atomic exchange preserves supply of both denominations	Two valid transfer legs; no fees or mint	candidate
+B-C05	Wrap and redeem preserve L=kD and source supply	Dedicated vault; initial full backing; no other mint or reserve withdrawal	candidate
+B-C06	Look-through source-equivalent accounting avoids counting vault collateral twice	Exact fixed ratio; full backing; single-level representation	candidate
+B-C07	Common settlement can match grant valuation only under explicit conversion and funding assumptions	Known settlement amounts; valuation/execution assumptions	candidate
+B-C08	Baseline noninterference under supplemental failures	Independent grant events; no shared resource failure	candidate
+B-C09	Compare independent partition and normalized composition invariants	Explicit membership/weight and rounding assumptions	candidate

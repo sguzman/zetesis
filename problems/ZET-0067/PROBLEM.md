@@ -1,11 +1,11 @@
 # ZET-0067 — Unconditional Person-Based Currency Issuance
 
-- Status: paused (Campaign A complete; subsequent campaigns not authorized).
+- Status: formalizing (Campaign A complete; Campaign B active).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: await explicit owner activation of a subsequent campaign; see results/A06.md.
-- Research budget: bounded theoretical and CPU-only work per CAMPAIGN.md.
+- Next action: Campaign B02, architecture comparison; see campaign-b/PLAN.md.
+- Research budget: bounded theoretical and CPU-only work per campaign-b/PLAN.md.
 
 ## Original intuition (verbatim)
 
@@ -31,7 +31,7 @@ Creating monetary units does not itself create goods, services, income of stable
 
 ## Research status
 
-Originally parked at intake; Campaign A now complete and parked again. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
+Originally parked at intake; Campaign A complete; Campaign B now active. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
 
 ## Historical candidate first bounded task
 
@@ -44,4 +44,8 @@ The owner clarifies that the end objective is UBI: recurring free grants at fixe
 
 Research now proceeds through [Campaign A](CAMPAIGN.md), [reference model](MODEL.md), [claim ledger](CLAIMS.tsv), [queue](QUEUE.tsv) and [handoff](HANDOFF.md). A01–A06 complete; see [A02 results](results/A02.md), [A03 composition](results/A03.md), [A04 checked Lean results](results/A04.md) and [A06 synthesis](results/A06.md). Later campaigns and graduation require authorization. Public presentation is unchanged.
 
-A05 bounded primary-source orientation complete: [literature and assumptions audit](results/A05.md). A04 verified 13 scoped theorems. No further campaign activated.
+A05 bounded primary-source orientation complete: [literature and assumptions audit](results/A05.md). A04 verified 13 scoped theorems. Campaign B subsequently authorized.
+
+## Campaign B activation — 2026-12-12 local
+
+Owner explicitly authorized the proposed bounded compositional architecture campaign. [Plan](campaign-b/PLAN.md), [typed model](campaign-b/MODEL.md), [claims](campaign-b/CLAIMS.tsv), [queue](campaign-b/QUEUE.tsv). B01 complete, B02 ready. A closure structural and Pages CI passed. Preserve A lifecycle record and use B queue for current progress. No standalone repository, implementation or final policy selected.

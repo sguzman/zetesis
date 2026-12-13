@@ -1,3 +1,3 @@
-# Parked handoff — ZET-0067
+# Active handoff — ZET-0067 Campaign B
 
-Campaign A completed. Read results/A06.md, results/A04.md, CLAIMS.tsv and QUEUE.tsv. All 13 selected Lean theorems checked in workflow 49044279955 with no unexpected axioms. General economic and identity claims remain conditional or informal. No active task. Owner must explicitly activate a named subsequent campaign; B proposal in A06 is recommended, not authorized. No separate repository or live currency. Check structural CI for closure commit separately; public summary unchanged.
+Owner authorized B on 2026-12-12 local. Read campaign-b/PLAN.md, MODEL.md, CLAIMS.tsv, QUEUE.tsv and A synthesis results/A06.md. B01 complete; B02 next: compare independent ledger, common settlement and collateralized representation via explicit balance-sheet traces. A closure CI and 13 Lean proofs passed; preserve original A files and lifecycle 5/5. B uses separate queue. No new proof checks yet. No standalone repo, live money, real identity data, policy adoption or other campaign activation. Stop at B06. No human QA needed for B02.
