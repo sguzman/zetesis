@@ -385,3 +385,6 @@ Central investigation activated at owner request. A01 informal analytic construc
 2026-12-11 — ZET-0103 A06 complete: unified source-linked certificates, bounded discovery, independent direct-ray verifier and formal/Collatz transfer plan. A07 ready; A05 CI passed, new CI unverified. No new Collatz campaign.
 
 2026-12-11 — ZET-0103 Campaign A concluded, seven packages complete, all 21 outputs reproduced, seven Lean theorems verified in run 48810655138; repaired formal-source structural and Pages checks passed. No further research authorized. Registry 104 total, 99 paused, 5 concluded, 0 active. Final closure documentation CI pending observation.
+
+
+2026-12-12 — ZET-0067 Campaign B04 complete: independent additive, partitioned and normalized family policies compared for overlapping memberships; exact rational budget conservation, largest-remainder integer conservation/error bound, baseline separation and temporal replay specification recorded. B01–B04 complete; B05 Lean verification ready. No policy selected; no B proofs checked yet.

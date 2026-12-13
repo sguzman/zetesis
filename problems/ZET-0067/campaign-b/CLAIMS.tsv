@@ -8,3 +8,8 @@ B-C06	Look-through source-equivalent accounting avoids counting vault collateral
 B-C07	Common settlement can match grant valuation only under explicit conversion and funding assumptions	Known settlement amounts; valuation/execution assumptions	deductive conditional equivalence and funding obstruction; Lean unchecked (results/B03.md)
 B-C08	Baseline noninterference under supplemental failures	Independent grant events; no shared resource failure	deductive noninterference under disjoint state and shared-resource counterexample; Lean unchecked (results/B03.md)
 B-C09	Compare independent partition and normalized composition invariants	Explicit membership/weight and rounding assumptions	illustrative witness; B04 pending (results/B02.md)
+
+B-C10	Normalized family budget sums exactly to B for every nonempty membership set	Positive weights; common settlement units; exact rational allocation	deductive proof in results/B04.md; Lean unchecked
+B-C11	Largest-remainder integer allocation conserves integer budget and each share differs from exact share by less than one unit	Positive integer weights; deterministic tie-break; integer budget	deductive proof in results/B04.md; Lean unchecked
+B-C12	Baseline amount is invariant under supplementary membership changes	Baseline term separately defined and no shared-resource settlement interference	deductive algebra; settlement caveat in B-C08; Lean unchecked
+B-C13	Normalized family budget replay key is family/person/period, not per-output-label	Canonical person; frozen period snapshot; atomic family settlement	specification and failure analysis in results/B04.md; Lean unchecked

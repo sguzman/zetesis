@@ -48,3 +48,7 @@
 ## 2026-12-12 local — B03 complete
 
 - Proved B-C01–B-C08 under explicit abstract contracts; recorded failure witnesses for unguarded debit, replay, non-atomic exchange, shared collateral and shared funding. Clarified dedicated vault inbound restriction for exact backing. No executed tests or new Lean checks. B04 next.
+
+## 2026-12-12 local — B04 complete
+
+- Compared independent additive, partitioned and normalized family policies for overlapping memberships; proved exact rational normalized budget conservation, largest-remainder integer conservation/error bound, partition equal-value condition, baseline algebraic separation, multi-family stacking and temporal family replay-key specification. Recorded empty-set, overlap, classification, rounding, denomination and shared-resource caveats. No final policy selected; no Lean checks or executable tests yet. B05 next.
