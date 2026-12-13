@@ -129,3 +129,7 @@
 ## 2026-12-13 local — E03 complete
 
 - Synthetic historical snapshots, overlapping slots, partition replay, strict vs catch-up and nonfinancial correction controls. 1296 matched combinations, 2592 paths, 302760 checks passed. E02 CI passed. E04 next; no real identities, selected policy, standalone reproduction or Lean verification.
+
+## 2026-12-13 local — E04 complete
+
+- Compared three ideal identifier scopes, explicit equality observers and metadata/coalition controls; 216 configurations, 648 paths, 799308 pair evaluations, 4631 explicit checks. F09/F11 exercised. Six primary sources oriented; no crypto or real identity data. E03 CI passed. E05 next; standalone reproduction and Lean pending.

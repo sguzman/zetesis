@@ -4,11 +4,11 @@ E-C02	Person uniqueness requires authentic canonical enrollment; key replay safe
 E-C03	Coverage and duplicate errors are independent; aggregate issuance can hide exclusion	Deductive accounting and witness; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
 E-C04	Credential authenticity does not identify hidden truth without issuer soundness	Deductive indistinguishability witness; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
 E-C05	Stable slot/person/period history across rotation and renewal	Conditional argument; migration rules open; E02 scoped synthetic controls executed; Lean unchecked; E03 scoped lifecycle controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md; results/E03.md
-E-C06	Global equality linkage and scoped nullifier privacy limitations	Conditional observer argument; no cryptographic result	MODEL.md; results/E01.md
+E-C06	Global equality linkage and scoped nullifier privacy limitations	Conditional observer argument; no cryptographic result; E04 ideal equality observer controls and primary-source audit; no cryptographic proof	MODEL.md; results/E01.md; results/E04.md; results/E04-sources.md
 E-C07	Independent baseline unaffected by unknown supplement under isolation	Conditional definition and witness; E02 scoped synthetic controls executed; Lean unchecked; E03 scoped lifecycle controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md; results/E03.md
 E-C08	Federated issuer reconciliation and false-merge/duplicate tradeoffs	Open question E02/E05; E02 scoped synthetic controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E02.md
 E-C09	Snapshot lifecycle and correction preserve stable entitlement accounting	Open question E03; E03 scoped lifecycle controls executed; Lean unchecked	MODEL.md; results/E01.md; results/E03.md
-E-C10	Scoped credential presentations reduce disclosure under explicit observer model	Open question E04	MODEL.md; results/E01.md
+E-C10	Scoped credential presentations reduce disclosure under explicit observer model	Open question E04; E04 ideal equality observer controls and primary-source audit; no cryptographic proof	MODEL.md; results/E01.md; results/E04.md; results/E04-sources.md
 E-C11	Revocation and recovery balance replay safety against exclusion	Open question E05	MODEL.md; results/E01.md
 E-C12	Authority compromise/collusion and availability affect coverage and truth	Open question E05	MODEL.md; results/E01.md
 E-C13	Formal structural invariants under stated trust assumptions	Open verification E06	MODEL.md; results/E01.md
@@ -19,3 +19,7 @@ E-C17	Half-open eligibility and historical policy rates separate scheduled perio
 E-C18	Independent overlaps and partition-family key isolation	Conditional argument and finite executed controls; Lean unchecked	results/E03.md
 E-C19	Sound retrospective catch-up weakly improves coverage under stated horizon and feasibility assumptions	Conditional argument and finite executed controls; Lean unchecked	results/E03.md
 E-C20	Separate authorized correction record preserves original issuance; monetary adjustment unresolved	Conditional argument and finite executed controls; Lean unchecked	results/E03.md
+E-C21	Additional visible equality fields weakly increase linkage and may increase false associations	Conditional argument and finite executed controls; Lean unchecked; no cryptographic proof	results/E04.md; results/E04-sources.md
+E-C22	Scoped replay prevention does not establish unique physical enrollment or exclude collisions	Conditional argument and finite executed controls; Lean unchecked; no cryptographic proof	results/E04.md; results/E04-sources.md
+E-C23	Stable metadata rare membership and observer coalitions can undermine identifier privacy	Conditional argument and finite executed controls; Lean unchecked; no cryptographic proof	results/E04.md; results/E04-sources.md
+E-C24	Credential disclosure status and trust requirements are distinct from end-to-end unlinkability	Conditional argument and finite executed controls; Lean unchecked; no cryptographic proof	results/E04.md; results/E04-sources.md
