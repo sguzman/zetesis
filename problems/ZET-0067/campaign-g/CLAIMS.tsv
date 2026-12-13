@@ -1,22 +1,26 @@
 id	obligation	evidence_status	artifact
-G-C01	Failed resource guard leaves entitlement key and financial state unspent; atomic success settles once	Reference transition contract; integration tests pending	MODEL.md; results/G01.md
-G-C02	Serialized stock flow conservation and separate backing encumbrance	Conditional induction argument; Lean unchecked	MODEL.md; results/G01.md
-G-C03	Fixed-ratio backing surplus guard and redemption preservation	Conditional algebra; Lean unchecked; G02 exact backing controls executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md
-G-C04	Baseline evidence isolation does not imply shared-resource noninterference	Hand counterexample; G02/G04 pending; G02 divisible reserve priority controls executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md
+G-C01	Failed resource guard leaves entitlement key and financial state unspent; atomic success settles once	Reference transition contract; integration tests pending; G03 atomic nonpaid state and key controls executed; Lean unchecked	MODEL.md; results/G01.md; results/G03.md
+G-C02	Serialized stock flow conservation and separate backing encumbrance	Conditional induction argument; Lean unchecked; G03 serialized stock audits executed; Lean unchecked	MODEL.md; results/G01.md; results/G03.md
+G-C03	Fixed-ratio backing surplus guard and redemption preservation	Conditional algebra; Lean unchecked; G02 exact backing controls executed; Lean unchecked; G03 backed mint/redeem controls executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md; results/G03.md
+G-C04	Baseline evidence isolation does not imply shared-resource noninterference	Hand counterexample; G02/G04 pending; G02 divisible reserve priority controls executed; Lean unchecked; G03 independent evidence controls only executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md; results/G03.md
 G-C05	Fixed rate/fixed aggregate and nested positive supplements incompatibilities	Conditional deductions inherited A/F; new combination analysis pending; G02 fixed-rate/nested controls executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md
 G-C06	Joint material floor not guaranteed by issuance or quoted value	Conditional resource witness; G02 pending; G02 restricted full-grant/full-floor frontier executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md
-G-C07	Aggregate issuance/expenditure cannot identify coverage or minimum outcomes	Conditional witness; G04/G05 pending; G02 arithmetic cancellation and quote witnesses executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md
+G-C07	Aggregate issuance/expenditure cannot identify coverage or minimum outcomes	Conditional witness; G04/G05 pending; G02 arithmetic cancellation and quote witnesses executed; Lean unchecked; G03 split-key fixture executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md; results/G03.md
 G-C08	Joint incompatibility and feasibility frontier for reference requirements	Open G02; G02 conditional obstruction matrix and finite grids executed; Lean unchecked	MODEL.md; results/G01.md; results/G02.md
-G-C09	Fully specified independent funded and backed candidate contracts and component tests	Open G03	MODEL.md; results/G01.md
+G-C09	Fully specified independent funded and backed candidate contracts and component tests	Open G03; G03 three frozen contracts and component tests executed; Lean unchecked	MODEL.md; results/G01.md; results/G03.md
 G-C10	Coupled eligibility settlement production and material conservation	Open G04	MODEL.md; results/G01.md
-G-C11	Historical deferral/catch-up resource contention and coverage	Open G04	MODEL.md; results/G01.md
+G-C11	Historical deferral/catch-up resource contention and coverage	Open G04; G03 resource retry fixture only executed; Lean unchecked	MODEL.md; results/G01.md; results/G03.md
 G-C12	Acceptance liquidity price and population shocks under matched trajectories	Open G04/G05	MODEL.md; results/G01.md
 G-C13	Multi-objective robustness comparison and non-dominance	Open G05	MODEL.md; results/G01.md
 G-C14	Integrated Lean invariants with exact evidence and reproducibility audit	Open G06	MODEL.md; results/G01.md
 G-C15	Readiness assessment and unresolved graduation prerequisites	Open G06	MODEL.md; results/G01.md
 G-C16	Restricted joint full-grant and full-floor feasibility frontier	Conditional argument and finite executed controls; Lean unchecked	results/G02.md
 G-C17	Fixed-rate/aggregate and fixed marginal/normalized budget tradeoffs	Conditional argument and finite executed controls; Lean unchecked	results/G02.md
-G-C18	Backing surplus and liability-aware resource guards	Conditional argument and finite executed controls; Lean unchecked	results/G02.md
+G-C18	Backing surplus and liability-aware resource guards	Conditional argument and finite executed controls; Lean unchecked; G03 actual synthetic backing guards executed; Lean unchecked	results/G02.md; results/G03.md
 G-C19	Indistinguishable evidence and observer linkage limitations	Conditional argument and finite executed controls; Lean unchecked	results/G02.md
 G-C20	Baseline resource priority and prefix feasibility distinct from nominal grant success	Conditional argument and finite executed controls; Lean unchecked	results/G02.md
 G-C21	External exposure outside local ledger control	Conditional argument and finite executed controls; Lean unchecked	results/G02.md
+G-C22	Stable canonical key and nonpaid financial/history immutability under serialized supplied inputs	Conditional argument and finite executed controls; Lean unchecked	CANDIDATES.md; results/G03.md
+G-C23	Guarded funded transfer and backed mint/redeem conservation and recovery option	Conditional argument and finite executed controls; Lean unchecked	CANDIDATES.md; results/G03.md
+G-C24	Historical policy and family slot continuity under renewal and retry	Conditional argument and finite executed controls; Lean unchecked	CANDIDATES.md; results/G03.md
+G-C25	Frozen candidate interface and matched-resource comparison without assumed economic dominance	Conditional argument and finite executed controls; Lean unchecked	CANDIDATES.md; results/G03.md

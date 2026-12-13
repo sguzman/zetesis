@@ -177,3 +177,7 @@
 ## 2026-12-13 local — G02 complete
 
 - 4916 bounded grid inputs, 16062 explicit checks, eleven conditional obstruction comparisons and joint snapshot frontier. G01/F closure CI passed. G03 ready; no candidate adopted, new Lean checks or actual economic validation.
+
+## 2026-12-13 local — G03 complete
+
+- Three candidate contracts frozen. 5184 matched configurations, 15552 policy paths, 171072 grid claim attempts, 339742 explicit checks. Guarded settlement, historical retry, family allocation, backing and split controls. G02 CI passed. G04 ready; no actual deployment or new Lean verification.
