@@ -181,3 +181,7 @@
 ## 2026-12-13 local — G03 complete
 
 - Three candidate contracts frozen. 5184 matched configurations, 15552 policy paths, 171072 grid claim attempts, 339742 explicit checks. Guarded settlement, historical retry, family allocation, backing and split controls. G02 CI passed. G04 ready; no actual deployment or new Lean verification.
+
+## 2026-12-13 local — G04 complete
+
+- 1152 matched configurations, 3456 paths, 20736 periods, 340641 explicit checks. G03-derived ledger and common finite wage/production/retail economy, identity faults, delayed recovery, reserve and goods constraints. G03 CI Research workspace checks 49153750155: completed/success; Publish Zetesis 49153750104: in_progress/pending. G05 ready; no actual economic validation or new Lean checks.
