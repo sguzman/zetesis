@@ -1,3 +1,3 @@
-# Active handoff — ZET-0067 Campaign C
+# Parked handoff — ZET-0067
 
-C01–C05 complete. C06 in progress. Inspect exact commit workflow ZET-0067 Campaign C economic checks; reproduce.sh compares C02–C05 grid outputs, lean/check.sh checks 14 declarations and audit. At most two concrete repair batches; inspect logs and map scoped results to CLAIMS.tsv before closure. Synthesize and park, no automatic next campaign. A/B preserved. No empirical validation or policy selection.
+Campaigns A, B and C complete; no active work. Read campaign-c/results/C06.md, CLAIMS.tsv and QUEUE.tsv; A synthesis results/A06.md and B synthesis campaign-b/results/B06.md. C06 source 72c1249, run 49119543349 passed 14 scoped Lean declarations and reproduced all four numerical suites (21,033 checks). Across A/B/C, 37 declarations checked. Do not present these as validated economic feasibility. Candidate next campaign endogenous feedback and productive demand only a proposal; identity/attestation also parked. Explicit owner authorization needed before any next campaign or standalone repo. No live currency or chosen policy. Closure CI to be checked separately.

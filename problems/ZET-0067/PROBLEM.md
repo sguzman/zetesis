@@ -1,10 +1,10 @@
 # ZET-0067 — Unconditional Person-Based Currency Issuance
 
-- Status: formalizing (A/B complete; Campaign C active).
+- Status: paused (Campaigns A/B/C complete; awaiting explicit next authorization).
 - Field: Monetary systems · formal economics · distributed ledgers.
 - Source: owner's cryptocurrency intuitions, 2026-12-02.
 - Owner authorization: original intake/public presentation; on 2026-12-12 explicitly resumed theoretical investigation within Zetesis, with Lean verification before possible graduation. No currency implementation or separate repository authorized.
-- Next action: C06 Lean verification and synthesis; see campaign-c/PLAN.md.
+- Next action: none; see campaign-c/results/C06.md for synthesis and candidate future research.
 - Research budget: bounded theoretical and CPU-only work per campaign-c/PLAN.md.
 
 ## Original intuition (verbatim)
@@ -31,7 +31,7 @@ Creating monetary units does not itself create goods, services, income of stable
 
 ## Research status
 
-Originally parked at intake; Campaigns A/B complete; C active. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
+Originally parked at intake; Campaigns A/B/C complete; parked. No monetary model has been validated, no consensus algorithm selected, and no currency has been implemented or launched.
 
 ## Historical candidate first bounded task
 
@@ -51,4 +51,4 @@ A05 bounded primary-source orientation complete: [literature and assumptions aud
 Owner explicitly authorized the proposed bounded compositional architecture campaign. [Plan](campaign-b/PLAN.md), [typed model](campaign-b/MODEL.md), [claims](campaign-b/CLAIMS.tsv), [queue](campaign-b/QUEUE.tsv). B01–B06 complete; ten scoped Campaign B Lean declarations checked. See campaign-b/results/B05.md and results/B06.md. [Accounting proofs](campaign-b/results/B03.md), [family composition](campaign-b/results/B04.md). [Architecture comparison](campaign-b/results/B02.md). A closure structural and Pages CI passed. Preserve A lifecycle record and use B queue for current progress. No standalone repository, implementation or final policy selected. Campaign B is parked.
 
 ## Campaign C activation — 2026-12-12 local
-Owner authorized economic viability and adversarial market dynamics. [Plan](campaign-c/PLAN.md), [model](campaign-c/MODEL.md), [C01 results](campaign-c/results/C01.md). C01–C05 complete; C06 verification in progress. A/B preserved; no live currency or policy selection.
+Owner authorized economic viability and adversarial market dynamics. [Plan](campaign-c/PLAN.md), [model](campaign-c/MODEL.md), [C01 results](campaign-c/results/C01.md). C01–C06 complete. [Verified economic synthesis](campaign-c/results/C06.md): 14 additional scoped Lean declarations and four reproduced numerical suites. Campaign C parked. A/B preserved; no live currency or policy selection.
