@@ -4,4 +4,4 @@ E02	completed	E01	Synthetic registration and replay controls
 E03	completed	E02	Compositional lifecycle and correction
 E04	completed	E03	Privacy architectures and bounded standards audit
 E05	completed	E04	Revocation recovery exclusion and fault scenarios
-E06	ready	E05	Reproduction; Lean audit; synthesis and stop
+E06	in_progress	E05	Reproduction; Lean audit; synthesis and stop

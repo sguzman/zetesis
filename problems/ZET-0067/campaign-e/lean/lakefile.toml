@@ -1,0 +1,6 @@
+name = "EntitlementIdentity"
+version = "0.1.0"
+defaultTargets = ["EntitlementIdentity"]
+
+[[lean_lib]]
+name = "EntitlementIdentity"

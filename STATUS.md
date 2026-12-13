@@ -439,3 +439,6 @@ Central investigation activated at owner request. A01 informal analytic construc
 
 
 2026-12-13 — ZET-0067 E05 complete: synthetic authority faults and review/recovery controls archived; E06 ready. Reproduction and Lean pending.
+
+
+2026-12-13 — ZET-0067 E06 verification staged; E05 CI passed. Actual reproduction and kernel audit pending.

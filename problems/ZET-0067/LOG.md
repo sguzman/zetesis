@@ -137,3 +137,7 @@
 ## 2026-12-13 local — E05 complete
 
 - Synthetic threshold voting, revocation/recovery, split history, retrospective review and review-linkage controls: 1536 matched configurations, 9216 grid paths, 1139210 explicit checks. E04 CI passed. E06 ready; no real identity system, actual security proof, policy, standalone reproduction or Lean verification.
+
+## 2026-12-13 local — E06 verification staged
+
+- E05 structural and Pages passed. Staged byte-for-byte reproduction and 20 candidate core Lean declarations; actual verification pending.

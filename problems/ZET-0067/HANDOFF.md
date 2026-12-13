@@ -1,3 +1,3 @@
 # Active handoff — ZET-0067 Campaign E
 
-E01–E05 complete; E06 ready. Read campaign-e/PLAN.md, MODEL.md, CLAIMS.tsv, QUEUE.tsv, results/E01.md–E05.md and E04-sources.md. E06 reproduce four archived JS outputs via standalone Node and pinned Lean check of selected structural abstractions; audit actual axioms and exact claim coverage, synthesize and park. Preserve all A–D and E prior artifacts. No real data, crypto protocol, deployment, policy or new campaign without explicit authorization.
+E01–E05 complete; E06 verification in progress. Inspect Campaign E workflow for standalone E02–E05 output comparison and 20 candidate Lean declarations. At most two repair batches per blocker. Inspect actual axioms, annotate limited claim coverage and synthesize/park. No real data or new campaign; A–D preserved.
